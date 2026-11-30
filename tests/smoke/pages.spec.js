@@ -48,7 +48,10 @@ test("the changelog is newest-first and dates are machine-readable", async ({
 	const dates = [...html.matchAll(/<time datetime="([^"]+)">/g)].map((match) => match[1]);
 
 	expect(dates.length).toBeGreaterThanOrEqual(3);
-	expect(dates[0]).toBe("2026-11-16");
+	// The newest date moves forward as append-only entries are added; it must
+	// never precede the first recorded entry, and the older anchors stay put.
+	expect(dates[0] >= "2026-11-16").toBe(true);
+	expect(dates).toContain("2026-11-16");
 	expect(dates).toContain("2026-11-15");
 	expect(dates).toContain("2026-10-22");
 	const sorted = [...dates].sort().reverse();

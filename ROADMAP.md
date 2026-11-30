@@ -508,7 +508,7 @@ Test-Path _site\ACTION-PLAN                      # must be False
 |---|---|
 | Site | jaikhyapaparampara.com — spiritual knowledge archive, Khyapa Parampara lineage |
 | Generator | Eleventy 3.1.7, Liquid + Markdown |
-| Content | 1,205 articles, 44 gallery works, 5 ebooks (EN/HI), radio page, glossary, 8 topic paths |
+| Content | 1,205 articles, 44 gallery works, 6 ebooks (EN/HI), radio page, glossary, 8 topic paths |
 | Hosting | Cloudflare Pages (`wrangler.toml`, `pages_build_output_dir = "_site"`) |
 | Domain DNS | Cloudflare (barbara/skip.ns.cloudflare.com) |
 | Repo | GitHub, deploy on push |
@@ -1557,7 +1557,7 @@ Any processing script must:
 2. Never write to, rename over, or truncate a source file.
 3. **Skip any source with a same-name webp sibling, or write elsewhere.** This
    repo has **11 such pairs**, including `Bama_Khepa.jpg`/`.webp` — the sitewide
-   social image — and all 5 ebook covers. The common recipe derives
+   social image — and all 6 ebook covers. The common recipe derives
    `${basename}.webp` and silently clobbers the hand-tuned file.
 4. Record content hashes in a cache file so re-runs are incremental.
 5. Emit intrinsic `width`/`height` for every derivative — in practice, record them
