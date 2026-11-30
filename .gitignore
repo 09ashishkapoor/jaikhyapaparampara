@@ -204,3 +204,12 @@ SEO_AUDIT_REPORT.md
 .pi-lens/cache/javascript-rules-v1.json
 SEO_IMPLEMENTATION_TODO.md
 batuka_108_names_complete_meanings.txt
+
+# ── Local agent tooling (per-machine config, not part of the site) ──────────
+opencode.json
+
+# ── Raw transcript drops (source material for articles) ─────────────────────
+# Same leak class as the .eleventyignore rule: these are unpublished source
+# files, so they must never be committed by an incidental `git add -A`.
+/transcript_*.md
+/november2026*/
