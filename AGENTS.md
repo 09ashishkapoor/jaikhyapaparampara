@@ -76,3 +76,15 @@ changes and the constraints below.
     `images/gallery/responsive/`. `npm run images:check` lists missing or stale
     entries. Do not add dimensions by hand to `articles/`; the build transform in
     `lib/imageAttributes.js` owns them.
+
+12. **Use repository subagents for substantial work that splits into independent
+    batches.** Delegate self-contained work — inventories, first-pass checks,
+    independent cross-checks, isolated implementation — through the harness's
+    subagent tools; subagents inherit the session model unless a route is chosen
+    explicitly. When a delegated route is available, `hy4-flash` (Hy4 Flash,
+    `openrouter/tencent/hy4-flash`) suits inventory and first-pass checks, and
+    `deepseek-flash-1017` (DeepSeek V4.1 Flash 1017, `deepseek/deepseek-flash`)
+    suits other batches or independent cross-checks. The coordinator assigns
+    non-overlapping write scopes, verifies findings against the source, and owns
+    the final report. Keep audits read-only unless edits are authorized, and keep
+    credentials and private analytics out of subagent prompts.
