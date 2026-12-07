@@ -123,6 +123,40 @@ The action types:
 | `links` | tags/keywords, which drive the related-articles grid | page impressions |
 | `indexing` | request indexing, then link from a hub | page impressions |
 
+### 4.1 Weekly crawl and coverage check (browser, Mondays)
+
+The API report reads performance; it cannot read **indexing coverage**. The
+Search Console API has no endpoint for the Pages report, and the URL Inspection
+API is per-URL with a daily quota, so crawl progress has to be read from the
+report UI.
+
+A scheduled browser check runs Mondays at 09:00 America/New_York, after the
+06:10 UTC workflow, using the `browser-skill` tools against the logged-in
+Search Console (property `sc-domain:jaikhyapaparampara.com`, account
+`adyakaligeneral@gmail.com`). It is **read-only**: no validation, no
+"Request indexing", no sitemap resubmission, no settings.
+
+| Read | Why |
+|---|---|
+| Page indexing: indexed total, every "not indexed" reason and its count | the only view of whether crawling is actually converting into indexed pages |
+| "Crawled – currently not indexed" examples | Google crawling and then declining an article is the archive's main quality signal |
+| Sitemaps: last read, status, discovered count | a stalled or non-Success sitemap is invisible in the API report |
+| Core Web Vitals, HTTPS, Breadcrumbs | field data appears (or regresses) here first |
+| Manual actions and Security issues | must stay empty; an issue outranks every traffic number |
+| URL inspection of the two newest articles | catches a new article that Google has not picked up |
+| Performance, 28 days | cross-check against the API report for the same window |
+
+`Excluded by 'noindex' tag` is expected to be large: `/tags/` pages are
+deliberately `noindex, follow` (`sitemap.liquid`, `articles/tags.liquid`,
+`tests/smoke/indexing.spec.js`). It is a defect only if the sampled URLs are
+article pages.
+
+Each run appends one JSON line to a **local-only** snapshot file outside this
+repository (`..\_seo-snapshots\jaikhyapaparampara-gsc.jsonl`), which is what
+gives the check a week-over-week delta. Nothing from that file is committed
+here, and no figure from it belongs on a public path — the same rule as the
+report itself (§6).
+
 ## 5. Components
 
 | Path | Role |
@@ -133,6 +167,10 @@ The action types:
 | `tests/unit/analytics-report.test.js` | thresholds, action ranking, follow-up states, rotation |
 | `lib/analytics/gsc.js` | now also pulls the `querypage` dataset, so a query maps to its page exactly |
 | private repo | report history and merge ledger |
+
+The weekly crawl check (§4.1) is not a script in this repository: it is a harness
+scheduled task that drives Search Console in a logged-in Chromium and writes only
+to the local snapshot file.
 
 Commands:
 
