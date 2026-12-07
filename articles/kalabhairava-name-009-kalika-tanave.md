@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Kalabhairava Name 9: KalikaTanave - Meaning and Significance"
+title: "Kalabhairava Name 9: KalikaTanave, Destroyer of Strife"
 breadcrumbTitle: "KalikaTanave"
-description: "English meaning and spiritual significance of KalikaTanave, the 9th name of Lord Kalabhairava: the destroyer of strife, calamity, and dark influences."
+description: "KalikaTanave, the 9th name of Kalabhairava, uproots strife and calamity at their source, addressing outer misfortune and inner fear, confusion and conflict."
+metaDescription: "KalikaTanave, the 9th name of Kalabhairava, uproots strife and calamity at their source, addressing outer misfortune and inner fear, confusion and conflict."
 keywords: "KalikaTanave, Kalabhairava name 9, 108 names of Kalabhairava, Kalabhairava namavali meaning, KalikaTanave meaning, Kalabhairava devotional, meaning in English, Kalabhairava in English"
 category: "Sacred Texts and Scriptures"
 author: "Kaliputra-Ashish and Kaliputra-Abhi"
@@ -14,6 +15,9 @@ tags:
   - Kalabhairava
   - Namavali
   - "Kalika-Tanave"
+  - Kala Bhairava
+  - Spiritual Protection
+  - Kali Yuga
 source: |
   <p><strong>Compiled by:</strong> Kaliputra-Ashish and Kaliputra-Abhi</p>
 ---

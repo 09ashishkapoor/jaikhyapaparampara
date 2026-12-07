@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "The Bitterness of Modern Society: Marriage, Family, and Tradition in Decline"
+title: "Divorce Epidemic in Hindu Society: Marriage, Gotra and Lost Rituals"
 breadcrumbTitle: "Modern Marriage Crisis"
-description: "Gurubaba Shyama Khyapa discusses the catastrophic deterioration of marriage and family values in modern society, the epidemic of divorces, and the loss of sacred traditions that once protected families."
+description: "Gurubaba Shyama Khyapa says 70 to 80 of every 100 marriage cases brought to him end in divorce, blaming lost horoscope matching, Gotra checks and sacred ritual."
+metaDescription: "Gurubaba Shyama Khyapa says 70 to 80 of every 100 marriage cases brought to him end in divorce, blaming lost horoscope matching, Gotra checks and sacred ritual."
 keywords: "Guru Deva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, marriage crisis, divorce epidemic, family breakdown, tradition, modern society decay, horoscope matching"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
@@ -17,6 +18,9 @@ tags:
   - Societal Decay
   - Spiritual Teachings
   - Gurubaba Shyama Khyapa
+  - Marriage
+  - Society
+  - Social Issues
 source: |
   <p><strong>Source:</strong> YouTube video | Bengali to English Translation</p>
   <p><a href="https://www.youtube.com/watch?v=5GkuHpiwXGk" target="_blank" rel="noopener" style="color:var(--accent-bright);">📺 Watch Original Bengali Video</a></p>

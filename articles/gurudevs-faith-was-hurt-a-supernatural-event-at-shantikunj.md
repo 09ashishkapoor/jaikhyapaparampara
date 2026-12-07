@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Gurudev's Faith Was Hurt? A Supernatural Event at Shantikunj"
+title: "Trance After Diksha at Shantikunj: Ganges Water and a Balance Sheet"
 breadcrumbTitle: "Gurudev's Faith Was Hurt"
-description: "A devotee experiences a profound trance during initiation at Shantikunj. Guru Shyama Khyapa discusses the scientific perspective on spiritual trances, the power of Ganges water, and the mysterious balance sheet between a seeker and the Goddess."
+description: "A Bardhaman woman falls into trance right after diksha at Shantikunj; Guru Shyama Khyapa breaks it with Ganges water and speaks of his balance sheet with Ma."
+metaDescription: "A Bardhaman woman falls into trance right after diksha at Shantikunj; Guru Shyama Khyapa breaks it with Ganges water and speaks of his balance sheet with Ma."
 keywords: "Guru Deva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Shantikunj, Diksha, Spiritual Trance, Supernatural Events, Ganges Water, Initiation, Mother Divine"
 category: "Guru Stories and Devotee Lives"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
@@ -16,6 +17,9 @@ tags:
   - Spiritual Trance
   - Diksha
   - Shantikunj
+  - Initiation
+  - Miracles
+  - Guru Disciple
 source: |
   <p><strong>Source:</strong> YouTube video | Bengali to English Translation</p>
   <p><a href="https://www.youtube.com/watch?v=pNSgQPu0k3E" target="_blank" rel="noopener" style="color:var(--accent-bright);">📺 Watch Original Bengali Video</a></p>

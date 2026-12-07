@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Dashamahavidya Matangi: Guru Shyama Khyapa on the Mysterious Goddess Who Killed Shumbha-Nishumbha"
+title: "Matangi, Ninth Mahavidya: The Goddess Who Killed Shumbha"
 breadcrumbTitle: "Matangi Ninth Mahavidya Secrets"
-description: "Guru Shyama Khyapa reveals the hidden history of Matangi, the ninth Mahavidya who killed Shumbha-Nishumbha, her Tibetan origins, and why she brings trouble to those who worship her."
+description: "Guru Shyama Khyapa on Matangi, the ninth Mahavidya: her Veena and elephant form, killing Shumbha as Chamunda, and the idol's journey from Tibet to Kolkata."
+metaDescription: "Guru Shyama Khyapa on Matangi, the ninth Mahavidya: her Veena and elephant form, killing Shumbha as Chamunda, and the idol's journey from Tibet to Kolkata."
 keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Shyama Khyapa, Matangi, Dashamahavidya, Shumbha Nishumbha, Chamunda, Krishnananda Agambagish, Tara-Nath Tantrik, Homa, Gunja Garland"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
@@ -19,6 +20,9 @@ tags:
   - Homa
   - Gupta Sadhak Shyamakhyapa
   - Smashana Bhairava
+  - Mahavidya
+  - Dasha Mahavidya
+  - Tantra
 source: |
   <p><strong>Source:</strong> YouTube video | Bengali to English Translation</p>
   <p><a href="https://www.youtube.com/watch?v=yu5y7Sp--IQ" target="_blank" rel="noopener" style="color:var(--accent-bright);">📺 Watch Original Bengali Video</a></p>

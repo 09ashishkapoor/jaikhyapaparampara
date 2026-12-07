@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Gurubaba Shyama Khyapa's Journey to Tarapith: Seeing Tara Maa During COVID"
+title: "Tarapith in COVID: Shyama Khyapa's Journey to Tara Maa"
 breadcrumbTitle: "Journey to Tarapith"
-description: "Gurubaba Shyama Khyapa travels to Mahapith Tarapith during the COVID-19 period, sharing insights on the pandemic and preparations for rituals at the Mother's temple."
+description: "Gurubaba Shyama Khyapa travels to Tarapith with 20 devotees during COVID, calls the pandemic an act of God, and plans a Shanti Yagya at Tara Maa's temple."
+metaDescription: "Gurubaba Shyama Khyapa travels to Tarapith with 20 devotees during COVID, calls the pandemic an act of God, and plans a Shanti Yagya at Tara Maa's temple."
 keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Tarapith, Tara Maa, COVID-19, journey, rituals"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
@@ -16,6 +17,9 @@ tags:
   - Tarapith
   - Tara Maa
   - COVID-19
+  - Mother Tara
+  - Tara Peeth
+  - Pilgrimage
 source: |
   <p><strong>Source:</strong> YouTube video | Bengali to English Translation</p>
   <p><a href="https://www.youtube.com/watch?v=A-w4erOma8E" target="_blank" rel="noopener" rel="noopener" style="color:var(--accent-bright);">📺 Watch Original Bengali Video</a></p>

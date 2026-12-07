@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Ashtami Pujapath at Home: The Complete Ritual Process and Significance"
+title: "Maha Ashtami Pujapath: Danta-Manjan, Ashtashakti and 64 Yoginis"
 breadcrumbTitle: "Ashtami Pujapath and Home"
-description: "Gurubaba Shyama Khyapa explains the detailed rituals of Maha Ashtami during Durga Puja, including Danta-Manjan, Mahasnan, worship of Ashtashakti, eight Bhairavas, 64 Yoginis, and the story of Mahishasura's redemption."
+description: "Guru Shyama Khyapa details the eight-hour Maha Ashtami puja: Danta-Manjan, Mahasnan, Ashtashakti, the eight Bhairavas, 64 Yoginis and Mahishasura's redemption."
+metaDescription: "Guru Shyama Khyapa details the eight-hour Maha Ashtami puja: Danta-Manjan, Mahasnan, Ashtashakti, the eight Bhairavas, 64 Yoginis and Mahishasura's redemption."
 keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Ashtami, Maha Ashtami, Durga Puja, Danta-Manjan, Mahasnan, Ashtashakti, eight Bhairavas, 64 Yoginis, Mahishasura, Kumari Puja"
 category: "Rituals, Worship and Festivals"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
@@ -19,6 +20,9 @@ tags:
   - rituals
   - Mahishasura
   - Kumari Puja
+  - 64 Yoginis
+  - Navratri
+  - Chandi Path
 source: |
   <p><strong>Source:</strong> YouTube video | Bengali to English Translation</p>
   <p><a href="https://www.youtube.com/watch?v=5MdE85MLPFw" target="_blank" rel="noopener" style="color:var(--accent-bright);">📺 Watch Original Bengali Video</a></p>

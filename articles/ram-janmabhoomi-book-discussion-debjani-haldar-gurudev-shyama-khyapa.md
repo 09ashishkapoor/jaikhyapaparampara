@@ -1,14 +1,15 @@
 ---
 layout: article
-title: "Ram Janmabhoomi Book Discussion with Debjani Haldar - Gurubaba Shyama Khyapa"
+title: "Debjani Haldar's Ram Janmabhoomi Book: Ayodhya's 500-Year History"
 breadcrumbTitle: "Ram Janmabhoomi Book Discussion"
-description: "A conversation with author Debjani Haldar about her book Ram Janmabhoomi: Establishment of Truth and Justice, discussing the 500-year history of the movement, Supreme Court judgment details, and the ancient architecture of the Ram Temple."
+description: "Debjani Haldar tells Gurubaba Shyama Khyapa how her book traces the 500-year Ayodhya movement, the Supreme Court verdict and the Sompura temple design."
+metaDescription: "Debjani Haldar tells Gurubaba Shyama Khyapa how her book traces the 500-year Ayodhya movement, the Supreme Court verdict and the Sompura temple design."
 keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Ram Janmabhoomi, Debjani Haldar, book, temple, Ayodhya, Supreme Court, Sompura architects, time capsule"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-15 10:30:00
 readingTime: 8
-tags: ["articles", "Guru Baba Shyama Khyapa", "Gupta Sadhak Shyamakhyapa", "Smashana Bhairava", "Ram Janmabhoomi", "Debjani Haldar", "Temple", "Ayodhya", "History", "Supreme Court"]
+tags: ["articles", "Guru Baba Shyama Khyapa", "Gupta Sadhak Shyamakhyapa", "Smashana Bhairava", "Ram Janmabhoomi", "Debjani Haldar", "Temple", "Ayodhya", "History", "Supreme Court", "Ram Mandir", "Ramayana"]
 source: |
   <p><strong>Source:</strong> YouTube video | Bengali to English Translation</p>
   <p><a href="https://www.youtube.com/watch?v=jAAbfqf29c0" target="_blank" rel="noopener" style="color:var(--accent-bright);">📺 Watch Original Bengali Video</a></p>

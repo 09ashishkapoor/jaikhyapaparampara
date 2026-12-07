@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Household World vs Universal World: Gurudev on the Stage of Life"
+title: "Household World vs Universal World: The Sadhaks Who Run It"
 breadcrumbTitle: "Household vs Universal World"
-description: "Gurudev explains the household world and the universal world, using Shakespeare's stage metaphor while discussing sadhaks, cosmic forces, and Gyanganj."
+description: "Guru Shyama Khyapa contrasts the household world with the universal world he says Himalayan sadhaks in Gyanganj control, and cites the Twelve Suns warning."
+metaDescription: "Guru Shyama Khyapa contrasts the household world with the universal world he says Himalayan sadhaks in Gyanganj control, and cites the Twelve Suns warning."
 keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Shakespeare, universal world, household world, sadhak, Gyanganj, Rabindranath Tagore, Netaji Subhash Chandra Bose, Swami Vivekananda, Dwadash Surya, solar energy"
 category: "Spiritual Teachings and Philosophy"
 author: "??? Gupta Sadhak Shyama Khyapa"
@@ -21,6 +22,9 @@ tags:
   - Gupta Sadhak Shyamakhyapa
 
   - Smashana Bhairava
+  - Sadhana
+  - Sadhak
+  - Vairagya
 source: |
   <p><strong>Source:</strong> YouTube video | Bengali to English Translation</p>
   <p><a href="https://www.youtube.com/watch?v=vGRCf8Jx0FQ" target="_blank" rel="noopener" style="color:var(--accent-bright);">?? Watch Original Bengali Video</a></p>
