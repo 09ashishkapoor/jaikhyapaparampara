@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "The Mystery of Panchamundi Asana: The Five Skull Seat of Power"
+title: "Panchamundi Asan: How the Five Skulls Are Awakened"
 breadcrumbTitle: "Panchamundi Asana"
-description: "Gupta Sadhak Shyama Khyapa explains the esoteric significance, composition, awakening process, and power of the Panchamundi Asana (five-skull seat) in Tantric spiritual practice."
+description: "Gupta Sadhak Shyama Khyapa explains the Panchamundi asan of Kamakhya: the five skulls, the Amavasya awakening, its danger, and Ramprasad's seat."
+metaDescription: "Gupta Sadhak Shyama Khyapa explains the Panchamundi asan of Kamakhya: the five skulls, the Amavasya awakening, its danger, and Ramprasad's seat."
 keywords: "Guru Deva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Panchamundi Asana, Five Skull Seat, Tantra, Kamakhya, Shava Sadhana, Spiritual Power, Kundalini, Ramprasad, Krishnananda Agambagish"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
