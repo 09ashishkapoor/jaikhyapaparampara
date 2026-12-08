@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Varaha Avatar: The Third Incarnation of Vishnu - Guru Shyama Khyapa's Teaching"
+title: "Varaha Avatar: Vishnu, Bhudevi and a Veda-Tantra Homa"
 breadcrumbTitle: "Varaha Avatar - Third Incarnation"
-description: "Guru Shyama Khyapa reveals the story of Lord Vishnu's Varaha avatar, the battle with Hiranyaksha, and the secret mantra combining Veda and Tantra for world protection."
+description: "Guru Shyama Khyapa tells how Vishnu's Varaha fought Hiranyaksha for 1,000 years to rescue Bhudevi, and describes a Veda-Tantra Homa he says averts catastrophe."
+metaDescription: "Guru Shyama Khyapa tells how Vishnu's Varaha fought Hiranyaksha for 1,000 years to rescue Bhudevi, and describes a Veda-Tantra Homa he says averts catastrophe."
 keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Shyama Khyapa, Varaha Avatar, Vishnu, Dashavatar, Hiranyaksha, Bhudevi, Tantra, Veda, Homa, Khyapa Parampara"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
@@ -20,6 +21,9 @@ tags:
   - Gupta Sadhak Shyamakhyapa
 
   - Smashana Bhairava
+  - Homa
+  - Harinam Sankirtan
+  - Vedas
 source: |
   <p><strong>Source:</strong> YouTube video | Bengali to English Translation</p>
   <p><a href="https://www.youtube.com/watch?v=-ciZv39nqfw" target="_blank" rel="noopener" style="color:var(--accent-bright);">📺 Watch Original Bengali Video</a></p>

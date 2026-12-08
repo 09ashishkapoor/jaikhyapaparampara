@@ -1,15 +1,15 @@
 ---
 layout: article
-title: "The Defeat of Science: 2024 as a Year of Death—Climate Crisis and Emerging Ancient Viruses"
+title: "2024 Year of Death: Climate Crisis, Glacier Viruses and Vaccines"
 breadcrumbTitle: "Defeat of Science"
-description: "In a profound discussion featuring a climate expert (Kar Babu) and a medical doctor from Uttarakhand, Guru Shyama Khyapa explores why 2024 is termed a 'year of death,' the role of climate change, vaccine realities, and how ancient viruses trapped beneath glaciers are now emerging."
+description: "Guru Shyama Khyapa calls 2024 a year of death as climate expert Kar Babu warns of drought and a doctor links weak immunity to ancient glacier viruses."
+metaDescription: "Guru Shyama Khyapa calls 2024 a year of death as climate expert Kar Babu warns of drought and a doctor links weak immunity to ancient glacier viruses."
 keywords: "Guru Deva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Climate Change, 2024 Prophecy, Ancient Viruses, COVID-19, Medical Science, Environmental Crisis, Immunity, Vaccination"
 category: "Prophecy and World Events"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-06
 readingTime: 40
 contentNotice: "health-disaster"
-metaDescription: "Dialogue on 2024 as a year of death, climate crisis, ancient viruses, vaccines, and spiritual warning."
 inBrief: "This article presents a discussion with a climate expert and medical doctor on 2024, climate crisis, ancient viruses, vaccination, and spiritual warning."
 keyPoints:
   - "Blends medical, climate, and devotional perspectives."
@@ -29,6 +29,9 @@ tags:
   - Gupta Sadhak
   - Smashana Bhairava
   - Khyapa Parampara
+  - Pandemic
+  - Natural Disasters
+  - Global Warming
 source: |
   <p><strong>Source:</strong> YouTube video | Bengali to English Translation</p>
   <p><a href="https://www.youtube.com/watch?v=ijckXLa5HTE" rel="noopener" style="color: var(--accent-bright); text-decoration: none; font-style: normal; font-size: 0.95rem; margin-top: 0.5rem; display: inline-block;" target="_blank">📺 Watch Original Bengali Video on YouTube</a></p>

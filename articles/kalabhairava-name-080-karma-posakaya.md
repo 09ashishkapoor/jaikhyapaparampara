@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Kalabhairava Name 80: KarmaPosakaya - Meaning and Significance"
+title: "Kalabhairava Name 80: KarmaPosakaya, Nourisher of Karma"
 breadcrumbTitle: "KarmaPosakaya"
-description: "English meaning and spiritual significance of KarmaPosakaya, the 80th name of Lord Kalabhairava, who sustains action and ensures that karma ripens into its proper result."
+description: "KarmaPosakaya, the 80th name of Kalabhairava, is the power that nourishes action and lets karma ripen, so no deed is lost and results come in their own time."
+metaDescription: "KarmaPosakaya, the 80th name of Kalabhairava, is the power that nourishes action and lets karma ripen, so no deed is lost and results come in their own time."
 keywords: "KarmaPosakaya, Kalabhairava name 80, 108 names of Kalabhairava, Kalabhairava namavali meaning, KarmaPosakaya meaning, Kalabhairava devotional, meaning in English, Kalabhairava in English"
 category: "Sacred Texts and Scriptures"
 author: "Kaliputra-Ashish and Kaliputra-Abhi"
@@ -14,6 +15,9 @@ tags:
   - Kalabhairava
   - Namavali
   - "Karma-Posakaya"
+  - Kala Bhairava
+  - Karma
+  - Sahasranama
 source: |
   <p><strong>Compiled by:</strong> Kaliputra-Ashish and Kaliputra-Abhi</p>
 ---

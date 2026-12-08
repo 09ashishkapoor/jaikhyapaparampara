@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "The Legacy of Mahalaya Puja at Shantikunj: A 30-Year Spiritual Journey"
+title: "Mahalaya Puja at Shantikunj: 30 Years of Cremation-Ground Ritual"
 breadcrumbTitle: "Mahalaya Puja Traditions at Shantikunj"
-description: "Guru Shyama Khyapa recounts the three-decade history of the grand Mahalaya Puja at Shantikunj Ashram, detailing the evolution from open-air cremation ground rituals to organized spiritual gatherings."
+description: "Guru Shyama Khyapa recounts 30 years of Mahalaya at Shantikunj: all-night Kali and Tara puja, ash-gourd sacrifice by a 150-year-old Tibetan sword and Mora Puja."
+metaDescription: "Guru Shyama Khyapa recounts 30 years of Mahalaya at Shantikunj: all-night Kali and Tara puja, ash-gourd sacrifice by a 150-year-old Tibetan sword and Mora Puja."
 keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Mahalaya Puja, Shantikunj Ashram, Kali Puja, Tara Puja, Cremation Ground Rituals, Spiritual History"
 category: "Guru Stories and Devotee Lives"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
@@ -16,6 +17,9 @@ tags:
   - Mahalaya
   - Spiritual Legacy
   - Shantikunj
+  - Kali Puja
+  - Cremation Ground
+  - Mother Tara
 source: |
   <p><strong>Source:</strong> YouTube video | Bengali to English Translation</p>
   <p><a href="https://www.youtube.com/watch?v=Qom3unwMe7k" target="_blank" rel="noopener" style="color:var(--accent-bright);">📺 Watch Original Bengali Video</a></p>
