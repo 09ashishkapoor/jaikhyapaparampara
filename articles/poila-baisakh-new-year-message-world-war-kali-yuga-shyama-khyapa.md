@@ -17,6 +17,9 @@ tags:
   - Kali Yuga
   - Prophecy
   - Guru Disciple
+  - Bengali New Year
+  - World War III
+  - Nature
 source: |
   <p><strong>Source:</strong> YouTube video | Bengali to English Translation</p>
   <p><a href="https://www.youtube.com/watch?v=DswaqLiq1CI" target="_blank" rel="noopener" style="color:var(--accent-bright);">📺 Watch Original Bengali Video</a></p>

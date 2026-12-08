@@ -16,6 +16,9 @@ tags:
   - Vishwa Sanatan Sanskriti Parishad
   - Shantikunj
   - Guru Disciple
+  - Sanatan Dharma
+  - Kumbh Mela
+  - Blessings
 source: |
   <p><strong>Source:</strong> YouTube video | Bengali to English Translation</p>
   <p><a href="https://www.youtube.com/watch?v=sDG3fNMRS3Q" target="_blank" rel="noopener" style="color:var(--accent-bright);">📺 Watch Original Bengali Video</a></p>
