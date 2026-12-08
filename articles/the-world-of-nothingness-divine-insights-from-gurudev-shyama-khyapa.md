@@ -3,7 +3,7 @@ layout: article
 title: "The World of Nothingness: Divine Insights from Gurubaba Shyama Khyapa"
 breadcrumbTitle: "World of Nothingness"
 description: "Guru Shyama Khyapa explains the spiritual concept of the 'World of Nothingness' (Neimoy Jogot), how the Five Elements consume us from birth, and the six inner enemies that plague human existence."
-keywords: "Guru Deva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, World of Nothingness, Five Elements, Six Enemies, Brahma, Shankaracharya, Spiritual Philosophy"
+keywords: "Guru Deva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, World of Nothingness, Neimoy Jogot, Five Elements, Six Enemies, Shankaracharya, Jagan Mithya, Maya, Turiya, Karma Yoga, Bhagavad Gita, Ramprasad, Chandi, Spiritual Philosophy"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-05
@@ -17,6 +17,9 @@ tags:
   - Divine Teachings
   - Gupta Sadhak Shyamakhyapa
   - Smashana Bhairava
+  - Karma
+  - Spiritual Practice
+  - Chandi
 source: |
   <p><strong>Source:</strong> YouTube video | Bengali to English Translation</p>
   <p><a href="https://www.youtube.com/watch?v=66n_5jfCCf4" target="_blank" rel="noopener" style="color:var(--accent-bright);">📺 Watch Original Bengali Video</a></p>

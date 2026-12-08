@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Dashamahabidya Kali Part 2: Krishnananda Agamavagisha and Ramprasad"
+title: "Krishnananda Agamavagisha: Kali's Form and Ramprasad's Guru"
 breadcrumbTitle: "Dashamahabidya Kali Part 2"
-description: "Guru Shyama Khyapa explains the origin of Kali worship through the stories of Krishnananda Agamavagisha and Ramprasad, discussing the significance of Kali's form, garland of skulls, and the connection between Tantra and devotees."
+description: "Guru Shyama Khyapa tells how Krishnananda Agamavagisha understood Kali's form through a woman at the Ganges, shaped her image, and later initiated Ramprasad."
+metaDescription: "Guru Shyama Khyapa tells how Krishnananda Agamavagisha understood Kali's form through a woman at the Ganges, shaped her image, and later initiated Ramprasad."
 keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Dashamahabidya, Kali, Krishnananda Agamavagisha, Ramprasad, Tantra, Agama, Nigama, Mahavidya"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
