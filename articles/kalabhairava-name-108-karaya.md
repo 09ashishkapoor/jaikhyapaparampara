@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Kalabhairava Name 108: Karaya - Meaning and Significance"
+title: "Kalabhairava Name 108: Karaya, Doer of All Deeds"
 breadcrumbTitle: "Karaya"
-description: "English meaning and spiritual significance of Karaya, the 108th and final name of Lord Kalabhairava, praised as the divine doer behind all action."
+description: "The 108th and final name names the doer behind all deeds: Bhairava is the hidden power of action, and every sincere act can become an offering."
+metaDescription: "The 108th and final name names the doer behind all deeds: Bhairava is the hidden power of action, and every sincere act can become an offering."
 keywords: "Karaya, Kalabhairava name 108, 108 names of Kalabhairava, Kalabhairava namavali meaning, Karaya meaning, Kalabhairava devotional, meaning in English, Kalabhairava in English"
 category: "Sacred Texts and Scriptures"
 author: "Kaliputra-Ashish and Kaliputra-Abhi"

@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Kalabhairava Name 103: KarmaBandhaAkhilaChedine - Meaning and Significance"
+title: "Kalabhairava Name 103: Severer of All Karma Bonds"
 breadcrumbTitle: "KarmaBandhaAkhilaChedine"
-description: "English meaning and spiritual significance of KarmaBandhaAkhilaChedine, the 103rd name of Lord Kalabhairava, revered as the one who cuts through every bond created by karma."
+description: "The 103rd name severs every bond of karma: Bhairava cuts the subtle impressions and tendencies that chain the soul to repeated birth and death."
+metaDescription: "The 103rd name severs every bond of karma: Bhairava cuts the subtle impressions and tendencies that chain the soul to repeated birth and death."
 keywords: "KarmaBandhaAkhilaChedine, Kalabhairava name 103, 108 names of Kalabhairava, Kalabhairava namavali meaning, KarmaBandhaAkhilaChedine meaning, Kalabhairava devotional, meaning in English, Kalabhairava in English"
 category: "Sacred Texts and Scriptures"
 author: "Kaliputra-Ashish and Kaliputra-Abhi"

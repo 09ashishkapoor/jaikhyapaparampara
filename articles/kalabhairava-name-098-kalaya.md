@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Kalabhairava Name 98: Kalaya - Meaning and Significance"
+title: "Kalabhairava Name 98: Kalaya, Time That Strips Illusion"
 breadcrumbTitle: "Kalaya"
-description: "English meaning and spiritual significance of Kalaya, the 98th name of Lord Kalabhairava, who is revered here as time itself."
+description: "The 98th name means time itself: Bhairava is kala, the living power that matures every form and strips away the illusion of permanence in all things."
+metaDescription: "The 98th name means time itself: Bhairava is kala, the living power that matures every form and strips away the illusion of permanence in all things."
 keywords: "Kalaya, Kalabhairava name 98, 108 names of Kalabhairava, Kalabhairava namavali meaning, Kalaya meaning, Kalabhairava devotional, meaning in English, Kalabhairava in English"
 category: "Sacred Texts and Scriptures"
 author: "Kaliputra-Ashish and Kaliputra-Abhi"

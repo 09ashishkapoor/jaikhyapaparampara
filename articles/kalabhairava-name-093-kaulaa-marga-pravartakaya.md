@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Kalabhairava Name 93: KaulaaMargaPravartakaya - Meaning and Significance"
+title: "Kalabhairava Name 93: Originator of the Kaula Path"
 breadcrumbTitle: "KaulaaMargaPravartakaya"
-description: "English meaning and spiritual significance of KaulaaMargaPravartakaya, the 93rd name of Lord Kalabhairava, revered as the revealer and guide of the Kaula path."
+description: "The 93rd name makes Bhairava the originator of the Kaula path, the esoteric Tantric stream that integrates all of life and leads to inner union."
+metaDescription: "The 93rd name makes Bhairava the originator of the Kaula path, the esoteric Tantric stream that integrates all of life and leads to inner union."
 keywords: "KaulaaMargaPravartakaya, Kalabhairava name 93, 108 names of Kalabhairava, Kalabhairava namavali meaning, KaulaaMargaPravartakaya meaning, Kalabhairava devotional, meaning in English, Kalabhairava in English"
 category: "Sacred Texts and Scriptures"
 author: "Kaliputra-Ashish and Kaliputra-Abhi"

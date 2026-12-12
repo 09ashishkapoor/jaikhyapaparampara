@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Kalabhairava Name 91: KolahalaDhvanaye - Meaning and Significance"
+title: "Kalabhairava Name 91: KolahalaDhvanaye, Roar of Upheaval"
 breadcrumbTitle: "KolahalaDhvanaye"
-description: "English meaning and spiritual significance of KolahalaDhvanaye, the 91st name of Lord Kalabhairava, whose cosmic roar shakes illusion and resounds through the universe."
+description: "The 91st name means the roar that shakes the universe: Bhairava's uproar is not random noise but grace that breaks complacency and inner illusion."
+metaDescription: "The 91st name means the roar that shakes the universe: Bhairava's uproar is not random noise but grace that breaks complacency and inner illusion."
 keywords: "KolahalaDhvanaye, Kalabhairava name 91, 108 names of Kalabhairava, Kalabhairava namavali meaning, KolahalaDhvanaye meaning, Kalabhairava devotional, meaning in English, Kalabhairava in English"
 category: "Sacred Texts and Scriptures"
 author: "Kaliputra-Ashish and Kaliputra-Abhi"

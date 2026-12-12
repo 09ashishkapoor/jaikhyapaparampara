@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Kalabhairava Name 100: KulaCaryaya - Meaning and Significance"
+title: "Kalabhairava Name 100: KulaCaryaya, Acharya of the Lineage"
 breadcrumbTitle: "KulaCaryaya"
-description: "English meaning and spiritual significance of KulaCaryaya, the 100th name of Lord Kalabhairava, revered as the acharya who teaches and safeguards the sacred lineage."
+description: "The 100th name means the acharya of the lineage: Bhairava teaches, transmits and guards the sacred current of the kula, the spiritual family."
+metaDescription: "The 100th name means the acharya of the lineage: Bhairava teaches, transmits and guards the sacred current of the kula, the spiritual family."
 keywords: "KulaCaryaya, Kalabhairava name 100, 108 names of Kalabhairava, Kalabhairava namavali meaning, KulaCaryaya meaning, Kalabhairava devotional, meaning in English, Kalabhairava in English"
 category: "Sacred Texts and Scriptures"
 author: "Kaliputra-Ashish and Kaliputra-Abhi"

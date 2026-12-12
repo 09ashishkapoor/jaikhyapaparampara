@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Kalabhairava Name 107: KalaVelaHoraAmsaMurtimate - Meaning and Significance"
+title: "Kalabhairava Name 107: Embodiment of All Time's Divisions"
 breadcrumbTitle: "KalaVelaHoraAmsaMurtimate"
-description: "English meaning and spiritual significance of KalaVelaHoraAmsaMurtimate, the 107th name of Lord Kalabhairava, who is present in every measured division of time."
+description: "The 107th name means embodiment of every division of time: Bhairava is present in the hour, the appointed moment and the turning of day into night."
+metaDescription: "The 107th name means embodiment of every division of time: Bhairava is present in the hour, the appointed moment and the turning of day into night."
 keywords: "KalaVelaHoraAmsaMurtimate, Kalabhairava name 107, 108 names of Kalabhairava, Kalabhairava namavali meaning, KalaVelaHoraAmsaMurtimate meaning, Kalabhairava devotional, meaning in English, Kalabhairava in English"
 category: "Sacred Texts and Scriptures"
 author: "Kaliputra-Ashish and Kaliputra-Abhi"

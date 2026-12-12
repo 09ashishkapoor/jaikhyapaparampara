@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Kalabhairava Name 104: GosthasthaBhairavaAgranye - Meaning and Significance"
+title: "Kalabhairava Name 104: Foremost of the Bhairava Hosts"
 breadcrumbTitle: "GosthasthaBhairavaAgranye"
-description: "English meaning and spiritual significance of GosthasthaBhairavaAgranye, the 104th name of Lord Kalabhairava, honored as the foremost among Bhairavas and leader of Shiva's hosts."
+description: "The 104th name makes Bhairava foremost among the Bhairavas and leader of Shiva's hosts, a commanding guardian who keeps order in the assembly."
+metaDescription: "The 104th name makes Bhairava foremost among the Bhairavas and leader of Shiva's hosts, a commanding guardian who keeps order in the assembly."
 keywords: "GosthasthaBhairavaAgranye, Kalabhairava name 104, 108 names of Kalabhairava, Kalabhairava namavali meaning, GosthasthaBhairavaAgranye meaning, Kalabhairava devotional, meaning in English, Kalabhairava in English"
 category: "Sacred Texts and Scriptures"
 author: "Kaliputra-Ashish and Kaliputra-Abhi"

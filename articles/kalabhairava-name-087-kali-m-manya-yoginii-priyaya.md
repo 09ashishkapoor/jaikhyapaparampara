@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Kalabhairava Name 87: KaliMManyaYoginiiPriyaya - Meaning and Significance"
+title: "Kalabhairava Name 87: Beloved of the Kali Yoginis"
 breadcrumbTitle: "KaliMManyaYoginiiPriyaya"
-description: "English meaning and spiritual significance of KaliMManyaYoginiiPriyaya, the 87th name of Lord Kalabhairava, who is beloved of the Yoginis associated with Kali's sacred mandala."
+description: "The 87th name means beloved of the Yoginis of Kali's sphere: Bhairava is at home in the fierce Tantric circle where illusion is stripped away."
+metaDescription: "The 87th name means beloved of the Yoginis of Kali's sphere: Bhairava is at home in the fierce Tantric circle where illusion is stripped away."
 keywords: "KaliMManyaYoginiiPriyaya, Kalabhairava name 87, 108 names of Kalabhairava, Kalabhairava namavali meaning, KaliMManyaYoginiiPriyaya meaning, Kalabhairava devotional, meaning in English, Kalabhairava in English"
 category: "Sacred Texts and Scriptures"
 author: "Kaliputra-Ashish and Kaliputra-Abhi"

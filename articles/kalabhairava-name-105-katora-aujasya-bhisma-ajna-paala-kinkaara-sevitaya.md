@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Kalabhairava Name 105: KatoraAujasyaBhismaAjnaPaalaKinkaaraSevitaya - Meaning and Significance"
+title: "Kalabhairava Name 105: Served by Fearsome Attendants"
 breadcrumbTitle: "KatoraAujasyaBhismaAjnaPaalaKinkaaraSevitaya"
-description: "English meaning and spiritual significance of KatoraAujasyaBhismaAjnaPaalaKinkaaraSevitaya, the 105th name of Lord Kalabhairava, served by mighty attendants who enforce his stern command."
+description: "The 105th name shows Bhairava served by fierce and fearsome attendants who enforce his stern command, the exact power by which cosmic order is upheld."
+metaDescription: "The 105th name shows Bhairava served by fierce and fearsome attendants who enforce his stern command, the exact power by which cosmic order is upheld."
 keywords: "KatoraAujasyaBhismaAjnaPaalaKinkaaraSevitaya, Kalabhairava name 105, 108 names of Kalabhairava, Kalabhairava namavali meaning, KatoraAujasyaBhismaAjnaPaalaKinkaaraSevitaya meaning, Kalabhairava devotional, meaning in English, Kalabhairava in English"
 category: "Sacred Texts and Scriptures"
 author: "Kaliputra-Ashish and Kaliputra-Abhi"

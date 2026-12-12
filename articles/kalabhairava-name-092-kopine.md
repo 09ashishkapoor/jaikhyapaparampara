@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Kalabhairava Name 92: Kopine - Meaning and Significance"
+title: "Kalabhairava Name 92: Kopine, Wrath That Serves Dharma"
 breadcrumbTitle: "Kopine"
-description: "English meaning and spiritual significance of Kopine, the 92nd name of Lord Kalabhairava, whose righteous wrath destroys ignorance and restores cosmic order."
+description: "The 92nd name means wrath that serves dharma: Bhairava's fierce justice destroys ignorance and delusion, yet is purifying grace, not cruelty."
+metaDescription: "The 92nd name means wrath that serves dharma: Bhairava's fierce justice destroys ignorance and delusion, yet is purifying grace, not cruelty."
 keywords: "Kopine, Kalabhairava name 92, 108 names of Kalabhairava, Kalabhairava namavali meaning, Kopine meaning, Kalabhairava devotional, meaning in English, Kalabhairava in English"
 category: "Sacred Texts and Scriptures"
 author: "Kaliputra-Ashish and Kaliputra-Abhi"

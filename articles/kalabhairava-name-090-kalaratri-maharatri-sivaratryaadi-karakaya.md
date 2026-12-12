@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Kalabhairava Name 90: Kalaratri Maharatri Sivaratryaadi Karakaya - Meaning and Significance"
+title: "Kalabhairava Name 90: Bestower of Kalaratri and Maharatri"
 breadcrumbTitle: "Kalaratri Maharatri Sivaratryaadi Karakaya"
-description: "English meaning and spiritual significance of Kalaratri Maharatri Sivaratryaadi Karakaya, the 90th name of Lord Kalabhairava, who presides over Kalaratri, Maharatri, Shivaratri, and other sacred nights."
+description: "The 90th name makes Bhairava the power behind Kalaratri, Maharatri and Shivaratri, the sacred nights when dissolution and stillness open into awakening."
+metaDescription: "The 90th name makes Bhairava the power behind Kalaratri, Maharatri and Shivaratri, the sacred nights when dissolution and stillness open into awakening."
 keywords: "Kalaratri Maharatri Sivaratryaadi Karakaya, Kalabhairava name 90, 108 names of Kalabhairava, Kalabhairava namavali meaning, Kalaratri Maharatri Sivaratryaadi Karakaya meaning, Kalabhairava devotional, meaning in English, Kalabhairava in English"
 category: "Sacred Texts and Scriptures"
 author: "Kaliputra-Ashish and Kaliputra-Abhi"

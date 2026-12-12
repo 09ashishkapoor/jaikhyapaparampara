@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Kalabhairava Name 88: KahalaAdiMahaVaadyaAtalaTaandavaLaalasaya - Meaning and Significance"
+title: "Kalabhairava Name 88: Delight in the Tandava of Dissolution"
 breadcrumbTitle: "KahalaAdiMahaVaadyaAtalaTaandavaLaalasaya"
-description: "English meaning and spiritual significance of KahalaAdiMahaVaadyaAtalaTaandavaLaalasaya, the 88th name of Lord Kalabhairava, who delights in the great tandava of dissolution accompanied by mighty instruments."
+description: "The 88th name means delight in the great cosmic tandava: Bhairava rejoices as dissolution unfolds to the sound of mighty kahala instruments."
+metaDescription: "The 88th name means delight in the great cosmic tandava: Bhairava rejoices as dissolution unfolds to the sound of mighty kahala instruments."
 keywords: "KahalaAdiMahaVaadyaAtalaTaandavaLaalasaya, Kalabhairava name 88, 108 names of Kalabhairava, Kalabhairava namavali meaning, KahalaAdiMahaVaadyaAtalaTaandavaLaalasaya meaning, Kalabhairava devotional, meaning in English, Kalabhairava in English"
 category: "Sacred Texts and Scriptures"
 author: "Kaliputra-Ashish and Kaliputra-Abhi"
