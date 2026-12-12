@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "Bhabishya Malika Prophecies: 64 Yoginis, 2024 Slaughter, and the Lord's Return — Shyama Khyapa"
-breadcrumbTitle: "64 Yoginis Awaken, 2024 Prophecy Fulfilled"
-description: "Devotees from Jagannath Dham visit the ailing Guru Shyama Khyapa and discuss the prophecies of the Bhabishya Malika Puran — the awakening of the 64 Yoginis, the predicted great slaughter of 2024-25, the arrival of Kalki, and the protection offered to those who chant the Lord's name."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Bhabishya Malika, 64 Yoginis, Kalki, prophecy, 2024, Achyutananda Das"
+title: "Bhabishya Malika: 64 Yoginis, 2024 Slaughter and Kalki"
+breadcrumbTitle: "Bhabishya Malika and 64 Yoginis"
+description: "Devotees from Jagannath Dham bring the Bhabishya Malika to Guru Shyama Khyapa, who says the 64 Yoginis have awakened and 2024 and 2025 will be very difficult."
+metaDescription: "Devotees from Jagannath Dham bring the Bhabishya Malika to Guru Shyama Khyapa, who says the 64 Yoginis have awakened and 2024 and 2025 will be very difficult."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Bhabishya Malika, 64 Yoginis, Kalki, prophecy, 2024, Achyutananda Das, Jagannath Dham"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-17 13:46:00

@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "Ganga Sagar Part 2: Guru Shyama Khyapa on Kali Puja Miracles and Liberation"
-breadcrumbTitle: "Ganga Sagar Part 2 - Kali Puja Miracles"
-description: "Guru Shyama Khyapa shares 22 years of performing Kali Puja at Ganga Sagar, miraculous incidents with the living Goddess, and Mahadev's mantra that grants liberation to sinners."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Shyama Khyapa, Ganga Sagar, Kali Puja, Kapil Muni, Bhagirath, Liberation, Miracles, Bhadrakali"
+title: "Ganga Sagar Part 2: Shyama Khyapa on Kali Puja Miracles"
+breadcrumbTitle: "Ganga Sagar Part 2"
+description: "Guru Shyama Khyapa continues the Ganga Sagar story with Mahadev's liberation mantra and recalls 22 years of Kali Puja there and the Mother's interventions."
+metaDescription: "Guru Shyama Khyapa continues the Ganga Sagar story with Mahadev's liberation mantra and recalls 22 years of Kali Puja there and the Mother's interventions."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Shyama Khyapa, Ganga Sagar, Kali Puja, Kapil Muni, Bhagirath, Liberation, Miracles, Bhadrakali, Mahadev"
 category: "Guru Stories and Devotee Lives"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-15 11:48:00

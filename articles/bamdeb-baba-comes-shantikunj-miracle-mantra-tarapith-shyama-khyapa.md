@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "Bamdeb Baba Comes to Shantikunj: Gurudev's Miracle and the Mantra of Bamdeb"
-breadcrumbTitle: "Bamdeb Baba Arrives at Shantikunj"
-description: "Guru Shyama Khyapa marvels as Bamdeb Baba himself arrives at Shantikunj for a puja, shares the correct mantra for Bamdeb Baba, and describes the fearsome Leela of Baba at Tarapith."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Bamdeb Baba, Shantikunj, mantra Om Shri Bhagawate Bamdebaya Maheshwaraya, Tarapith, Ashtatara, eight forms of Tara"
+title: "Bamdeb Baba at Shantikunj: Mantra and Tarapith Leela"
+breadcrumbTitle: "Bamdeb Baba at Shantikunj"
+description: "Guru Shyama Khyapa calls Bamdeb Baba's arrival at Shantikunj a miracle, gives the correct mantra and recalls the fearsome Leela of Baba at Tarapith."
+metaDescription: "Guru Shyama Khyapa calls Bamdeb Baba's arrival at Shantikunj a miracle, gives the correct mantra and recalls the fearsome Leela of Baba at Tarapith."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Bamdeb Baba, Shantikunj, mantra Om Shri Bhagawate Bamdebaya Maheshwaraya, Tarapith, Ashtatara, eight forms of Tara, Leela"
 category: "Guru Stories and Devotee Lives"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-16 22:45:00

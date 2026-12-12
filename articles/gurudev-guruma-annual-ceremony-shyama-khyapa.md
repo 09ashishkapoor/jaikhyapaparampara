@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "Gurudev and Guruma | Annual Ceremony by Shyama Khyapa"
-breadcrumbTitle: "Gurudev and Guruma Annual Ceremony"
-description: "Guru Shyama Khyapa discusses the annual ceremony of Shiva and Parvati puja, his 30+ years of performing this ritual, the transformation from dark cremation ground pujas to today's ceremonies, and the role of a Guru."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, annual ceremony, Shiva, Parvati, Kali Puja, cremation ground, tantra"
+title: "Shiva and Parvati Annual Puja: Shyama Khyapa's 30 Years"
+breadcrumbTitle: "Shiva-Parvati Annual Puja"
+description: "Guru Shyama Khyapa contrasts today's Shiva and Parvati annual puja with decades of cremation-ground worship, saying a Guru protects disciples and takes sins."
+metaDescription: "Guru Shyama Khyapa contrasts today's Shiva and Parvati annual puja with decades of cremation-ground worship, saying a Guru protects disciples and takes sins."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, annual ceremony, Shiva, Parvati, Kali Puja, cremation ground, tantra, Mahakal"
 category: "Guru Stories and Devotee Lives"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-15 10:25:00

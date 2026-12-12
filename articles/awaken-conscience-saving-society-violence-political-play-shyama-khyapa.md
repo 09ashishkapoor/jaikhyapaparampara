@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "Awaken Your Conscience: Guru Shyama Khyapa on Saving Society from Violence and Political Play"
-breadcrumbTitle: "Awaken Your Conscience Message"
-description: "Guru Shyama Khyapa calls for awakening human conscience to end violence against teachers and doctors, criticizes political play in temples, and predicts a spiritual messenger will save society."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Shyama Khyapa, Conscience, Consciousness, Violence, Teachers, Doctors, Political Play, Temples, Initiation, Diksha, Spiritual Guide"
+title: "Awaken Conscience: Shyama Khyapa on Ending Violence"
+breadcrumbTitle: "Awaken Conscience"
+description: "Guru Shyama Khyapa says only an awakened conscience can stop violence against teachers and doctors, and criticizes temples turned into political ground."
+metaDescription: "Guru Shyama Khyapa says only an awakened conscience can stop violence against teachers and doctors, and criticizes temples turned into political ground."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Shyama Khyapa, Conscience, Consciousness, Violence, Teachers, Doctors, Political Play, Temples, Initiation, Diksha, Spiritual Guide, Health Workers"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-16 10:52:00

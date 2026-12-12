@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "The End of the World Part 1: Geopolitics, War, and Prophecy"
-breadcrumbTitle: "End of the World Part 1"
-description: "Guru Shyama Khyapa discusses the Russia-Ukraine war, Israel conflict, India-Pakistan tensions, and the looming threat of World War III, revealing the hidden forces behind global conflicts."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, World War III, Geopolitics, India Pakistan War, China, Bangladesh, Kashmir, Ajit Doval, Russia Ukraine, Israel, Prophecy"
+title: "World War III Prophecy: Shyama Khyapa on India's War Fronts"
+breadcrumbTitle: "World War III Prophecy"
+description: "Guru Shyama Khyapa says war has begun and World War III is at the door, weighing India's fronts with Pakistan, China and Bangladesh and Kashmir killings."
+metaDescription: "Guru Shyama Khyapa says war has begun and World War III is at the door, weighing India's fronts with Pakistan, China and Bangladesh and Kashmir killings."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, World War III, Geopolitics, India Pakistan War, China, Bangladesh, Kashmir, Ajit Doval, Russia Ukraine, Israel, Prophecy, 2.5-Front War"
 category: "Prophecy and World Events"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-10 10:47:00
