@@ -1,0 +1,95 @@
+name: analytics-querymap
+
+# One-off, manually dispatched export: page -> query map from the R2 raw store.
+#
+# Used to audit whether article titles match the queries Google actually shows
+# them for. The artefact is traffic-derived and therefore private: it is written
+# only to the private reports repository and the script runs quiet, so no query
+# or impression data ever appears in this public repository's logs.
+#
+# Reuses the same repository secrets and variables as analytics-report.yml:
+#   secrets: R2_ACCOUNT_ID, R2_BUCKET, R2_ACCESS_KEY_ID, R2_SECRET_ACCESS_KEY,
+#            REPORTS_DEPLOY_KEY
+#   variable: REPORTS_REPO
+
+on:
+  workflow_dispatch:
+    inputs:
+      days:
+        description: "Window length in days"
+        required: false
+        default: "28"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: analytics-querymap
+  cancel-in-progress: false
+
+jobs:
+  export:
+    name: Export the page/query map to the private reports repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version-file: .node-version
+
+      - name: Run analytics pipeline tests
+        run: npm run test:analytics
+
+      - name: Require a reports repository
+        env:
+          REPORTS_REPO: ${{ vars.REPORTS_REPO }}
+        run: |
+          if [ -z "$REPORTS_REPO" ]; then
+            echo "REPORTS_REPO is not set — this workflow writes only to the private reports repository." >&2
+            exit 1
+          fi
+
+      - name: Check out the reports repository
+        env:
+          REPORTS_DEPLOY_KEY: ${{ secrets.REPORTS_DEPLOY_KEY }}
+          REPORTS_REPO: ${{ vars.REPORTS_REPO }}
+        run: |
+          set -euo pipefail
+          install -d -m 700 "$HOME/.ssh"
+          printf '%s\n' "$REPORTS_DEPLOY_KEY" > "$HOME/.ssh/reports_key"
+          chmod 600 "$HOME/.ssh/reports_key"
+          GIT_SSH_COMMAND="ssh -i $HOME/.ssh/reports_key -o IdentitiesOnly=yes -o StrictHostKeyChecking=accept-new" \
+            git clone "git@github.com:${REPORTS_REPO}.git" "$RUNNER_TEMP/reports"
+
+      - name: Export the page/query map
+        env:
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_BUCKET: ${{ secrets.R2_BUCKET }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          QUERYMAP_DAYS: ${{ inputs.days }}
+        run: |
+          npm run analytics:querymap -- \
+            --reports-dir "$RUNNER_TEMP/reports" \
+            --days "${QUERYMAP_DAYS:-28}" \
+            --quiet
+
+      - name: Commit and push
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/reports"
+          git config user.name "analytics-bot"
+          git config user.email "analytics-bot@users.noreply.github.com"
+          git add reports
+          if git diff --cached --quiet; then
+            echo "No querymap changes."
+            exit 0
+          fi
+          git commit -m "querymap: $(date -u +%F)"
+          GIT_SSH_COMMAND="ssh -i $HOME/.ssh/reports_key -o IdentitiesOnly=yes -o StrictHostKeyChecking=accept-new" \
+            git push origin HEAD:main
