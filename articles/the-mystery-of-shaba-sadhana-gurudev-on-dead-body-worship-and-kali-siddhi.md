@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "The Mystery of Shaba Sadhana: Gurudev on Dead-Body Worship, Kali Siddhi, and Cremation Ground Guardians"
+title: "Shaba Sadhana: Dead-Body Worship and Kali Siddhi"
 breadcrumbTitle: "Shaba Sadhana & Kali Siddhi"
-description: "A profound dialogue with Guru Shyama Khyapa revealing the esoteric secrets of Shaba Sadhana (dead-body worship), the necessity of Mother Kali worship before Goddess Tara, the fierce protectors of the cremation ground, and the supernatural experiences of 32 years of tantraric spiritual practice."
-keywords: "Guru Deva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Shaba Sadhana, Dead Body Worship, Kali Siddhi, Mother Kali, Goddess Tara, Smashan Kali, Cremation Ground, Tandava, Tantra Rituals, Spiritual Success, Mahavidya"
+description: "Guru Shyama Khyapa reveals Shaba Sadhana's secrets: dead-body worship, Kali worship before Tara, cremation-ground guardians, and 32 years of tantra practice."
+metaDescription: "Guru Shyama Khyapa reveals Shaba Sadhana's secrets: dead-body worship, Kali worship before Tara, cremation-ground guardians, and 32 years of tantra practice."
+keywords: "Guru Deva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Shaba Sadhana, Dead Body Worship, Kali Siddhi, Mother Kali, Goddess Tara, Smashan Kali, Cremation Ground, Tandava, Tantra Rituals, Spiritual Success, Mahavidya, bamboo stick, 32 years"
 category: "Guru Stories and Devotee Lives"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-06

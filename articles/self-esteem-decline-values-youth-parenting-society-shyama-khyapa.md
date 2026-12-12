@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "Self-Esteem and the Decline of Values — Guru Shyama Khyapa on Youth, Parenting, and Society"
-breadcrumbTitle: "Self-Esteem and Decline of Values"
-description: "Guru Shyama Khyapa delivers a powerful talk on the loss of self-esteem among today's youth, the role of mobile phones and politics in moral decline, and the urgent need to revive values in families."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, self-esteem, Atma-maryada, youth, parenting, mobile phone addiction, society, values, moral decline"
+title: "Self-Esteem: Shyama Khyapa on Youth, Parenting and Values"
+breadcrumbTitle: "Self-Esteem and Youth"
+description: "Guru Shyama Khyapa says self-esteem means respecting one's own soul, and warns that phones, absent parenting and politics are eroding it in the young."
+metaDescription: "Guru Shyama Khyapa says self-esteem means respecting one's own soul, and warns that phones, absent parenting and politics are eroding it in the young."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, self-esteem, Atma-maryada, youth, parenting, mobile phone addiction, society, values, moral decline, suicide, drug addiction"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-17 06:46:00

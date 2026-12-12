@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "Maha Ashtami Rituals and Significance: A Special Message from Gupta Sadhak Shyama Khyapa"
-breadcrumbTitle: "Maha Ashtami Rituals and Significance"
-description: "Guru Shyama Khyapa explains the spiritual significance of Maha Ashtami during Durga Puja, including prohibited practices, the worship of Ashta Shakti, Dash Dikpal, Sandhi Puja, and weather forecast for the Puja period."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Shyama Khyapa, Maha Ashtami, Durga Puja, Ashta Shakti, Dash Dikpal, Sandhi Puja, Chamunda, Khyapa Parampara"
+title: "Maha Ashtami: Shyama Khyapa on Rituals and Prohibitions"
+breadcrumbTitle: "Maha Ashtami Rituals"
+description: "Guru Shyama Khyapa explains Maha Ashtami: forbidden practices, Ashta Shakti, Dash Dikpal and Sandhi Puja, plus the Puja-period weather forecast."
+metaDescription: "Guru Shyama Khyapa explains Maha Ashtami: forbidden practices, Ashta Shakti, Dash Dikpal and Sandhi Puja, plus the Puja-period weather forecast."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Shyama Khyapa, Maha Ashtami, Durga Puja, Ashta Shakti, Dash Dikpal, Sandhi Puja, Chamunda, Khyapa Parampara, Chandi Path, Bali"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-15 10:29:00

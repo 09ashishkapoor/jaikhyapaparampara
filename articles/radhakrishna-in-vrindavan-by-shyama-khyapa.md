@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "Radhakrishna in Vrindavan by Shyama Khyapa"
+title: "Radha's Lament in Vrindavan: The Radhikar Bilap Kirtan"
 breadcrumbTitle: "Radhakrishna Vrindavan"
-description: "Gurubaba Shyama Khyapa narrates a beautiful and lesser-known story of Radhika's lamentation in Vrindavan when Krishna did not visit her kunj on a full moon night."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Shyama Khyapa, Radha, Krishna, Vrindavan, Nidhivan, Khyapa Parampara"
+description: "Gurubaba Shyama Khyapa narrates Radhikar Bilap: Radha's lament on a full-moon night when Krishna does not visit her kunja, and its link to Nidhivan."
+metaDescription: "Gurubaba Shyama Khyapa narrates Radhikar Bilap: Radha's lament on a full-moon night when Krishna does not visit her kunja, and its link to Nidhivan."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Shyama Khyapa, Radha, Krishna, Vrindavan, Nidhivan, Khyapa Parampara, Radhikar Bilap, Padavali Kirtan"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-17 00:04:00

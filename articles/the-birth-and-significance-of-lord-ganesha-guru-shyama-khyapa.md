@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "The Birth and Significance of Lord Ganesha: Guru Shyama Khyapa"
+title: "Ganesh Chaturthi: The Birth and Meaning of Lord Ganesha"
 breadcrumbTitle: "Ganesh Chaturthi Significance"
-description: "On the occasion of Ganesh Chaturthi, Guru Shyama Khyapa explains the profound stories behind the birth of Lord Ganesha, his identification with Lord Narayana, and the significance of his unique form."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Ganesh Chaturthi, Lord Ganesha, Parvati, Shiva, Siddhivinayak, Durva grass, Kartikeya"
+description: "On Ganesh Chaturthi, Guru Shyama Khyapa explains Ganesha's birth from Parvati, Shiva's beheading, Brahma's elephant head, and why he is honoured first."
+metaDescription: "On Ganesh Chaturthi, Guru Shyama Khyapa explains Ganesha's birth from Parvati, Shiva's beheading, Brahma's elephant head, and why he is honoured first."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Ganesh Chaturthi, Lord Ganesha, Parvati, Shiva, Siddhivinayak, Durva grass, Kartikeya, Narayana, Ekadanta"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-15 11:09:00

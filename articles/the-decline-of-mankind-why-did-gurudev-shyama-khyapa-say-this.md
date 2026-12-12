@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "The Decline of Mankind: Why Did Gurubaba Shyama Khyapa Say This?"
+title: "Decline of Mankind: Gurudev on Divorce and Family Breakdown"
 breadcrumbTitle: "Decline of Mankind"
-description: "Guru Shyama Khyapa discusses the alarming decline in modern society, divorce epidemic, family breakdowns, mobile phones, Western influences, disrespect for parents, and loss of character and conscience."
-keywords: "Guru Deva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Decline of Society, Divorce, Family Problems, Modern Society, Western Culture, Spiritual Teaching"
+description: "Guru Shyama Khyapa traces society's decline to divorce, broken families, mobile phones and lost conscience, and calls for a return to traditional values."
+metaDescription: "Guru Shyama Khyapa traces society's decline to divorce, broken families, mobile phones and lost conscience, and calls for a return to traditional values."
+keywords: "Guru Deva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Decline of Society, Divorce, Family Problems, Modern Society, Western Culture, Spiritual Teaching, old age homes, conscience"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-05

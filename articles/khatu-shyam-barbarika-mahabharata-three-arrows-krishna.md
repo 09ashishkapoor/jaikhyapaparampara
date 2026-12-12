@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "Khatu Shyam and the Untold Story of Barbarika: The Greatest Witness of the Mahabharata War"
-breadcrumbTitle: "Khatu Shyam Barbarika Mahabharata Story"
-description: "Guru Shyama Khyapa recounts the fascinating story of Barbarika—grandson of Bhima and son of Ghatotkacha—who could end the Kurukshetra war in a single day with three arrows, was asked to sacrifice his head by Lord Krishna, watched the entire war from a hilltop, and was blessed to be worshipped as Khatu Shyam in the Kali Yuga."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Khatu Shyam, Barbarika, Mahabharata, Ghatotkacha, Bhima, Hidimba, Kurukshetra, three arrows, Krishna, Sudarshana Chakra, Rajasthan, Kali Yuga"
+title: "Khatu Shyam: Barbarika, the Mahabharata's Greatest Witness"
+breadcrumbTitle: "Khatu Shyam and Barbarika"
+description: "Guru Shyama Khyapa tells how Barbarika, son of Ghatotkacha, could end the Kurukshetra war in a day, gave his head to Krishna, and became Khatu Shyam."
+metaDescription: "Guru Shyama Khyapa tells how Barbarika, son of Ghatotkacha, could end the Kurukshetra war in a day, gave his head to Krishna, and became Khatu Shyam."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Khatu Shyam, Barbarika, Mahabharata, Ghatotkacha, Bhima, Hidimba, Kurukshetra, three arrows, Krishna, Sudarshana Chakra, Rajasthan, Kali Yuga, peepal tree, Alambazar"
 category: "Guru Stories and Devotee Lives"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-16 22:21:00

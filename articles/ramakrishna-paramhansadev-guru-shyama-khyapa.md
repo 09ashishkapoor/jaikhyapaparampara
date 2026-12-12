@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "Sri Ramakrishna Paramhansa Dev: Divine Insights by Guru Baba Shyama Khyapa"
+title: "Ramakrishna Paramhansa: His Gurus, Tantra and Vivekananda"
 breadcrumbTitle: "Ramakrishna Dev"
-description: "A discussion on the life, spiritual practices, and gurus of Shri Shri Ramakrishna Paramhansa Dev by Guru Baba Shyama Khyapa."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Ramakrishna Paramhansa Dev, Guru Baba Shyama Khyapa, Vivekananda, Tantra, Dakshineshwar, Bhairabi Maa, Totapuri, spiritual practices"
+description: "Guru Baba Shyama Khyapa discusses Sri Ramakrishna's life and sadhana, his gurus Bhairabi Maa, Totapuri and Govinda Rai, and his power transfer to Vivekananda."
+metaDescription: "Guru Baba Shyama Khyapa discusses Sri Ramakrishna's life and sadhana, his gurus Bhairabi Maa, Totapuri and Govinda Rai, and his power transfer to Vivekananda."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Ramakrishna Paramhansa Dev, Guru Baba Shyama Khyapa, Vivekananda, Tantra, Dakshineshwar, Bhairabi Maa, Totapuri, spiritual practices, Govinda Rai, Rani Rashmoni"
 category: "Guru Stories and Devotee Lives"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2025-12-27

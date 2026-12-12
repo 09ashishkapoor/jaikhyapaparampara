@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "The Power of Faith: How Guru Shyama Khyapa's Blessing Secured a Devotee's Career"
+title: "Arpan Chatterjee's Job: A Blessing from Shyama Khyapa"
 breadcrumbTitle: "Faith and Career Success"
-description: "Arpan Chatterjee shares how a simple phone call to Guru Shyama Khyapa led to his success in a difficult job interview at American Express and his subsequent visit to offer gratitude."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Arpan Chatterjee, Career Success, Faith, American Express, Spiritual Connection, Damodar Shila, Gratitude, Gurgaon, Behala"
+description: "Arpan Chatterjee recalls calling Guru Shyama Khyapa before a tough American Express interview, crediting his success to that blessing and offering gratitude."
+metaDescription: "Arpan Chatterjee recalls calling Guru Shyama Khyapa before a tough American Express interview, crediting his success to that blessing and offering gratitude."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Arpan Chatterjee, Career Success, Faith, American Express, Spiritual Connection, Damodar Shila, Gratitude, Gurgaon, Behala, first salary, interview"
 category: "Guru Stories and Devotee Lives"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-15 10:21:00
