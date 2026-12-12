@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "Dasha Mahavidya: The Ten Great Wisdoms Explained"
+title: "Dasha Mahavidya Origin: Durga, Vishnu and Ganesha"
 breadcrumbTitle: "Dasha Mahavidya"
-description: "Guru Baba Shyama Khyapa explains the origin and significance of the Dasha Mahavidya, the ten aspects of the Divine Mother, with stories from Hindu mythology."
-keywords: "Guru Deva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara"
+description: "Guru Shyama Khyapa tells the origin story of the Dasha Mahavidya: Durga holding Vishnu in her womb, Shiva's beheading of Narayana, and the ten fierce forms."
+metaDescription: "Guru Shyama Khyapa tells the origin story of the Dasha Mahavidya: Durga holding Vishnu in her womb, Shiva's beheading of Narayana, and the ten fierce forms."
+keywords: "Guru Deva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Dasha Mahavidya, Ganesha"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-05

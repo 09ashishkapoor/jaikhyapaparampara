@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "The Legend of Netaji Subhas Chandra Bose: Is He Still Alive?"
+title: "Netaji Subhas Chandra Bose: Sightings and the Gyanganj Claim"
 breadcrumbTitle: "Netaji Subhas Chandra Bose"
-description: "Guru Shyama Khyapa shares his personal experiences and spiritual conviction that Netaji Subhas Chandra Bose is alive in Gyanganj and will return to India."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Netaji Subhas Chandra Bose, Gyanganj, Baradacharan Majumdar, Independence Movement, Gyanganj Mystery, Khechari Mudra, Bharat Mata"
+description: "Guru Shyama Khyapa recalls seeing Netaji Subhas Chandra Bose in person and explains why he is certain Netaji lives on in the hidden realm of Gyanganj."
+metaDescription: "Guru Shyama Khyapa recalls seeing Netaji Subhas Chandra Bose in person and explains why he is certain Netaji lives on in the hidden realm of Gyanganj."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Netaji Subhas Chandra Bose, Gyanganj, Baradacharan Majumdar, Independence Movement, Gyanganj Mystery, Khechari Mudra, Bharat Mata, Baranabhat, Gopal Bhattacharya"
 category: "Discourses, Questions & Practical Life"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-15 10:13:00

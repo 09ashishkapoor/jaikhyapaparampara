@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "Satyanveshi: Gurudev's Water Calculation Method and Kriya Yoga for Seeing the Future"
-breadcrumbTitle: "Satyanveshi - Water Calculation Method"
-description: "Guru Shyama Khyapa reveals his unique method of water calculation (Jal-Ganana) using a stone bowl to see future events, and explains the transition from Kali Yuga to Satya Yuga."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Shyama Khyapa, Satyanveshi, Water Calculation, Kriya Yoga, Kali Yuga, Satya Yuga, Prophecy, Khyapa Parampara"
+title: "Satyanveshi: Water Calculation for Seeing the Future"
+breadcrumbTitle: "Satyanveshi Water Calculation"
+description: "Guru Shyama Khyapa describes his Kriya Yoga water calculation, reading coming events in a stone bowl, and explains the Kali Yuga to Satya Yuga transition."
+metaDescription: "Guru Shyama Khyapa describes his Kriya Yoga water calculation, reading coming events in a stone bowl, and explains the Kali Yuga to Satya Yuga transition."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Shyama Khyapa, Satyanveshi, Water Calculation, Kriya Yoga, Kali Yuga, Satya Yuga, Prophecy, Khyapa Parampara, Kedarnath"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-10 10:19:00

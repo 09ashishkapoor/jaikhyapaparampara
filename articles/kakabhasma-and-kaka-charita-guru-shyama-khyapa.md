@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Kakabhasma and Kaka-charita | Guru Shyama Khyapa"
-breadcrumbTitle: "Kakabhasma and Kaka-charita"
-description: "Guru Shyama Khyapa explains the legendary story of Kak Bhasma (Crow Ash) and Kak Charit (Crow Character), teaching profound lessons about spiritual humility, the importance of duty, and the occult practices used for divination."
+title: "Kak Bhasma and Kak Charit: Crow Ash Story and Divination"
+breadcrumbTitle: "Kak Bhasma and Kak Charit"
+description: "Guru Shyama Khyapa tells the Kak Bhasma story of a proud sadhu humbled by a butcher, then describes Kak Charit, the crow-based divination used at Tara Pith."
+metaDescription: "Guru Shyama Khyapa tells the Kak Bhasma story of a proud sadhu humbled by a butcher, then describes Kak Charit, the crow-based divination used at Tara Pith."
 keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Shyama Khyapa, Kak Bhasma, Crow Ash, Kak Charit, Crow Character, Tantra, Tarapith, Spiritual Lessons, Occult, Divination, Khyapa Parampara"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"

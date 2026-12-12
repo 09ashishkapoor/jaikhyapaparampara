@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "Was Gurudev a Devotee of Thakur Since Childhood? Spiritual Journey Revealed"
+title: "Shyama Khyapa's Childhood: Krishna Devotion to Tantra"
 breadcrumbTitle: "Childhood Devotion Journey"
-description: "Guru Shyama Khyapa shares his spiritual journey from childhood devotion to Krishna to becoming a Tantric practitioner. He recounts his father's devotion, the transition to Tantra Sadhana, and his connection with Jagannath of Puri."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Childhood, Devotion, Krishna, Tantra, Jagannath, Puri, Spiritual Journey"
+description: "Guru Shyama Khyapa recalls a Krishna-devoted childhood, his father's daily kirtan, and the grief that turned him toward Dashmahavidya and Tantra sadhana."
+metaDescription: "Guru Shyama Khyapa recalls a Krishna-devoted childhood, his father's daily kirtan, and the grief that turned him toward Dashmahavidya and Tantra sadhana."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Childhood, Devotion, Krishna, Tantra, Jagannath, Puri, Spiritual Journey, Gopal Tantra"
 category: "Guru Stories and Devotee Lives"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-16 10:12:00

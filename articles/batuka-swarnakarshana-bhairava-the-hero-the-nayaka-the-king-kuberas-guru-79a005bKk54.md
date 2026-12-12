@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Batuka Swarnakarshana Bhairava: The Hero (Nayaka), the King of Samsara, and Kubera’s Guru"
+title: "Swarnakarshana Bhairava: King of Samsara, Kubera's Guru"
 breadcrumbTitle: "Batuka Swarnakarshana Bhairava"
-description: "Shri Praveen Radhakrishna explains why Batuka Swarnakarshana Bhairava is the correct form for seekers living in *Samsara* with desires, how Kubera’s wealth is “borrowed,” and why one must go to the Source of wealth through Bhairava rather than getting trapped in karmic bargains and distractions."
+description: "Shri Praveen Radhakrishna explains why Batuka Swarnakarshana Bhairava suits seekers still in Samsara and why he is Kubera's Guru and the source of wealth."
+metaDescription: "Shri Praveen Radhakrishna explains why Batuka Swarnakarshana Bhairava suits seekers still in Samsara and why he is Kubera's Guru and the source of wealth."
 keywords: "Shri Praveen Radhakrishna, Bhairava, Khyapa Parampara, Khepa Tradition, Batuka Swarnakarshana Bhairava, Swarna Akarshana Bhairava, Kubera, Mahalakshmi, Dhanada, wealth, Samsara, karma, Fifth Head, Brahma, Mahadeva, Smashana, Nayaka"
 category: "Spiritual Teachings and Philosophy"
 author: "??? Shri Praveen Radhakrishna"
