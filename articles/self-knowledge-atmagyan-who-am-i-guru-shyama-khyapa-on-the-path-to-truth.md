@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Self-knowledge (Atmagyan): Who Am I? Guru Shyama Khyapa on the Path to Truth"
-breadcrumbTitle: "Self-knowledge and Atonement"
-description: "Guru Shyama Khyapa discusses the true meaning of Self-knowledge (Atmagyan), the power of divine touch, and the misconception of atonement for sins, emphasizing faith and accountability."
+title: "Can a Guru's Blessing Restore Sight? Shyama Khyapa's Answer"
+breadcrumbTitle: "Healing and the Fakir's Miracle"
+description: "A devotee asks Guru Shyama Khyapa whether an elderly woman's sight was restored by his blessing, and the Guru answers with a fakir's proverb about miracles."
+metaDescription: "A devotee asks Guru Shyama Khyapa whether an elderly woman's sight was restored by his blessing, and the Guru answers with a fakir's proverb about miracles."
 keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Atmagyan, Self-knowledge, Who am I, Sadhana, Omkar, Aum, Karma, Sin, Atonement, Prayaschit, Divine Touch, Healing, Faith, Accountability"
 category: "Guru Stories and Devotee Lives"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
