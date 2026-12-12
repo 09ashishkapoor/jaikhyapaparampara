@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "Durga to Defeat Demons | Guptasadhak Shyamakhyapa Provides Information"
-breadcrumbTitle: "Durga to Defeat Demons"
-description: "Gurudev discusses the significance of Goddess Durga/Chandi worship in the current global context of natural disasters and conflicts. Explains the need for Homa-Yagna to awaken the Mother."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Durga, Chandi, Mahishasura, demon, Homa Yagna, natural disaster"
+title: "Chandi Path and Homa to Awaken Durga to End Conflict"
+breadcrumbTitle: "Chandi Homa to Awaken Durga"
+description: "Guru Shyama Khyapa says global disasters and human conflict call for Chandi worship and Homa-Yagna, so the Mother awakens as she did against Mahishasura."
+metaDescription: "Guru Shyama Khyapa says global disasters and human conflict call for Chandi worship and Homa-Yagna, so the Mother awakens as she did against Mahishasura."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Durga, Chandi, Mahishasura, demon, Homa Yagna, natural disaster, Chandi Path"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-15 10:20:00

@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Gurudev's Sacred Journey to Tarapith — Spiritual Enlightenment and Mother's Presence"
-breadcrumbTitle: "Gurudev's Sacred Journey to Tarapith"
-description: "Guru Shyama Khyapa and Dr. Sujit Kar share the profound spiritual experience of their visit to Tarapith — the sacred connection with Mother Tara, the restlessness of the Guru, and the power of fulfilled promises."
+title: "Gurudev's Journey to Tarapith and Mother Tara's Presence"
+breadcrumbTitle: "Journey to Tarapith"
+description: "Guru Shyama Khyapa and Dr. Sujit Kar describe their Tarapith pilgrimage, Matri Darshan there, and the Guru's restlessness to carry devotees' troubles to Tara."
+metaDescription: "Guru Shyama Khyapa and Dr. Sujit Kar describe their Tarapith pilgrimage, Matri Darshan there, and the Guru's restlessness to carry devotees' troubles to Tara."
 keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Tarapith, Mother Tara, Bamdev Baba, Dr. Sujit Kar, Mundamalinitola, pilgrimage, Matri Darshan, cremation ground"
 category: "Guru Stories and Devotee Lives"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"

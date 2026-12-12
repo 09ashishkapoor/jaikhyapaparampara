@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Gurudev's Enlightenment About Mother Tara: A Tarapith Pilgrimage"
-breadcrumbTitle: "Mother Tara Enlightenment Tarapith"
-description: "Guru Shyama Khyapa shares his profound experiences from a recent pilgrimage to Tarapith, including his fear of Ma Tara, the sacred Shila mystery, and a 300-year-old sacrificial blade."
+title: "Tarapith Pilgrimage: Gurudev on Ma Tara and the Shila"
+breadcrumbTitle: "Ma Tara and the Shila"
+description: "Guru Shyama Khyapa describes his Tarapith pilgrimage, his fear of Ma Tara, why Bama Khepa said the Shila must not be seen or touched, and a Kapalika-era blade."
+metaDescription: "Guru Shyama Khyapa describes his Tarapith pilgrimage, his fear of Ma Tara, why Bama Khepa said the Shila must not be seen or touched, and a Kapalika-era blade."
 keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Mother Tara, Tarapith, Shashan Kali, Bama Khepa, Shila, Brahmasila, Mundomalitola, Homa, world peace, Mahavidya, Kapalika"
 category: "Guru Stories and Devotee Lives"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"

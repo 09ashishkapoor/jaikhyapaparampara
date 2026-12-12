@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Guru Shyama Khyapa and Dr. Sujib Kar on Extreme Heat and the Delayed Monsoon"
+title: "Delayed Monsoon: Gurudev and Dr. Sujib Kar on Extreme Heat"
 breadcrumbTitle: "Extreme Heat and Delayed Monsoon"
-description: "Guru Shyama Khyapa and Dr. Sujib Kar explain how desert greening and unchecked global warming have pushed moisture away from the monsoon core, leaving the region parched until mid-July while heat deaths climb."
+description: "Dr. Sujib Kar explains why the monsoon is late: greening the Thar Desert has weakened the low pressure, and global warming is driving heat deaths."
+metaDescription: "Dr. Sujib Kar explains why the monsoon is late: greening the Thar Desert has weakened the low pressure, and global warming is driving heat deaths."
 keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Climate Change, Extreme Heat, Khyapa Parampara, Dr. Sujib Kar, Monsoon Delay, Global Warming, Thar Desert, Rain Forecast"
 category: "Spiritual Teachings and Philosophy"
 author: "??? Gupta Sadhak Shyama Khyapa"

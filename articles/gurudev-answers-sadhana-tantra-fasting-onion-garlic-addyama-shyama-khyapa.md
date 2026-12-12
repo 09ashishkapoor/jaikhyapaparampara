@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Gurudev Answers Devotee Questions — Sadhana, Tantra, Fasting, Onion Garlic, and Addya Ma Temple"
-breadcrumbTitle: "Gurudev Answers Devotee Questions"
-description: "Guru Shyama Khyapa answers important questions on home sadhana, the difference between Vidya and Avidya Tantra, the spiritual science of fasting, onion and garlic in practice, mantra chanting, and the Addya Ma temple near Dakshineswar."
+title: "Gurudev on Sadhana, Fasting and the Addya Ma Temple"
+breadcrumbTitle: "Sadhana, Fasting, Addya Ma"
+description: "Guru Shyama Khyapa answers questions on home sadhana, Vidya and Avidya Tantra, fasting and Prana, onion and garlic, and the Addya Ma temple near Dakshineswar."
+metaDescription: "Guru Shyama Khyapa answers questions on home sadhana, Vidya and Avidya Tantra, fasting and Prana, onion and garlic, and the Addya Ma temple near Dakshineswar."
 keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Sadhana, Tantra Vidya, Avidya Tantra, fasting, onion garlic, Mantra, Addya Ma temple, Dakshineswar, spiritual practice"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"

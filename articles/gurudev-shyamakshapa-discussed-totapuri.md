@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "Gurudev Shyamakshapa Discussed Totapuri"
+title: "Guru Shyama Khyapa on Totapuri, Ramakrishna's Guru"
 breadcrumbTitle: "Totapuri's Teachings"
-description: "Guru Shyama Khyapa discusses Totapuri, the Vedantic guru of Sri Ramakrishna Paramahamsa, his background, teachings on Advaita Vedanta, and how he influenced Ramakrishna's realization of the harmony of all religions."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Totapuri, Ramakrishna Paramahamsa, Vedanta, Harmony of Religions"
+description: "Guru Shyama Khyapa recounts how Totapuri, a Naga sadhu from Punjab, spent 40 years in Himalayan sadhana and challenged Ramakrishna's devotion with Advaita."
+metaDescription: "Guru Shyama Khyapa recounts how Totapuri, a Naga sadhu from Punjab, spent 40 years in Himalayan sadhana and challenged Ramakrishna's devotion with Advaita."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Totapuri, Ramakrishna Paramahamsa, Vedanta, Harmony of Religions, Advaita Vedanta, Dakshineswar"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-14 10:12:00

@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "Goddess Durga - The Supreme Destroyer of Distress: Guru Shyama Khyapa's Profound Teaching on the Divine Mother's Nature and Power"
-breadcrumbTitle: "Goddess Durga - Destroyer of Distress"
-description: "Guru Shyama Khyapa reveals the deep mystical truth about Goddess Durga, her relationship with Kali and Tara, her 64 yoginis, and why she is the root of all goddess worship. Recorded after performing Durga Puja consecration."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Goddess Durga, Kali, Tara, Goddess Worship, Tantra, Bengal Spirituality, Khyapa Parampara"
+title: "Goddess Durga: Root of Kali, Tara and the Ten Mahavidyas"
+breadcrumbTitle: "Goddess Durga and Mahavidyas"
+description: "Guru Shyama Khyapa explains why Durga is the destroyer of distress, how Kali, Tara and the ten Mahavidyas emerge from her, and why the 64 Yoginis matter."
+metaDescription: "Guru Shyama Khyapa explains why Durga is the destroyer of distress, how Kali, Tara and the ten Mahavidyas emerge from her, and why the 64 Yoginis matter."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Goddess Durga, Kali, Tara, Goddess Worship, Tantra, Bengal Spirituality, Khyapa Parampara, Kaushiki"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-09

@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Gurubaba Shyama Khyapa Answers Devotees' Questions: On Religion, Karma, and Dharma"
-breadcrumbTitle: "Devotees' Questions Answered"
-description: "Guru Shyama Khyapa addresses questions from devotees on who created religion, the nature of Karma and Dharma, recommended mantras for women, achieving divine power, vegetarianism in Sanatan Dharma, and communicating with the deceased."
+title: "Gurudev on Religion, Karma, Dharma and Mantra Practice"
+breadcrumbTitle: "Religion, Karma, Dharma"
+description: "Guru Shyama Khyapa says man created religion and gods, explains the link between karma and dharma, and recommends mantras by gender, diet and the dead."
+metaDescription: "Guru Shyama Khyapa says man created religion and gods, explains the link between karma and dharma, and recommends mantras by gender, diet and the dead."
 keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Religion, Karma, Dharma, Mantras, Divine Power, Sanatan Dharma"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
