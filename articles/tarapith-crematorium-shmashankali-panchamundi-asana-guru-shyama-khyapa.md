@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "Tarapith Crematorium: The Sacred Seat of Shmashankali and Panchamundi Asana"
-breadcrumbTitle: "Tarapith Crematorium and Shmashankali"
-description: "Guru Shyama Khyapa reveals the secrets of Mundamali Tola at Tarapith, explaining the significance of Maa Shmashaneshwari, the Panchamundi Asana, and the spiritually active cremation ground."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Shyama Khyapa, Tarapith, Shmashankali, Shmashaneshwari, Panchamundi Asana, Mundamali Tola, Kali, Tara, Khyapa Parampara"
+title: "Panchamundi Asana at Tarapith: The Seat of Shmashaneshwari"
+breadcrumbTitle: "Tarapith Panchamundi Asana"
+description: "Guru Shyama Khyapa explains Mundamali Tola at Tarapith, the Panchamundi Asana made of five skulls, Maa Shmashaneshwari, and her oneness with Maa Tara."
+metaDescription: "Guru Shyama Khyapa explains Mundamali Tola at Tarapith, the Panchamundi Asana made of five skulls, Maa Shmashaneshwari, and her oneness with Maa Tara."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Shyama Khyapa, Tarapith, Shmashankali, Shmashaneshwari, Panchamundi Asana, Mundamali Tola, Kali, Tara, Khyapa Parampara, Bamdeb Baba"
 category: "Guru Stories and Devotee Lives"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-09

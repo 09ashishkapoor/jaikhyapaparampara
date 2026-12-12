@@ -1,15 +1,15 @@
 ---
 layout: article
-title: "Warning from the Secret Saint Shyamakhapa: Rituals for World Peace During Times of Crisis"
+title: "Mahamrityunjaya Yagya for World Peace: Gurudev's Warning"
 breadcrumbTitle: "Warning: Rituals for World Peace"
-description: "Guru Shyama Khyapa performs Mahamrityunjaya Yagya for world peace during the COVID-19 pandemic, warning about biological warfare, natural disasters, and the collective karma of humanity."
+description: "Guru Shyama Khyapa performs the Mahamrityunjaya Yagya for world peace, warning of biological warfare, locusts, storms, and humanity's collective karma."
 keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Shyama Khyapa, Mahamrityunjaya Yagya, World Peace, COVID-19, Pandemic, Biological Warfare, Nature Crisis, Amphan Cyclone, Locusts, Spiritual Warning, Khyapa Parampara"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-15 10:01:00
 readingTime: 4
 contentNotice: "health-disaster"
-metaDescription: "Guru Shyama Khyapa's world-peace rituals during COVID-19, framed with health and crisis context."
+metaDescription: "Guru Shyama Khyapa performs the Mahamrityunjaya Yagya for world peace, warning of biological warfare, locusts, storms, and humanity's collective karma."
 inBrief: "This article records Guru Shyama Khyapa's Mahamrityunjaya Yagya and world-peace prayers during COVID-19 and wider crisis fears."
 keyPoints:
   - "Centers ritual prayer and collective spiritual responsibility."

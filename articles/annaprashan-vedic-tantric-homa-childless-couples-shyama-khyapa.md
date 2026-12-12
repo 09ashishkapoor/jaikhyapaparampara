@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Annaprashan and Spiritual Healing: Vedic-Tantric Methods for Childless Couples"
-breadcrumbTitle: "Annaprashan Ceremony and Spiritual Healing"
-description: "Guru Shyama Khyapa explains the Annaprashan (first rice-eating ceremony) for children born through divine blessing, and discusses the combination of Vedic and Tantric methods for spiritual healing."
+title: "Annaprashan: Vedic-Tantric Homa for Childless Couples"
+breadcrumbTitle: "Annaprashan and Homa"
+description: "Guru Shyama Khyapa explains the Annaprashan first-rice ceremony and the Vedic-Tantric Homa behind children born through divine blessing, and his guru lineage."
+metaDescription: "Guru Shyama Khyapa explains the Annaprashan first-rice ceremony and the Vedic-Tantric Homa behind children born through divine blessing, and his guru lineage."
 keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Annaprashan, Vedic Tantric methods, Homa fire ritual, Maha Mrityunjaya, childless couples, Durgaprasanna Paramhansa, Bamdeb Baba"
 category: "Guru Stories and Devotee Lives"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"

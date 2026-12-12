@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "The Truth About Ambubachi: Science vs. Superstition"
+title: "Ambubachi at Kamakhya: Myth, Meaning and Mother Earth"
 breadcrumbTitle: "Ambubachi Truths"
-description: "Guru Baba Shyama Khyapa debunks common myths about Ambubachi and explains its true scientific and spiritual significance as a period of honoring Mother Earth's cycle."
+description: "Guru Shyama Khyapa separates myth from meaning in Ambubachi: preserving rainwater, the Earth's cycle, and why the Kamakhya temple closes for three days."
+metaDescription: "Guru Shyama Khyapa separates myth from meaning in Ambubachi: preserving rainwater, the Earth's cycle, and why the Kamakhya temple closes for three days."
 keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Ambubachi, Guru Baba Shyama Khyapa, Kamakhya, Mother Earth, Tantra, Science, Superstition, Rituals"
 category: "Guru Stories and Devotee Lives"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"

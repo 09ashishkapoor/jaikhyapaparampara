@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Vijaya Dashami Wishes and Stories: Kinaram Babu and Hanumanji's Divine Grace"
-breadcrumbTitle: "Vijaya Dashami Stories and Blessings"
-description: "Guru Shyama Khyapa shares sacred stories of Tulsidas, Kinaram Babu's miraculous power, and Hanumanji's devotion on Vijaya Dashami. A message of divine grace and true spiritual accomplishment."
+title: "Vijaya Dashami: Kinaram Babu, Tulsidas and Hanuman"
+breadcrumbTitle: "Vijaya Dashami Stories"
+description: "On Vijaya Dashami, Guru Shyama Khyapa recounts Kinaram Babu striking away three childless lifetimes and Tulsidas clinging to Hanumanji's feet."
+metaDescription: "On Vijaya Dashami, Guru Shyama Khyapa recounts Kinaram Babu striking away three childless lifetimes and Tulsidas clinging to Hanumanji's feet."
 keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Vijaya Dashami, Tulsidas, Kinaram Babu, Hanumanji, Kinaram Estate, Banaras, spiritual stories, Siddha Purushas, Shyamacharan Lahiri, divine vision, Khyapa Parampara"
 category: "Guru Stories and Devotee Lives"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"

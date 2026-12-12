@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "Manush Ar Chetona — Guru Shyama Khyapa on Consciousness, the Soul, and His Return to Seclusion"
-breadcrumbTitle: "Consciousness, Soul, and Return to Seclusion"
-description: "Guru Shyama Khyapa speaks about the divine mandate to return to seclusion, explains the relationship between mind, soul, and consciousness, and reflects on the bonds between Guru, devotee, and God."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Manush Ar Chetona, consciousness, soul, Guru disciple, seclusion, Yoga, Prahlad, Narasimha, divine will"
+title: "Guru Shyama Khyapa on Mind, Soul and His 2021 Seclusion"
+breadcrumbTitle: "Consciousness and Seclusion"
+description: "Guru Shyama Khyapa explains his 2021 return to seclusion, the restless mind and steady soul, and what Yoga as their union means for a seeker."
+metaDescription: "Guru Shyama Khyapa explains his 2021 return to seclusion, the restless mind and steady soul, and what Yoga as their union means for a seeker."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, consciousness, soul, Guru disciple, seclusion, Yoga, Prahlad, Narasimha, divine will"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-17 06:51:00

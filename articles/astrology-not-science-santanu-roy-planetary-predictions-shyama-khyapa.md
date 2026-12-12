@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Astrology Not Based on Science: Gurudev and Disciple Santanu Roy on Planetary Predictions"
-breadcrumbTitle: "Astrology Science and Planetary Predictions"
-description: "Guru Shyama Khyapa and disciple Santanu Roy discuss astrology, the coming Year of Saturn and Mars, terrifying disasters predicted for 2024-2025, and why chanting Harinaam is the only refuge in Kali Yuga."
+title: "Astrology, Saturn and Mars: Gurudev's 2024-25 Predictions"
+breadcrumbTitle: "Astrology and Planets"
+description: "Guru Shyama Khyapa and disciple Santanu Roy discuss astrology, the Saturn and Mars years, 2024-25 disasters, and Harinaam as the only refuge."
+metaDescription: "Guru Shyama Khyapa and disciple Santanu Roy discuss astrology, the Saturn and Mars years, 2024-25 disasters, and Harinaam as the only refuge."
 keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Shyama Khyapa, Astrology, Santanu Roy, Ketu, Saturn, Rahu, Mars, 2024 Predictions, 2025 Predictions, Harinaam, Kali Yuga, Blood Rain, Mud Rain"
 category: "Prophecy and World Events"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
