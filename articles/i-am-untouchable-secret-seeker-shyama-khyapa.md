@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "'I Am an Untouchable' - The Secret Seeker's Journey to Guru Shyama Khyapa"
-breadcrumbTitle: "Secret Seeker's Journey"
-description: "A devoted seeker named Bikram travels from Vrindavan to meet Guru Shyama Khyapa at Rajpur Mahashashan, following Mother's command. A story of divine guidance, Shakti worship, and the unity of all spiritual paths."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Shyama Khyapa, Secret Seeker, Bikram, Vrindavan, Shakti Aradhana, Rajpur Mahashashan, Khyapa Parampara"
+title: "Bikram's Journey: Ma Tara Sends a Seeker to Shyama Khyapa"
+breadcrumbTitle: "Bikram's Journey"
+description: "A Vrindavan teacher follows Ma Tara's vision to Guru Shyama Khyapa at Rajpur Mahashashan, where the Mother's call leads a sincere seeker onward."
+metaDescription: "A Vrindavan teacher follows Ma Tara's vision to Guru Shyama Khyapa at Rajpur Mahashashan, where the Mother's call leads a sincere seeker onward."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Shyama Khyapa, Bikram, Vrindavan, Shakti Aradhana, Rajpur Mahashashan, Khyapa Parampara, Ma Tara"
 category: "Guru Stories and Devotee Lives"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-09 17:00:00

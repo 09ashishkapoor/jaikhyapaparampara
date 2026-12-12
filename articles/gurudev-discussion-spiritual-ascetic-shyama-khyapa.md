@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "Gurudev's Discussion with Spiritual Ascetic Shyama Khyapa"
-breadcrumbTitle: "Discussion with Shyama Khyapa"
-description: "A disciple named Shama shares her spiritual experiences and miracles she's witnessed through her Guru, including divine protection and supernatural occurrences at the cremation ground."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Shama, disciple, miracles, cremation ground, spiritual experiences"
+title: "Guru Shyama Khyapa and Disciple Shama on His Miracles"
+breadcrumbTitle: "Shama on Guru's Miracles"
+description: "Disciple Shama tells Guru Shyama Khyapa how his calls warned her of a gas leak and a falling wall, and of his healing presence during a Puri illness."
+metaDescription: "Disciple Shama tells Guru Shyama Khyapa how his calls warned her of a gas leak and a falling wall, and of his healing presence during a Puri illness."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Shama, disciple, miracles, cremation ground, spiritual experiences, Pohela Boishakh, Mahamrityunjaya Yagna"
 category: "Guru Stories and Devotee Lives"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-15 10:28:00

@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "Bhavishyamalika: Unknown Facts About the Kurukshetra War by Shyama Khyapa"
-breadcrumbTitle: "Bhavishyamalika and Kurukshetra"
-description: "Gurubaba Shyama Khyapa reveals unknown facts about the Kurukshetra War, prophecies from Bhavishya Malika, and warnings about the coming Kali Yuga disasters."
-keywords: "Guru Deva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara"
+title: "Bhavishya Malika: The Coming War and Shortened Kali Yuga"
+breadcrumbTitle: "Bhavishya Malika Prophecy"
+description: "Guru Shyama Khyapa reads Bhavishya Malika prophecies of a coming world war, a shortened Kali Yuga and mass death, and urges vegetarianism and devotion."
+metaDescription: "Guru Shyama Khyapa reads Bhavishya Malika prophecies of a coming world war, a shortened Kali Yuga and mass death, and urges vegetarianism and devotion."
+keywords: "Guru Deva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Bhavishya Malika, Jagannath"
 category: "Prophecy and World Events"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-05

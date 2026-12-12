@@ -1,15 +1,15 @@
 ---
 layout: article
-title: "Home for the Gods for the Current Situation"
+title: "COVID Hom at Shantikunj: Bael Leaves, Turmeric and Rice"
 breadcrumbTitle: "Fire Ritual for COVID Deliverance"
-description: "Guru Shyama Khyapa discusses performing a fire ritual (Hom) during the COVID-19 pandemic using bael leaves, turmeric, and sun-dried rice to eliminate the coronavirus, increase oxygen levels, and protect the world, emphasizing collective participation and divine intervention."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, COVID-19, Fire Ritual, Hom, Turmeric, Sun-dried Rice, Divine Intervention"
+description: "Guru Shyama Khyapa explains the COVID-19 fire ritual at Shantikunj, using bael leaves, turmeric and sun-dried rice to raise oxygen and seek Mother's grace."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, COVID-19, Fire Ritual, Hom, Turmeric, Sun-dried Rice, Divine Intervention, Shantikunj, Maha Mrityunjay Yagna"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-14 10:10:00
 readingTime: 6
 contentNotice: "health"
-metaDescription: "COVID-era fire ritual teaching using bael leaves, turmeric, rice, oxygen claims, and collective prayer."
+metaDescription: "Guru Shyama Khyapa explains the COVID-19 fire ritual at Shantikunj, using bael leaves, turmeric and sun-dried rice to raise oxygen and seek Mother's grace."
 inBrief: "This article discusses a COVID-era fire ritual with bael leaves, turmeric, and sun-dried rice, framed as a devotional response to pandemic distress."
 keyPoints:
   - "Presents ritual practice and divine intervention as spiritual teaching."

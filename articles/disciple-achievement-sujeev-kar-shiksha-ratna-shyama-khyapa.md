@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "Disciple's Achievement: Dr. Sujeev Kar Receives 'Shiksha Ratna' Award"
-breadcrumbTitle: "Dr. Sujeev Kar's Achievement"
-description: "Guru Shyama Khyapa celebrates his disciple Dr. Sujeev Kar's 'Shiksha Ratna' award and discusses his scientific contributions to disaster prediction and the Metro Rail project."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Dr. Sujeev Kar, Shiksha Ratna Award, West Bengal Government, Climatologist, Metro Rail Project, Bowbazar, Environmental Science, Kaushiki Amavasya"
+title: "Dr. Sujit Kar Receives the Shiksha Ratna Award"
+breadcrumbTitle: "Dr. Sujit Kar's Award"
+description: "Guru Shyama Khyapa celebrates disciple Dr. Sujit Kar's Shiksha Ratna award and his research on disaster prediction and Kolkata's Metro Rail excavation."
+metaDescription: "Guru Shyama Khyapa celebrates disciple Dr. Sujit Kar's Shiksha Ratna award and his research on disaster prediction and Kolkata's Metro Rail excavation."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Shiksha Ratna Award, West Bengal Government, Climatologist, Metro Rail Project, Bowbazar, Environmental Science, Kaushiki Amavasya, Dr. Sujit Kar"
 category: "Guru Stories and Devotee Lives"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-15 10:16:00

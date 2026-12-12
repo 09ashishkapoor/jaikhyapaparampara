@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "Bamdeb's Birth: Shivratri Celebration at Shanti Kunj with Ishan Aghor"
+title: "Shivratri and Bamdeb Baba's Birthday at Shanti Kunj"
 breadcrumbTitle: "Bamdeb Shivratri Shanti Kunj"
-description: "Guru Shyama Khyapa celebrates Shivratri and Bamdeb Baba's birthday at Shanti Kunj, explaining the four forms of Shiva worship and the simplicity of cremation ground spirituality."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Bamdeb, Shivratri, Shanti Kunj, Ishan, Aghora, Sadyojata, Cremation Ground, Homa, Vashistha, Tarapeeth"
+description: "Guru Shyama Khyapa marks Shivratri and Bamdeb Baba's birthday at Shanti Kunj, explaining the four Shiva worship forms and why the Homa stays simple."
+metaDescription: "Guru Shyama Khyapa marks Shivratri and Bamdeb Baba's birthday at Shanti Kunj, explaining the four Shiva worship forms and why the Homa stays simple."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Bamdeb, Shivratri, Shanti Kunj, Aghora, Sadyojata, Cremation Ground, Homa, Vashistha, Tarapeeth, Ishana"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-10 11:13:00

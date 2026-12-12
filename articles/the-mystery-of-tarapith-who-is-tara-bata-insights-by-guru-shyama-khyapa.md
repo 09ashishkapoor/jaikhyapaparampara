@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "The Mystery of Tarapith: Who is Tara-Bata? Insights by Guru Shyama Khyapa"
-breadcrumbTitle: "Who is Tara-Bata?"
-description: "Guru Shyama Khyapa sheds light on the sacred Brahmasila of Tarapith, the importance of Bamakhepa, and why humility is essential for a true devotee of Mother Tara."
-keywords: "Guru Deva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Tarapith, Tara-Bata, Brahmasila, Bamakhepa, Mother Tara, Spiritual Practice, Devotion, Humility, Tantra, Bengal Saints"
+title: "The Mystery of Tarapith: Tara, the Brahmasila and Bamakhepa"
+breadcrumbTitle: "Tara of Tarapith"
+description: "Guru Shyama Khyapa on Tarapith: why pilgrims must come as humble beggar children, worship Bamakhepa before Tara, and never touch the Brahmasila."
+metaDescription: "Guru Shyama Khyapa on Tarapith: why pilgrims must come as humble beggar children, worship Bamakhepa before Tara, and never touch the Brahmasila."
+keywords: "Guru Deva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Tarapith, Brahmasila, Bamakhepa, Mother Tara, Spiritual Practice, Devotion, Humility, Tantra, Bengal Saints, Ugratara"
 category: "Guru Stories and Devotee Lives"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-05

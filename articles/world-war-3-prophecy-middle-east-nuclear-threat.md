@@ -1,15 +1,15 @@
 ---
 layout: article
-title: "World War III Prophecy and Durga Puja: Global Conflict, Middle East Crisis, and the Auspicious Arrival of the Mother Goddess"
+title: "World War III Prophecy: Middle East Crisis and Durga Puja"
 breadcrumbTitle: "World War 3 Prophecy"
-description: "Guru Shyama Khyapa warns of World War III beginning in the Middle East, discusses nuclear threats from 9 armed nations, and connects these prophecies to the challenging conditions for Durga Puja and humanity's fate during Mahapralaya."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, World War 3, prophecy, Middle East, nuclear war"
+description: "Guru Shyama Khyapa warns World War III will begin in the Middle East, counts nine nuclear nations, and says the Goddess's Ghot arrival signals destruction."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, World War 3, prophecy, Middle East, nuclear war, Durga Puja, Bhavishya Malika"
 category: "Prophecy and World Events"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-16 11:03:00
 readingTime: 7
 contentNotice: "disaster"
-metaDescription: "Spiritual commentary on World War III fears, Middle East conflict, nuclear threat, and Durga Puja symbolism."
+metaDescription: "Guru Shyama Khyapa warns World War III will begin in the Middle East, counts nine nuclear nations, and says the Goddess's Ghot arrival signals destruction."
 inBrief: "This article presents Guru Shyama Khyapa's spiritual commentary on world-war fears, Middle East tensions, nuclear threat, and the symbolic arrival of the Mother Goddess."
 keyPoints:
   - "Connects geopolitical conflict with devotional and prophetic interpretation."

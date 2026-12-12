@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "Bharat Ratna Gopinath Kaviraj and the Mystery of Gyan Ganj: Guru Shyama Khyapa Reveals"
+title: "Gopinath Kaviraj, Gyan Ganj and Netaji's Disappearance"
 breadcrumbTitle: "Gopinath Kaviraj and Gyan Ganj Mystery"
-description: "Guru Shyama Khyapa shares the untold story of Gopinath Kaviraj, his connection to Gyan Ganj, and how the immortal masters guided Netaji Subhash Chandra Bose to eternal refuge."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Shyama Khyapa, Gopinath Kaviraj, Gyan Ganj, Netaji Subhash Chandra Bose, Barada Charan Majumdar, Tantra, Immortal Masters, Sanskrit"
+description: "Guru Shyama Khyapa traces Gopinath Kaviraj's life from Dhamrai to his D.Litt, his initiation by Gandha Baba, and the Gyan Ganj refuge said to shelter Netaji."
+metaDescription: "Guru Shyama Khyapa traces Gopinath Kaviraj's life from Dhamrai to his D.Litt, his initiation by Gandha Baba, and the Gyan Ganj refuge said to shelter Netaji."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Shyama Khyapa, Gopinath Kaviraj, Gyan Ganj, Netaji Subhash Chandra Bose, Barada Charan Majumdar, Tantra, Immortal Masters, Sanskrit, Gandha Baba, Mahapurusha"
 category: "Guru Stories and Devotee Lives"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-15 11:37:00
