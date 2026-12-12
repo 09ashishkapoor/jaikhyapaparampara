@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "Ramakrishna in the Salt Sea: A Meeting Between Two Great Souls"
+title: "Ramakrishna and Vidyasagar: A Meeting of Two Great Souls"
 breadcrumbTitle: "Ramakrishna and Vidyasagar Meeting"
-description: "Guru Shyama Khyapa narrates the legendary encounter between Sri Ramakrishna Paramahamsa and Ishwar Chandra Vidyasagar, revealing their profound dialogue about Brahman, knowledge, and the path of renunciation."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Ramakrishna Paramahamsa, Vidyasagar, Brahman, Divine Knowledge, Vedas, Upanishads, Spiritual Realization, Khyapa Parampara"
+description: "Guru Shyama Khyapa narrates Sri Ramakrishna's 1882 visit to Ishwar Chandra Vidyasagar, their dialogue on Brahman, the salt doll and the Gita's word Tyagi."
+metaDescription: "Guru Shyama Khyapa narrates Sri Ramakrishna's 1882 visit to Ishwar Chandra Vidyasagar, their dialogue on Brahman, the salt doll and the Gita's word Tyagi."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Ramakrishna Paramahamsa, Vidyasagar, Brahman, Divine Knowledge, Vedas, Upanishads, Spiritual Realization, Khyapa Parampara, salt doll, Tyagi"
 category: "Guru Stories and Devotee Lives"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-14 10:09:00

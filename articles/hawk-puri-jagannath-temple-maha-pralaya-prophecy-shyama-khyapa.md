@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "New Moon Signal — Hawk at Puri Jagannath Temple and the Coming Maha Pralaya"
+title: "Hawk at Puri Jagannath Temple and the Coming Maha Pralaya"
 breadcrumbTitle: "Hawk at Puri Temple and Prophecy"
-description: "Guru Shyama Khyapa explains the ominous sign of a hawk tearing the flag from the Puri Jagannath temple, connecting it to the Bhavishya Malika prophecies of the Great Apocalypse (Maha Pralaya) in 2025."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Puri Jagannath, hawk flag temple, Bhavishya Malika, Maha Pralaya, 2025 apocalypse, Kalki Avatar, Hanuman, Dwarka, prophecy"
+description: "Guru Shyama Khyapa reads a hawk tearing the Puri Jagannath flag as a bad omen of Maha Pralaya, with a vulture and the sea named as final signs in 2025."
+metaDescription: "Guru Shyama Khyapa reads a hawk tearing the Puri Jagannath flag as a bad omen of Maha Pralaya, with a vulture and the sea named as final signs in 2025."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Puri Jagannath, hawk flag temple, Bhavishya Malika, Maha Pralaya, 2025 apocalypse, Kalki Avatar, Hanuman, Dwarka, prophecy, vulture, Vaikuntha"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-17 06:52:00

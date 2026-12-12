@@ -1,15 +1,15 @@
 ---
 layout: article
-title: "Kali's Influence and the Kalki Avatar: Amarnath, Kedarnath, and the Destruction of Devbhoomi"
+title: "Kali's Influence: Amarnath, Kedarnath and the Lost Devbhoomi"
 breadcrumbTitle: "Kali's Influence Destroys Holy Lands Warning"
-description: "Guru Shyama Khyapa warns that the influence of Kali Yuga is systematically destroying sacred Devbhoomi — Amarnath, Kedarnath, Puri — and that Jagannath is leaving Puri for Dhenkanal. He urges people not to visit mountains or seas for the next six years, as it is a death trap under Kali's supreme reign."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Kali Yuga, Kalki Avatar, Amarnath, Kedarnath, Devbhoomi, Jagannath, Puri, Dhenkanal, cloudburst, mountains danger, disaster prophecy"
+description: "Guru Shyama Khyapa says Kali is stripping Amarnath, Kedarnath and Puri of sanctity, that Jagannath is moving to Dhenkanal, and warns off mountains and seas."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Kali Yuga, Amarnath, Kedarnath, Devbhoomi, Jagannath, Puri, Dhenkanal, cloudburst, mountains danger, disaster prophecy"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-16 22:17:00
 readingTime: 5
 contentNotice: "disaster"
-metaDescription: "Kali Yuga warning on Amarnath, Kedarnath, Puri, Jagannath, mountain danger, and Kalki Avatar."
+metaDescription: "Guru Shyama Khyapa says Kali is stripping Amarnath, Kedarnath and Puri of sanctity, that Jagannath is moving to Dhenkanal, and warns off mountains and seas."
 inBrief: "This article presents Guru Shyama Khyapa's warning about Kali Yuga's influence on Amarnath, Kedarnath, Puri, Jagannath, and sacred Devbhoomi."
 keyPoints:
   - "Connects sacred places with Kalki Avatar and disaster prophecy."

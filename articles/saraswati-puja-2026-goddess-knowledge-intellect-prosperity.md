@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "Saraswati Puja 2026: The Goddess of Knowledge, Intellect, and Prosperity"
+title: "Saraswati Puja: Knowledge, Intellect and Prosperity"
 breadcrumbTitle: "Saraswati Puja Knowledge Intellect"
-description: "Guru Shyama Khyapa reveals the deep spiritual significance of Saraswati Puja, the connection between knowledge and wealth, and the power of Neel Saraswati Kavach for academic success."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Saraswati Puja, Vidya Yantra, Knowledge, Intellect, Vishalakshi, Maha-Saraswati, Bhadrakali, Neel Saraswati Kavach"
+description: "Guru Shyama Khyapa explains Saraswati as Vishalakshi, the link between knowledge, intellect and wealth, and recommends the Neel Saraswati Kavach for focus."
+metaDescription: "Guru Shyama Khyapa explains Saraswati as Vishalakshi, the link between knowledge, intellect and wealth, and recommends the Neel Saraswati Kavach for focus."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Saraswati Puja, Knowledge, Intellect, Vishalakshi, Maha-Saraswati, Bhadrakali, Neel Saraswati Kavach, Tara"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-17 00:01:00

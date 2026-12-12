@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "Birthday Homecoming: Maha Mrityunjaya Yagna Ritual Ceremony"
-breadcrumbTitle: "Birthday Homecoming Ritual"
-description: "A traditional Hindu Maha Mrityunjaya Yagna ritual ceremony with Sanskrit mantras for longevity, health, victory over death, and the pacification of planetary disturbances."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Maha Mrityunjaya, Yagna, Homa, Ritual, Sanskrit, Mantra, Gayatri, Durga, Shiva, Longevity, Health"
+title: "Maha Mrityunjaya Yagna: A Fire Ritual for Longevity"
+breadcrumbTitle: "Maha Mrityunjaya Yagna"
+description: "A priest chants the Gayatri and Mahamrityunjaya mantras and offers ghee into the fire for the devotee Surya Kant Deva Sharma, seeking health and long life."
+metaDescription: "A priest chants the Gayatri and Mahamrityunjaya mantras and offers ghee into the fire for the devotee Surya Kant Deva Sharma, seeking health and long life."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Maha Mrityunjaya, Yagna, Homa, Ritual, Sanskrit, Mantra, Gayatri, Durga, Shiva, Longevity, Health, Sankalpa, Surya Kant Deva Sharma"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-10 11:23:00

@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "Mahalaya Full Moon Worship: The Sacred Fire Ritual and Divine Mother's Eternal Blessings"
-breadcrumbTitle: "Mahalaya Full Moon Worship"
-description: "A sacred Mahalaya full moon ceremony featuring hymns honoring the Divine Mother in all her forms across sacred sites, with powerful fire rituals invoking Dakshina Kali and blessings for world peace by Guru Shyama Khyapa."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Mahalaya, full moon, Dakshina Kali, fire ritual, world peace, goddess worship"
+title: "Mahalaya Homa at Shantikunja: Dakshina Kali Fire Ritual"
+breadcrumbTitle: "Mahalaya Homa Fire Ritual"
+description: "An all-night Mahalaya Homa Yagna at Shantikunja, scaled down by COVID-19, honours the Divine Mother in many forms and invokes Dakshina Kali for world peace."
+metaDescription: "An all-night Mahalaya Homa Yagna at Shantikunja, scaled down by COVID-19, honours the Divine Mother in many forms and invokes Dakshina Kali for world peace."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Mahalaya, Dakshina Kali, fire ritual, world peace, goddess worship, Homa Yagna, Shantikunja"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-16 10:47:00

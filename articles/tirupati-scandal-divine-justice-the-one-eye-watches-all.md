@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "The Tirupati Scandal and Omens of Kali: Guru's Warning on Temple Integrity and Divine Justice"
+title: "Tirupati Prasad Scandal: Gurudev on the All-Seeing Eye"
 breadcrumbTitle: "Tirupati Scandal Prophecy"
-description: "Guru Shyama Khyapa discusses the Tirupati temple's ghee-substitution scandal, connects it to prophecies of destruction, and shares the parable of 'The One Eye' to warn that divine justice is inescapable."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Tirupati scandal, temple integrity, prophecy, divine justice, Kali Yuga"
+description: "Guru Shyama Khyapa calls Tirupati's ghee substitution a sin, tells the parable of the ever-watching Eye, and says Kalki will clear the world of the wicked."
+metaDescription: "Guru Shyama Khyapa calls Tirupati's ghee substitution a sin, tells the parable of the ever-watching Eye, and says Kalki will clear the world of the wicked."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Tirupati scandal, temple integrity, prophecy, divine justice, Kalki, prasad"
 category: "Discourses, Questions & Practical Life"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-16 10:53:00

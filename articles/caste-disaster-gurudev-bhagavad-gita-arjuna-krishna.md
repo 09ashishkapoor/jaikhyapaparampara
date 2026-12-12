@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "Caste Disaster: Gurudev on the Bhagavad Gita, Arjuna, and Krishna's Teachings"
-breadcrumbTitle: "Caste Disaster and the Gita"
-description: "Gurubaba Shyama Khyapa discusses the Bhagavad Gita's wisdom, Arjuna's spiritual journey, Krishna's strategy in the Mahabharata, and the true meaning of Karma and caste."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Shyama Khyapa, Bhagavad Gita, Arjuna, Krishna, Mahabharata, Caste System, Karma, Dharma, Kshatriya, Khyapa Parampara"
+title: "Bhagavad Gita: Arjuna, Krishna and the Meaning of Karma"
+breadcrumbTitle: "Gita: Arjuna, Krishna and Karma"
+description: "Guru Shyama Khyapa answers devotee questions on the Bhagavad Gita: Arjuna as a seeker, Krishna's strategy for Dharma, the four varnas, and Karma as yagya."
+metaDescription: "Guru Shyama Khyapa answers devotee questions on the Bhagavad Gita: Arjuna as a seeker, Krishna's strategy for Dharma, the four varnas, and Karma as yagya."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Shyama Khyapa, Bhagavad Gita, Arjuna, Krishna, Mahabharata, Caste System, Karma, Dharma, Kshatriya, Khyapa Parampara, Shakuni, Vishwaroop"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-09 19:01:00
