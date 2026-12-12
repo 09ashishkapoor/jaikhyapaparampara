@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Bhairava vs Narasimha Sadhana: Kula Devata Karma — Maa Kamala, a Case Study, and Maa Kamakhya"
+title: "Bhairava vs Narasimha: Which Sadhana Comes First?"
 breadcrumbTitle: "Bhairava vs Narasimha Sadhana"
-description: "Shri Praveen Radhakrishna explains why abandoning one's Kula Devata leads to spiritual crisis, using a real case study of a family caught between Narasimha, Bhairava, and Maa Kamala — and the correct way to integrate these paths."
+description: "Bhairava sadhana is trending, but the Kula Devata comes first: for a Narasimha family, Narasimha stays primary and Bhairava is limited to Ashtami worship."
+metaDescription: "Bhairava sadhana is trending, but the Kula Devata comes first: for a Narasimha family, Narasimha stays primary and Bhairava is limited to Ashtami worship."
 keywords: "Shri Praveen Radhakrishna, Bhairava, Khyapa Parampara, Khepa Tradition, Narasimha, Kula Devata, Maa Kamala, Maa Kamakhya, Dasa Mahavidyas, Prahlada, Maha Vishnu, Shakti Peetha"
 category: "Discourses, Questions & Practical Life"
 author: "🗣️ Shri Praveen Radhakrishna"

@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "Understanding Gana: Deva, Nara, and Rakshasa Ganas in Astrology"
+title: "Debari Gana Meaning: Rakshasa Gana in Vedic Astrology"
 breadcrumbTitle: "Gana Deva Nara Rakshasa"
-description: "Guru Shyama Khyapa and Santanu explain the three Ganas in Vedic astrology—Deva, Nara, and Rakshasa—and clarify misconceptions about their role in marriage and profession."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Gana, Deva Gana, Nara Gana, Rakshasa Gana, Debari Gana, Astrology, Nakshatra, Marriage, Profession, Jupiter, Saturn, Venus"
+description: "Debari Gana, or Debari gon, means Rakshasa Gana in Vedic astrology: the fierce, movable Gana tied to profession, not a reason to reject a bride as unfit."
+metaDescription: "Debari Gana, or Debari gon, means Rakshasa Gana in Vedic astrology: the fierce, movable Gana tied to profession, not a reason to reject a bride as unfit."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Gana, Deva Gana, Nara Gana, Rakshasa Gana, Debari Gana, Astrology, Nakshatra, Marriage, Profession, Jupiter, Saturn, Venus, Debari Gon"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-10 11:09:00

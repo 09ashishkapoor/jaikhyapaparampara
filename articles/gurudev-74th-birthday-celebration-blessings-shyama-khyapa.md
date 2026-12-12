@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "Gurudev's 74th Birthday Celebration: Blessings for World Peace"
-breadcrumbTitle: "Gurudev's 74th Birthday Celebration"
-description: "A heartwarming celebration of Gurubaba Shyama Khyapa's 74th birthday, featuring cake cutting, devotee offerings, a doctor's insights on COVID, and Gurudev's blessings for disciples worldwide."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, 74th Birthday, Birthday Celebration, COVID, Corona, World Peace, Mahamrityunjaya, Blessings, Dr. Shanti Ger"
+title: "Shyama Khyapa Age: His 74th Birthday and Blessings"
+breadcrumbTitle: "Shyama Khyapa's 74th Birthday"
+description: "At his 74th birthday celebration, Gurubaba Shyama Khyapa cuts a cake, blesses disciples worldwide and answers fears about COVID-19 with a doctor's calm view."
+metaDescription: "At his 74th birthday celebration, Gurubaba Shyama Khyapa cuts a cake, blesses disciples worldwide and answers fears about COVID-19 with a doctor's calm view."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, 74th Birthday, Birthday Celebration, COVID, Corona, World Peace, Mahamrityunjaya, Blessings, Dr. Shanti Ger, Shyama Khyapa age"
 category: "Guru Stories and Devotee Lives"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-10 10:46:00
