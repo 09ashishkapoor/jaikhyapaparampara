@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Prostitutes Also Maintain the Balance of the Environment: Guru Shyama Khyapa on Shiba-Bhog and Beshya Dwaro Mrittika"
+title: "Durga Puja Idols and Brothel Soil: Beshya Dwaro Mrittika"
 breadcrumbTitle: "Shiba-Bhog and Sacred Soil"
-description: "Guru Shyama Khyapa explains the Tantra ritual of Shiba-bhog (offering to jackals), why Shol fish is considered a Brahmin, and why soil from brothels is essential for Durga Puja idols."
+description: "Guru Shyama Khyapa explains Shiba-bhog offerings to jackals, why Shol fish is called a Brahmin, and the brothel soil used for Durga Puja idols."
+metaDescription: "Guru Shyama Khyapa explains Shiba-bhog offerings to jackals, why Shol fish is called a Brahmin, and the brothel soil used for Durga Puja idols."
 keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Shyama Khyapa, Shiba-Bhog, Jackal Offering, Tantra, Shol Fish, Beshya Dwaro Mrittika, Durga Puja, Vital Energy, Environment, Sacred Soil"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"

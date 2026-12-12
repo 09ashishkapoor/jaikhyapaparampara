@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "Mother Adya's Installation: Guru Shyama Khyapa's Connection with Kartik Biswas and Shrikumar Chattopadhyay"
+title: "Guru Shyama Khyapa: The Pran-Pratishtha of Mother Adya"
 breadcrumbTitle: "Installation of Mother Adya"
-description: "Guru Shyama Khyapa recounts the story of how he was invited to perform the Pran-Pratishtha of Mother Adya, his interaction with a municipal councilor, and his meeting with the singer Shrikumar Chattopadhyay."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Mother Adya, Adyashakti Mahamaya, Kartik Biswas, Shrikumar Chattopadhyay, Rajpur Sonarpur, Pran-Pratishtha, Donation Box, Spiritual Independence"
+description: "Guru Shyama Khyapa tells how councilor Kartik Biswas invited him to install Mother Adya at Rajpur Sonarpur, and of Shrikumar Chattopadhyay's reverence."
+metaDescription: "Guru Shyama Khyapa tells how councilor Kartik Biswas invited him to install Mother Adya at Rajpur Sonarpur, and of Shrikumar Chattopadhyay's reverence."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Mother Adya, Adyashakti Mahamaya, Kartik Biswas, Shrikumar Chattopadhyay, Rajpur Sonarpur, Pran-Pratishtha, Donation Box, Spiritual Independence, Chokkhu-Dan"
 category: "Guru Stories and Devotee Lives"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-15 10:32:00

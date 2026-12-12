@@ -1,15 +1,15 @@
 ---
 layout: article
-title: "Homa Yajna for World Peace on Poila Boishakh: Guru Shyama Khyapa's Prayer During the Coronavirus Pandemic"
-breadcrumbTitle: "Homa Yajna Poila Boishakh Coronavirus World Peace"
-description: "On Bengali New Year (Poila Boishakh), Guru Shyama Khyapa performs a sacred Homa Yajna at Shanti Kunja Ashram for world peace during the coronavirus pandemic—urging human awareness as the true protection while warning of a coming economic crisis."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Homa Yajna, Poila Boishakh, Bengali New Year, coronavirus, pandemic, world peace, Shanti Kunja Ashram, Mahamrityunjaya Yajna, lockdown, economic crisis, Gita"
+title: "Poila Boishakh Homa Yajna for World Peace During COVID"
+breadcrumbTitle: "Poila Boishakh Homa Yajna"
+description: "On Poila Boishakh, Guru Shyama Khyapa performs a Homa Yajna at Shanti Kunja Ashram for a pandemic-hit world and warns of a coming economic crisis."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Homa Yajna, Poila Boishakh, Bengali New Year, coronavirus, pandemic, world peace, Shanti Kunja Ashram, Mahamrityunjaya Yajna, lockdown, economic crisis, Gita, human awareness"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-16 22:26:00
 readingTime: 5
 contentNotice: "health"
-metaDescription: "Poila Boishakh homa teaching on world peace, coronavirus, human awareness, and spiritual responsibility."
+metaDescription: "On Poila Boishakh, Guru Shyama Khyapa performs a Homa Yajna at Shanti Kunja Ashram for a pandemic-hit world and warns of a coming economic crisis."
 inBrief: "This article presents a Poila Boishakh Homa Yajna for world peace during coronavirus, with Guru Shyama Khyapa emphasizing awareness and prayer."
 keyPoints:
   - "Frames the ritual as a spiritual response to pandemic anxiety."

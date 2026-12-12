@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "The Story of Mother Annapurna: Origin and Significance"
-breadcrumbTitle: "Mother Annapurna Story Origin Significance"
-description: "Guru Shyama Khyapa narrates the divine origin story of Mother Annapurna, the connection to Sati's sacrifice, and the significance of Annapurna Puja at the cremation ground."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Mother Annapurna, Annapurna Puja, Sati, Daksha, Kashi, Shiva, Divine Story"
+title: "Mother Annapurna Puja: Sati's Sacrifice and Feeding Shiva"
+breadcrumbTitle: "Mother Annapurna Puja"
+description: "Guru Shyama Khyapa narrates Annapurna's origin, Sati's sacrifice and the Shakti Peethas, and a puja where no guest at the cremation ground leaves unfed."
+metaDescription: "Guru Shyama Khyapa narrates Annapurna's origin, Sati's sacrifice and the Shakti Peethas, and a puja where no guest at the cremation ground leaves unfed."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Mother Annapurna, Annapurna Puja, Sati, Daksha, Kashi, Shiva, Divine Story, Shakti Peethas"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-15 10:56:00

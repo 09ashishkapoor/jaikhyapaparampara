@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "Offering by the Mystic: Guru Shyama Khyapa on Hiranmaya Garva and Derogatory Comments"
+title: "Guru Shyama Khyapa on Hiranmaya Garva's Derogatory Remarks"
 breadcrumbTitle: "Hiranmaya Garva Response"
-description: "Guru Shyama Khyapa responds to derogatory remarks from the Hiranmaya Garva channel—Vidyasagar's words, the mouse-and-sage story, and why he will not dirty his hands with malice."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Shyama Khyapa, Hiranmaya Garva, Khyapa Parampara"
+description: "Guru Shyama Khyapa answers derogatory remarks from the Hiranmaya Garva channel, cites Vidyasagar on favors and explains why he will not retaliate."
+metaDescription: "Guru Shyama Khyapa answers derogatory remarks from the Hiranmaya Garva channel, cites Vidyasagar on favors and explains why he will not retaliate."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Shyama Khyapa, Hiranmaya Garva, Khyapa Parampara, Vidyasagar, derogatory remarks"
 category: "Guru Stories and Devotee Lives"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-15 11:27:00

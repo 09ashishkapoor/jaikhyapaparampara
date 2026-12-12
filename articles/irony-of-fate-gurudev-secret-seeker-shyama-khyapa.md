@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "Irony of Fate: Gurudev and the Secret Seeker Shyama Khyapa"
+title: "Guru Shyama Khyapa and Shibani: How Faith Reversed Fate"
 breadcrumbTitle: "Irony of Fate Story"
-description: "A powerful story of destiny and faith - how a Brahmin woman's life transformed from wealth to poverty, then back to prosperity through unwavering devotion to Guru Shyama Khyapa."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Shyama Khyapa, Irony of Fate, Guru Stories, Faith, Destiny, Khyapa Parampara, Tarapith, Secret Seeker"
+description: "Gurudev and Shibani recount her fall from comfort into debt and domestic work, and the Tuesday bhog and unshakable faith that turned her fate."
+metaDescription: "Gurudev and Shibani recount her fall from comfort into debt and domestic work, and the Tuesday bhog and unshakable faith that turned her fate."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Shyama Khyapa, Irony of Fate, Guru Stories, Faith, Destiny, Khyapa Parampara, Tarapith, Shibani, bhog"
 category: "Guru Stories and Devotee Lives"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-16 23:59:00

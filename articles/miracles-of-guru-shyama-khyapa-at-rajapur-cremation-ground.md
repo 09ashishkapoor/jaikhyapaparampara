@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "The Miracles of Guru Shyama Khyapa at Rajapur Cremation Ground"
-breadcrumbTitle: "Miracles at Rajapur Shamshan"
-description: "Guru Shyama Khyapa shares profound mystical experiences from his 40-year spiritual journey at Rajapur Mahashashan, including astral presence, saving a disciple, and the 'awakening' of the cremation ground."
+title: "Miracles of Guru Shyama Khyapa at Rajpur Cremation Ground"
+breadcrumbTitle: "Miracles at Rajpur Shamshan"
+description: "Guru Shyama Khyapa recalls four decades at Rajpur cremation ground, warning a disciple at a railway station and the 'awakening' of the shamshan."
+metaDescription: "Guru Shyama Khyapa recalls four decades at Rajpur cremation ground, warning a disciple at a railway station and the 'awakening' of the shamshan."
 keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Rajapur Mahashashan, Miracles, Spiritual Protection, Astral Presence, Maa Tara, Baman Baba"
 category: "Guru Stories and Devotee Lives"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"

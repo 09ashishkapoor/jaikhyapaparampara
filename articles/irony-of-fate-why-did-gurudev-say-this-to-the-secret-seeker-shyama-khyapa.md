@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "Irony of Fate: Why Did Gurudev Say This to the Secret Seeker Shyama Khyapa?"
-breadcrumbTitle: "Irony of Fate"
-description: "Guru Shyama Khyapa and devotee Shibani recount her journey of hardships, unwavering faith, and miraculous transformations through Guru's blessings."
-keywords: "Guru Deva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Fate, Struggles, Faith, Guru Grace, Devotion, Gupta Sadhak Shyamakhyapa"
+title: "Shibani's Story of Hardship and Guru Shyama Khyapa's Grace"
+breadcrumbTitle: "Shibani and Gurudev"
+description: "Shibani tells Guru Shyama Khyapa how lost wealth, mounting debt and her daughter's last-minute MA admission turned around through pure faith."
+metaDescription: "Shibani tells Guru Shyama Khyapa how lost wealth, mounting debt and her daughter's last-minute MA admission turned around through pure faith."
+keywords: "Guru Deva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Fate, Struggles, Faith, Guru Grace, Devotion, Gupta Sadhak Shyamakhyapa, Shibani"
 category: "Guru Stories and Devotee Lives"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-05
