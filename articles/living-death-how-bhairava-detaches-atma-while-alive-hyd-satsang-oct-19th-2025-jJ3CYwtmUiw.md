@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "Living Death: How Bhairava Detaches the Atma While Alive — Hyderabad Satsang Oct 19th 2025"
-breadcrumbTitle: "Bhairava Detaches the Atma While Alive"
-description: "Shri Praveen Radhakrishna explains the profound concept of 'living death' — how Bhairava takes control of the Atma even while the physical body is still active — and how the Khepa Parampara provides a radical, ruleless path to Devi for every sincere seeker."
-keywords: "Shri Praveen Radhakrishna, Bhairava, Khyapa Parampara, Khepa Tradition, Living Death, Atma, Kali, Bama Khepa, Shama Khepa, Kshetrapala, Kundalini, Hyderabad Satsang, Bhog Mukti Moksha, Adya Kali"
+title: "Living Death: How Bhairava Detaches the Atma While Alive"
+breadcrumbTitle: "Bhairava and Living Death"
+description: "Shri Praveen Radhakrishna explains 'living death': how Bhairava takes control of the Atma while the body lives, and the radical, ruleless Khepa path to Devi."
+metaDescription: "Shri Praveen Radhakrishna explains 'living death': how Bhairava takes control of the Atma while the body lives, and the radical, ruleless Khepa path to Devi."
+keywords: "Shri Praveen Radhakrishna, Bhairava, Khyapa Parampara, Khepa Tradition, Living Death, Atma, Kali, Bama Khepa, Shama Khepa, Kshetrapala, Kundalini, Hyderabad Satsang, Bhog Mukti Moksha, Adya Kali, Trishna, cosmic surgeon"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Shri Praveen Radhakrishna"
 date: 2026-03-18 01:32:00

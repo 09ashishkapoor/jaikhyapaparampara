@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "Living Shiva of Tarapeeth: The Miraculous Stories of Bama-deb Baba and Divine Intervention"
+title: "Living Shiva of Tarapeeth: The Miracles of Bama-deb Baba"
 breadcrumbTitle: "Bama-deb Baba Miracles"
-description: "Chronicles of miraculous incidents from the life of Bama-deb Baba, Guru Shyama Khyapa's spiritual predecessor, demonstrating his transcendent power, compassion, and ability to intervene silently in the lives of his devotees."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Bama-deb Baba, miracles, Tarapeeth, spiritual power, divine intervention, living Shiva"
+description: "Bama-deb Baba, the Living Shiva of Tarapeeth: Guru Shyama Khyapa recounts his many miracles, his deep compassion, and his silent service to devotees."
+metaDescription: "Bama-deb Baba, the Living Shiva of Tarapeeth: Guru Shyama Khyapa recounts his many miracles, his deep compassion, and his silent service to devotees."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Bama-deb Baba, miracles, Tarapeeth, spiritual power, divine intervention, living Shiva, Kriya Yoga, paralyzed hand"
 category: "Guru Stories and Devotee Lives"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-16 10:51:00

@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "Sadhak Shantikunje: A Meeting of Spiritual Masters at Gurudev's Ashram"
+title: "Swami Tantra Devananda and Sujoy Palit at Gurudev's Ashram"
 breadcrumbTitle: "Meeting of Sadhus"
-description: "Gurubaba Shyama Khyapa hosts Swami Tantra Devananda from Belur Math and Sujoy Palit from the Indian Sadhu Society, discussing spiritual recognition,  divine calls, and the power of love and devotion."
-keywords: "Guru Deva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Swami Tantra Devananda, Belur Math, Indian Sadhu Society, spiritual meeting, divine call, tantra, devotion, love"
+description: "Gurubaba Shyama Khyapa hosts Swami Tantra Devananda and Sujoy Palit of the Indian Sadhu Society to discuss divine calls, tantra and devotion."
+metaDescription: "Gurubaba Shyama Khyapa hosts Swami Tantra Devananda and Sujoy Palit of the Indian Sadhu Society to discuss divine calls, tantra and devotion."
+keywords: "Guru Deva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Swami Tantra Devananda, Belur Math, Indian Sadhu Society, spiritual meeting, divine call, tantra, devotion, love, Shantishonj, Maha Purush"
 category: "Guru Stories and Devotee Lives"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-05

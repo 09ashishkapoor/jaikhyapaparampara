@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "Mother's Comings and Goings: Guru Shyama Khyapa on Building a Home Temple"
+title: "Pran Pratishtha: Building a Home Temple for Bama Tara"
 breadcrumbTitle: "Mother's Comings and Goings"
-description: "Guru Shyama Khyapa performs Pran Pratishtha for a devotee from Haldia, blesses a home temple for Bama Tara, and warns against commercializing worship or taking money for the Mother."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Shyama Khyapa, Pran Pratishtha, Bama Tara, Bamdev Baba, Home Temple, Haldia, Devotion, Worship, Commercial Worship"
+description: "Guru Shyama Khyapa performs Pran Pratishtha for a Bama Tara statue from Haldia and warns a devotee never to take money for the Mother's worship."
+metaDescription: "Guru Shyama Khyapa performs Pran Pratishtha for a Bama Tara statue from Haldia and warns a devotee never to take money for the Mother's worship."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Shyama Khyapa, Pran Pratishtha, Bama Tara, Bamdev Baba, Home Temple, Haldia, Devotion, Worship, Commercial Worship, Tanumoy Babu, consecration"
 category: "Guru Stories and Devotee Lives"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-15 11:55:00

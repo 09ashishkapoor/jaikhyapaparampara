@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "This Is Not the Time for Any Festival: Gurudev Removes the Garland"
+title: "Akshaya Tritiya: Why Shyama Khyapa Removed His Garland"
 breadcrumbTitle: "Not Time for Festival"
-description: "On Akshaya Tritiya during the devastating COVID second wave, Guru Shyama Khyapa removes his garland and declares the day inauspicious, unable to celebrate while young lives are being lost to the pandemic."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Akshaya Tritiya, COVID, Pandemic, Second Wave, Oxygen, Death, Inauspicious, Garland, Compassion, Gargidi"
+description: "On Akshaya Tritiya during the COVID-19 pandemic, Guru Shyama Khyapa removes his garland and refuses to call the day auspicious while young lives are lost."
+metaDescription: "On Akshaya Tritiya during the COVID-19 pandemic, Guru Shyama Khyapa removes his garland and refuses to call the day auspicious while young lives are lost."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Akshaya Tritiya, COVID, Pandemic, Second Wave, Oxygen, Death, Inauspicious, Garland, Compassion, Gargidi, medicine, black marketing"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-10 10:59:00

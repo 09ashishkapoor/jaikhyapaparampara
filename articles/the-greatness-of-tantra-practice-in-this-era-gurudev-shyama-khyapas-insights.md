@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "The Greatness of Tantra Practice in This Era: Gurubaba Shyama Khyapa's Insights"
+title: "The Greatness of Tantra: Shyama Khyapa on True Diksha"
 breadcrumbTitle: "Greatness of Tantra"
-description: "Guru Shyama Khyapa explains the true purpose of Tantra practice, the essence of becoming a Tantrik, the importance of serving society without greed, and why Diksha (initiation) should never be sold."
-keywords: "Guru Deva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Tantra, Tantrik, Tantra Sadhana, Diksha, Initiation, Welfare, Jagannath"
+description: "Guru Shyama Khyapa explains the true purpose of Tantra, what it means to be a Tantrik, service without greed, and why Diksha must never be sold."
+metaDescription: "Guru Shyama Khyapa explains the true purpose of Tantra, what it means to be a Tantrik, service without greed, and why Diksha must never be sold."
+keywords: "Guru Deva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Tantra, Tantrik, Tantra Sadhana, Diksha, Initiation, Welfare, Jagannath, world welfare, self-satisfaction"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-05

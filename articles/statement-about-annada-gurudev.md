@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "A Statement About Annada from the Mouth of Gurudev"
+title: "Mother Annada: Why Money Pollutes a Temple's Sanctity"
 breadcrumbTitle: "Statement About Annada"
-description: "Gurudev explains the concept of Mother Annada (the provider of food) and why one should not display prosperity to her. Discusses the difference between honest and dishonest money in temple donations."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Annada, temple, donation, money, devotion"
+description: "Guru Shyama Khyapa explains why his temple says not to display prosperity to Mother Annada, and contrasts honest money with money earned from sin."
+metaDescription: "Guru Shyama Khyapa explains why his temple says not to display prosperity to Mother Annada, and contrasts honest money with money earned from sin."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Annada, temple, donation, money, devotion, Ramprasad, donation box"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-15 10:21:00

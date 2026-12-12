@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "Kindness vs Justice: Guru Shyama Khyapa Answers Devotees' Questions on Dualism and Divine Will"
-breadcrumbTitle: "Kindness vs Justice and God's Will"
-description: "Guru Shyama Khyapa answers devotees' profound questions about the difference between kindness and justice, the concepts of dualism and non-dualism, and whether God truly incites human actions."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, kindness, justice, dualism, non-dualism, dvaita, advaita, divine will, free will, Ramprasad, devotees' questions"
+title: "Kindness vs Justice: Shyama Khyapa on Dualism and God's Will"
+breadcrumbTitle: "Kindness vs Justice"
+description: "Guru Shyama Khyapa explains the difference between kindness and justice, contrasts dualism with non-dualism, and asks whether God incites human actions."
+metaDescription: "Guru Shyama Khyapa explains the difference between kindness and justice, contrasts dualism with non-dualism, and asks whether God incites human actions."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, kindness, justice, dualism, non-dualism, dvaita, advaita, divine will, free will, Ramprasad, devotees' questions, will power, mercy"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-10 10:26:00

@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "Keshavji: The Beautiful Child of Mother India and Gurudev's Father Figure"
-breadcrumbTitle: "Keshavji: Beautiful Child of Mother India"
-description: "Guru Shyama Khyapa tells the story of his deep father-son bond with Keshavji, a 96-year-old RSS veteran who spent 80 years in selfless service to India, and whose photo Gurudev keeps at the feet of the Mother Goddess."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Keshavji, Keshav Bhavan, Kalyan Bhavan, Bharat Mata, RSS veteran, father-son bond, Gita reader, Hindutva"
+title: "Keshavji: The 96-Year-Old Father Figure of Gurudev"
+breadcrumbTitle: "Keshavji: A Father Figure"
+description: "Guru Shyama Khyapa recalls his father-son bond with Keshavji, a 96-year-old Sangh worker who served India 80 years and whose photo sits at the Mother's feet."
+metaDescription: "Guru Shyama Khyapa recalls his father-son bond with Keshavji, a 96-year-old Sangh worker who served India 80 years and whose photo sits at the Mother's feet."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Keshavji, Keshav Bhavan, Kalyan Bhavan, Bharat Mata, RSS veteran, father-son bond, Gita reader, Hindutva, Sangh, Nimtala Ghat"
 category: "Guru Stories and Devotee Lives"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-16 22:44:00

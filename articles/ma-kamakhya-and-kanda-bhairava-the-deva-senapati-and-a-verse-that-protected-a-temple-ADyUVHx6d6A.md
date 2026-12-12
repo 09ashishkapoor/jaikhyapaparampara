@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "Ma Kamakhya and Kanda Bhairava: The Deva Senapati and a Verse That Protected a Temple"
+title: "Kanda Bhairava: Deva Senapati and the Temple-Saving Verse"
 breadcrumbTitle: "Kamakhya & Kanda"
-description: "Shri Praveen Radhakrishna explains Kanda Bhairava as the commander who upholds the Agamas, connects India’s historical losses to a karmic balancing cycle, and reveals how Arunagirinathar’s Tiruppugazh preserved Dharma centuries later—while warning seekers to burn hatred before it becomes destiny."
-keywords: "Shri Praveen Radhakrishna, Bhairava, Khyapa Parampara, Khepa Tradition, Kanda Bhairava, Skanda, Kartikeya, Muruga, Shanmukha, Saravana, Deva Senapati, Ma Kamakhya, Shakti Peetha, Sati, Mathura, Mahmud of Ghazni, libraries burned, karma, Kala Chakra, Sri Krishna, Gita, Kali Yuga, Arunagirinathar, Tiruppugazh, Chidambaram, Thillai Nataraja Temple, Dikshitars, British rule, hatred, Agni Chakra, Sanatana Dharma"
+description: "Shri Praveen Radhakrishna explains Kanda Bhairava as the Deva Senapati who upholds the Agamas, and how a Tiruppugazh verse protected a temple."
+metaDescription: "Shri Praveen Radhakrishna explains Kanda Bhairava as the Deva Senapati who upholds the Agamas, and how a Tiruppugazh verse protected a temple."
+keywords: "Shri Praveen Radhakrishna, Bhairava, Khyapa Parampara, Khepa Tradition, Kanda Bhairava, Skanda, Kartikeya, Muruga, Shanmukha, Saravana, Deva Senapati, Ma Kamakhya, Shakti Peetha, Sati, Mathura, Mahmud of Ghazni, libraries burned, karma, Kala Chakra, Sri Krishna, Gita, Kali Yuga, Arunagirinathar, Tiruppugazh, Chidambaram, Thillai Nataraja Temple, Dikshitars, British rule, hatred, Agni Chakra, Sanatana Dharma, Agamas"
 category: "Guru Stories and Devotee Lives"
 author: "??? Shri Praveen Radhakrishna"
 date: 2026-03-18 00:40:00
