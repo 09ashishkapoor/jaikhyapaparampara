@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Bhairava Sadhana: Depression, Sri Krishna, and the Sacred Meaning of Loneliness"
-breadcrumbTitle: "Depression, Sri Krishna, and Loneliness in Sadhana"
-description: "Shri Praveen Radhakrishna addresses the depression and loneliness that Sadhakas inevitably face, using Sri Krishna's solitary death in the forest as the greatest teaching on karma-burning — and why the absence of special days is a mark of genuine Sadhana."
+title: "Bhairava Sadhana: Depression, Sri Krishna and Loneliness"
+breadcrumbTitle: "Depression and Loneliness"
+description: "Shri Praveen Radhakrishna explains why depression and loneliness mark real progress, using Sri Krishna's solitary death as the lesson on burning karma."
+metaDescription: "Shri Praveen Radhakrishna explains why depression and loneliness mark real progress, using Sri Krishna's solitary death as the lesson on burning karma."
 keywords: "Shri Praveen Radhakrishna, Bhairava, Khyapa Parampara, Khepa Tradition, Sadhana, depression, loneliness, Sri Krishna, karma, Moksha, Vairagya, Kali Yuga, special days, Ashtami"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Shri Praveen Radhakrishna"

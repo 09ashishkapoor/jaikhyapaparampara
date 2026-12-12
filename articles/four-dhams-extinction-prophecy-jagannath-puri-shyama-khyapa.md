@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "Four Dhams on the Verge of Extinction? Guru Shyama Khyapa on Prophecies and Destruction"
+title: "Four Dhams Will Vanish: Tsunami Prophecy Near Puri"
 breadcrumbTitle: "Four Dhams Extinction Prophecy"
-description: "Guru Shyama Khyapa reveals how all four Dhams will vanish, the Ganga will return to heaven, and a celestial object will strike near Puri causing a massive tsunami in Kali Yuga's final days."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Shyama Khyapa, Four Dhams, Jagannath Puri, Prophecy, Bhavishya Malika, Kali Yuga, Destruction, Kalki Avatar, Ganga"
+description: "Guru Shyama Khyapa says a celestial object will strike the sea near Puri and send a tsunami over Jagannath Dham, and that all four Dhams will vanish."
+metaDescription: "Guru Shyama Khyapa says a celestial object will strike the sea near Puri and send a tsunami over Jagannath Dham, and that all four Dhams will vanish."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Shyama Khyapa, Four Dhams, Jagannath Puri, Prophecy, Bhavishya Malika, Kali Yuga, Destruction, Kalki Avatar, Ganga, Tsunami"
 category: "Prophecy and World Events"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-15 11:50:00

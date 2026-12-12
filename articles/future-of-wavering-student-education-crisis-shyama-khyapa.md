@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "What is the Future of the Wavering Student? - Guru Shyama Khyapa's Warning"
+title: "West Bengal Education Crisis: What It Means for Students"
 breadcrumbTitle: "Future of Wavering Student"
-description: "Guru Shyama Khyapa discusses the grim future of students in West Bengal's education system, the consequences of marks given without exams, and the impact on job prospects."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Shyama Khyapa, Education Crisis, Student Future, West Bengal, COVID-19, Exams, Khyapa Parampara"
+description: "Guru Shyama Khyapa warns that West Bengal's exam-free results will not win students college seats or jobs, and the damage to education will have consequences."
+metaDescription: "Guru Shyama Khyapa warns that West Bengal's exam-free results will not win students college seats or jobs, and the damage to education will have consequences."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Shyama Khyapa, Education Crisis, Student Future, West Bengal, COVID-19, Exams, Khyapa Parampara, Madhyamik, Higher Secondary"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-15 12:00:00

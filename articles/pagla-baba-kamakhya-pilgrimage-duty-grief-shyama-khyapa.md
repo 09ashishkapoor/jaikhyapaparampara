@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Pagla Baba's Kamakhya Pilgrimage and Gurudev's Teachings on Duty and Grief"
+title: "Pagla Baba's Kamakhya Pilgrimage: Duty and Grief"
 breadcrumbTitle: "Pilgrimage, Duty, and Grief"
-description: "Guru Shyama Khyapa discusses the spiritual merit of Pagla Baba's walking pilgrimage to Kamakhya, and shares profound insights on balancing personal grief with duty to serve others."
+description: "Guru Shyama Khyapa explains that companions on Pagla Baba's walk to Kamakhya earn the same merit, and how he keeps serving others through personal grief."
+metaDescription: "Guru Shyama Khyapa explains that companions on Pagla Baba's walk to Kamakhya earn the same merit, and how he keeps serving others through personal grief."
 keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Pagla Baba, Kamakhya, Pilgrimage, Spiritual Merit, Duty, Grief, Service"
 category: "Guru Stories and Devotee Lives"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"

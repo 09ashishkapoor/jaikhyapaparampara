@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Fear of Kala Bhairava Sadhana: Vairagya, Eligibility, and the Missing Kula Devata"
+title: "Fear of Kala Bhairava Sadhana: Eligibility and Kula Devata"
 breadcrumbTitle: "Fear of Kala Bhairava Sadhana"
-description: "Shri Praveen Radhakrishna addresses the widespread fear surrounding Bhairava Sadhana, distinguishes between Batuka and Kala Bhairava paths, and provides guidance for those uncertain about their Kula Devata."
+description: "Shri Praveen Radhakrishna says fear disqualifies seekers from Kala Bhairava, explains the funeral-pyre test, and offers a practice for the missing Kula Devata."
+metaDescription: "Shri Praveen Radhakrishna says fear disqualifies seekers from Kala Bhairava, explains the funeral-pyre test, and offers a practice for the missing Kula Devata."
 keywords: "Shri Praveen Radhakrishna, Bhairava, Khyapa Parampara, Khepa Tradition, Kala Bhairava, Batuka Swarnakarshana Bhairava, Vairagya, Kula Devata, Maa Adya Kali, eligibility, funeral pyre"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Shri Praveen Radhakrishna"

@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Bhairava Kali Sadhana: Becoming Her Child — Desires, Celibacy, Attitude, and the Consuming Black Mass"
-breadcrumbTitle: "Becoming Her Child: Desires, Celibacy, and Kali"
-description: "Shri Praveen Radhakrishna delivers profound teachings on why true Brahmacharya comes from over-indulgence and not suppression, why Maa Kali wears babies as earrings, how the Sadhaka must live like a child to become her ornament, and the cosmic truth of Maa Kali as the Black Mass that will one day consume the Sun."
+title: "Bhairava Kali Sadhana: Why Kali Wears Babies as Earrings"
+breadcrumbTitle: "Becoming Her Child"
+description: "Shri Praveen Radhakrishna explains why true Brahmacharya comes from finishing desire, and why Maa Kali wears babies as earrings: the Sadhaka as her child."
+metaDescription: "Shri Praveen Radhakrishna explains why true Brahmacharya comes from finishing desire, and why Maa Kali wears babies as earrings: the Sadhaka as her child."
 keywords: "Shri Praveen Radhakrishna, Bhairava, Khyapa Parampara, Khepa Tradition, Maa Kali, Kala Bhairava, Brahmacharya, celibacy, desires, Vairagya, Sadhana, non-attachment, Smashana Kali, black mass, child ornament, Kali earrings"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Shri Praveen Radhakrishna"

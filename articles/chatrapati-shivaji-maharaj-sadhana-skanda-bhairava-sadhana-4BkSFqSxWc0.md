@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Chhatrapati Shivaji Maharaj: Kali Putra, Skanda Bhairava, and the True Sadhana of Smashana Kali"
-breadcrumbTitle: "Shivaji Maharaj: Kali Putra and Smashana Kali"
-description: "Shri Praveen Radhakrishna explains the true nature of Smashana Kali, the Kali Putra mindset through the life of Chhatrapati Shivaji Maharaj, and what it truly means to break the Kala Chakra — going far beyond ordinary Sadhana into the territory of Devi's chosen sons."
+title: "Chhatrapati Shivaji Maharaj: Kali Putra, Skanda Bhairava"
+breadcrumbTitle: "Shivaji Maharaj: Kali Putra"
+description: "Shri Praveen Radhakrishna presents Chhatrapati Shivaji Maharaj as Skanda Bhairava and the Kali Putra who broke the Kala Chakra, and Sambhaji as its blood price."
+metaDescription: "Shri Praveen Radhakrishna presents Chhatrapati Shivaji Maharaj as Skanda Bhairava and the Kali Putra who broke the Kala Chakra, and Sambhaji as its blood price."
 keywords: "Shri Praveen Radhakrishna, Bhairava, Khyapa Parampara, Khepa Tradition, Smashana Kali, Ma Adhya Kali, Kali Putra, Chhatrapati Shivaji Maharaj, Sambhaji Maharaj, Skanda, Kartikeya, Kala Chakra, Ma Bhavani, Skanda Bhairava, Deva Senapati"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Shri Praveen Radhakrishna"

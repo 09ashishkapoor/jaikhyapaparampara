@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "Annapurna Puja: Gurudev's Spiritual Journey from Kamakhya to Benares and the Divine Calling"
-breadcrumbTitle: "Annapurna Puja Journey"
-description: "Guru Shyama Khyapa recounts his transformative spiritual journey from legal practice to Tarapith, Kamakhya, and Benares, leading to 30 years of continuous Annapurna Puja at his home."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Shyama Khyapa, Annapurna Puja, Kamakhya, Benares, Varanasi, Manikarnika Ghat, Kumari Puja, Spiritual Journey, Khyapa Parampara"
+title: "From Lawyer to Tantra: Shyama Khyapa's Divine Calling"
+breadcrumbTitle: "From Lawyer to Tantra"
+description: "Guru Shyama Khyapa recounts how a Nepal business order and a Tarapith vision led him to abandon his law practice and give himself to the Mother's service."
+metaDescription: "Guru Shyama Khyapa recounts how a Nepal business order and a Tarapith vision led him to abandon his law practice and give himself to the Mother's service."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Shyama Khyapa, Annapurna Puja, Kamakhya, Spiritual Journey, Khyapa Parampara, Tarapith, Pashupatinath"
 category: "Guru Stories and Devotee Lives"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-09 19:02:00

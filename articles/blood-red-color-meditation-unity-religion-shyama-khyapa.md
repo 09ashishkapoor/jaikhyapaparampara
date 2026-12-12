@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "Your Blood, My Blood - The Color of Everything is Red: Unity Beyond Religion"
+title: "One Blood, One God: Meditation and Unity Beyond Religion"
 breadcrumbTitle: "Blood Unity Meditation"
-description: "Guru Shyama Khyapa explains how meditation leads to God, discusses the unity of all religions, and shares the story of Bamdeb Baba's hidden blessings. He emphasizes that blood has no religion and that true spiritual realization comes through meditation alone."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Meditation, God, Allah, Unity of Religion, Blood, Bamdeb Baba, Sanatan Dharma"
+description: "Guru Shyama Khyapa says deep meditation is the only way to God, that Ram and Rahim are one, and that blood transfusion shows religion cannot divide people."
+metaDescription: "Guru Shyama Khyapa says deep meditation is the only way to God, that Ram and Rahim are one, and that blood transfusion shows religion cannot divide people."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Meditation, God, Allah, Unity of Religion, Blood, Bamdeb Baba, Sanatan Dharma, Abdullah Khan"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-16 10:10:00

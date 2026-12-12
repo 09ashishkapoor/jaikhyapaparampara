@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "The Tale of the Mermaid and the Creation of Vyasadeva: Parashara Muni's Divine Destiny"
+title: "Parashara Muni and Satyavati: The Birth of Vyasadeva"
 breadcrumbTitle: "Vyasadeva Birth Parashara Muni"
-description: "Guru Shyama Khyapa reveals the profound story of Parashara Muni's divine encounter with Satyavati the mermaid-girl, leading to the birth of Vyasadeva, the author of the Mahabharata."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Parashara Muni, Vyasadeva, Satyavati, Mahabharata, Vedas, spiritual lineage"
+description: "Guru Shyama Khyapa traces Parashara Muni's lineage and his meeting with Satyavati the ferry girl, through which Vyasadeva, author of the Mahabharata, was born."
+metaDescription: "Guru Shyama Khyapa traces Parashara Muni's lineage and his meeting with Satyavati the ferry girl, through which Vyasadeva, author of the Mahabharata, was born."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Parashara Muni, Vyasadeva, Satyavati, Mahabharata, Vedas, spiritual lineage, Vishnu Purana"
 category: "Guru Stories and Devotee Lives"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-16 10:42:00

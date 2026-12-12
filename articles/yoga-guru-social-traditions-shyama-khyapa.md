@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "Yoga, the Guru, and Social Traditions: Insights from Guru Baba Shyama Khyapa"
+title: "Sankhya Yoga and the Guru: Shyama Khyapa on Widowhood"
 breadcrumbTitle: "Yoga & Guru"
-description: "Guru Baba Shyama Khyapa explains why Sankhya Yoga is best for common people, the supreme importance of the Guru, and discusses traditional views on widowhood and remarriage."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Baba Shyama Khyapa, Sankhya Yoga, Bhagavad Gita, Guru Brahma, Sadguru, widow remarriage, Sati, Ishwar Chandra Vidyasagar, desire, spiritual practice, Ishto"
+description: "Guru Baba Shyama Khyapa explains why Sankhya Yoga suits ordinary people, why the Guru is revered as God, and gives his views on widowhood and remarriage."
+metaDescription: "Guru Baba Shyama Khyapa explains why Sankhya Yoga suits ordinary people, why the Guru is revered as God, and gives his views on widowhood and remarriage."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Baba Shyama Khyapa, Sankhya Yoga, Bhagavad Gita, Guru Brahma, Sadguru, widow remarriage, Sati, Ishwar Chandra Vidyasagar, desire, spiritual practice, Ishto, widowhood, Vaidhavya"
 category: "Sadhana, Tantra and Mantra"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2025-12-27 11:30:00

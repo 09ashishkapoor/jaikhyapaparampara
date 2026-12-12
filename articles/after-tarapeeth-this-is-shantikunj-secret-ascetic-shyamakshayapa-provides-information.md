@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "After Tarapeeth, This is Shantikunj | Secret Ascetic Shyama Khyapa Provides Information"
-breadcrumbTitle: "Shantikunj and Spiritual Wisdom"
-description: "Guru Shyama Khyapa and S. P. Mukherjee discuss the importance of mental resilience, the true nature of devotion, and the spiritual immunity gained through faith and sacred rituals."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Tara Peeth, Shantikunj, Spiritual Immunity, Mental Resilience, Maha Mrityunjaya Yajna, Tantra, Devotion"
+title: "Shyama Khyapa on Immunity, Faith and a 1,000-Day Yajna"
+breadcrumbTitle: "Shantikunj and Immunity"
+description: "Guru Shyama Khyapa and S. P. Mukherjee discuss mental resilience, faith and the spiritual immunity he credits to a vowed 1,000-day Maha Mrityunjaya Yajna."
+metaDescription: "Guru Shyama Khyapa and S. P. Mukherjee discuss mental resilience, faith and the spiritual immunity he credits to a vowed 1,000-day Maha Mrityunjaya Yajna."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Tara Peeth, Shantikunj, Spiritual Immunity, Mental Resilience, Maha Mrityunjaya Yajna, Tantra, Devotion, S. P. Mukherjee"
 category: "Guru Stories and Devotee Lives"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-09
