@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Director to Director: Filming Ramprasad and Bamakhepa—The Hidden Dangers"
-breadcrumbTitle: "Director Filming Ramprasad Bamakhepa"
-description: "Film director Indrajit shares harrowing experiences of making spiritual biopics—mysterious illnesses, accidents, and deaths that plagued the cast and crew of Ramprasad and Bamakhepa."
+title: "Filming Ramprasad and Bamakhepa: The Hidden Dangers"
+breadcrumbTitle: "Filming Ramprasad and Bamakhepa"
+description: "Director Indrajit recounts the misfortunes that hit the cast and crew of his Ramprasad and Bamakhepa serials, and why such roles demand devotion and caution."
+metaDescription: "Director Indrajit recounts the misfortunes that hit the cast and crew of his Ramprasad and Bamakhepa serials, and why such roles demand devotion and caution."
 keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Director, Film, Ramprasad, Bamakhepa, Arindam, Indrajit, Dangers, Spiritual, Consequences, Guillian-Barré"
 category: "Guru Stories and Devotee Lives"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"

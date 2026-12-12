@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Shirdi Sai Baba Part One: Dattatreya Incarnation, Ramakrishna Connection, and Teachings of Unity"
-breadcrumbTitle: "Shirdi Sai Baba Dattatreya Ramakrishna Unity"
-description: "Guru Shyama Khyapa discusses the mysterious origins of Shirdi Sai Baba, his incarnation as Dattatreya, his blending of Hindu Advaita and Sufi Islam into the message 'Sabka Malik Ek,' and his remarkable spiritual connection with Ramakrishna Paramahansa."
+title: "Shirdi Sai Baba Part One: Dattatreya and Ramakrishna"
+breadcrumbTitle: "Shirdi Sai Baba Part One"
+description: "Guru Shyama Khyapa on Shirdi Sai Baba Part One: his unknown origins, the Dattatreya incarnation, the Sufi-Advaita unity of Sabka Malik Ek, and Ramakrishna."
+metaDescription: "Guru Shyama Khyapa on Shirdi Sai Baba Part One: his unknown origins, the Dattatreya incarnation, the Sufi-Advaita unity of Sabka Malik Ek, and Ramakrishna."
 keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Shirdi Sai Baba, Dattatreya, Ramakrishna Paramahansa, Sabka Malik Ek, Sufism, Advaita, Dwarkamai"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"

@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "Predict the Future: Nimittha Shastra, Trikaal Darshan, and Bhairava Sadhana"
-breadcrumbTitle: "Nimittha Shastra and Trikaal Darshan"
-description: "Shri Praveen Radhakrishna reveals the Bhairava Sadhana technique of Nimittha Shastra — reading omens in daily life — and explains how silence, organic paths, and mastery of the three times (past, present, future) constitute the heart of Trikaal Darshan."
-keywords: "Shri Praveen Radhakrishna, Bhairava, Khyapa Parampara, Khepa Tradition, Nimittha Shastra, Trikaal Darshan, Dhumavati, Karma Yoga, Sadhana, omens, signs, organic path, Kula Devata, Dakshineshwar"
+title: "Nimitta Shastra: Omens, Trikaal Darshan, Bhairava Sadhana"
+breadcrumbTitle: "Nimitta Shastra and Trikaal"
+description: "Shri Praveen Radhakrishna shows Nimitta Shastra as a daily Bhairava Sadhana skill: reading omens, silence, and Trikaal Darshan across past, present and future."
+metaDescription: "Shri Praveen Radhakrishna shows Nimitta Shastra as a daily Bhairava Sadhana skill: reading omens, silence, and Trikaal Darshan across past, present and future."
+keywords: "Shri Praveen Radhakrishna, Bhairava, Khyapa Parampara, Khepa Tradition, Trikaal Darshan, Dhumavati, Karma Yoga, Sadhana, omens, signs, organic path, Kula Devata, Dakshineshwar, Nimitta Shastra, Nimitta"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Shri Praveen Radhakrishna"
 date: 2026-03-18 00:45:00

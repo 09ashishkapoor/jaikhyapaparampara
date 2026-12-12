@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Conquering Lust and Addictions in Bhairava Sadhana: Kanda Bhairava and the Lesson of Femininity"
+title: "Kanda Bhairava: Lust, Addiction and Seeing Devi in Women"
 breadcrumbTitle: "Conquer Lust"
-description: "Shri Praveen Radhakrishna explains why lust and addiction intensify as Prana rises in Bhairava Sadhana, why a seeker should not shame themselves as immoral, and how devotion matures when every woman is seen as Devi rather than as an object of desire."
+description: "Shri Praveen Radhakrishna explains why lust and addiction rise as Prana climbs in Bhairava Sadhana and how seeing Devi in every woman matures devotion."
+metaDescription: "Shri Praveen Radhakrishna explains why lust and addiction rise as Prana climbs in Bhairava Sadhana and how seeing Devi in every woman matures devotion."
 keywords: "Shri Praveen Radhakrishna, Bhairava, Khyapa Parampara, Khepa Tradition, Bhairava Sadhana, lust, addiction, Prana, Vatuka Bhairava, Kanda Bhairava, Cand Bhairava, Kali Yuga, morality, Ajnana, Devi, femininity, Ma Adhya, Adya Kali, Arunagirinathar, Kandan, Muruga, Saravana Bhava, self-control, detachment, discipline"
 category: "Spiritual Teachings and Philosophy"
 author: "??? Shri Praveen Radhakrishna"

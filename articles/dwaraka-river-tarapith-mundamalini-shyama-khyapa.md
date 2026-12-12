@@ -1,9 +1,9 @@
 ---
 layout: article
-title: "The Sacred Dwaraka River at Tarapith: Gurudev's Revelations on the North-Flowing River"
+title: "Dwaraka River: The North-Flowing Uttarabahini of Tarapith"
 breadcrumbTitle: "Dwaraka River Mysteries"
-description: "Guru Shyama Khyapa reveals the mystical secrets of the Dwaraka River at Mundamalitala, the unique South-to-North flowing river where the Divine Mother bathes at 4 AM, and its significance for Kumbhaka practice."
-metaDescription: "The river at Tarapith is the Dwaraka. Guru Shyama Khyapa discusses its northward flow and the sacred significance of Mundamalitala in this English translation."
+description: "At Mundamalitala, Guru Shyama Khyapa explains why the Dwaraka flows south to north, the Mother's 4 AM bath, her Mundamala garland and the Kumbhaka link."
+metaDescription: "At Mundamalitala, Guru Shyama Khyapa explains why the Dwaraka flows south to north, the Mother's 4 AM bath, her Mundamala garland and the Kumbhaka link."
 keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Shyama Khyapa, Dwaraka River, Tarapith, Mundamalitala, Uttarabahini, Kumbhaka, Sati Ghat, Divine Mother, Khyapa Parampara"
 category: "Guru Stories and Devotee Lives"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"

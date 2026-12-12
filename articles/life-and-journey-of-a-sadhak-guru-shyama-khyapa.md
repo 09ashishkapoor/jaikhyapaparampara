@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "The Life and Journey of a Sadhak: From Struggling Priest to World-Renowned Guru by Shyama Khyapa"
+title: "Guru Shyama Khyapa: From Priest to Cremation-Ground Sadhak"
 breadcrumbTitle: "Life Journey of a Sadhak"
-description: "Guru Shyama Khyapa shares an intimate account of his 35-year spiritual journey—from a young priest performing rituals for survival, to establishing a flourishing export business, to receiving a divine dream that led him to abandon everything and embrace intense cremation ground sadhana. Discover how personal sacrifice, unwavering faith, and divine grace transformed him into a globally respected spiritual master."
+description: "Guru Shyama Khyapa traces 35 years: a boy priest who fed his family, a large export business, and the dream that sent him to cremation-ground sadhana."
+metaDescription: "Guru Shyama Khyapa traces 35 years: a boy priest who fed his family, a large export business, and the dream that sent him to cremation-ground sadhana."
 keywords: "Guru Deva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Life Journey, Spiritual Path, Sadhana, Tantra Practice, Cremation Ground, Divine Vision, Kali Puja, Avatar, Spiritual Transformation, Divine Grace, Bhavishya Malika, Kali Yuga, Prophecy, Spiritual Discipline, Guru Stories, Transformation"
 category: "Guru Stories and Devotee Lives"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"

@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "Dashamahabidya Sorashi (Shoroshi) Part 1: Kamakhya - The Conqueror of Desire - Guru Shyama Khyapa"
+title: "Shoroshi (Kamakhya) Part 1: Conquering Desire"
 breadcrumbTitle: "Shoroshi Kamakhya Part 1"
-description: "Guru Shyama Khyapa introduces the third Mahavidya Shoroshi (Kamakhya), explaining her iconography, the sixteen seed syllables, the seven Mahasatis, and the legends of the Kamakhya temple."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Shyama Khyapa, Sorashi, Shoroshi, Kamakhya, Kunjika, Dashamahavidya, sixteen syllables, Kameshwari, Khyapa Parampara"
+description: "Guru Shyama Khyapa introduces Shoroshi, the third Mahavidya: Kamakhya as Kameshwari, her ten colored hands, the sixteen seed syllables and the temple's legends."
+metaDescription: "Guru Shyama Khyapa introduces Shoroshi, the third Mahavidya: Kamakhya as Kameshwari, her ten colored hands, the sixteen seed syllables and the temple's legends."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Shyama Khyapa, Shoroshi, Kamakhya, Kunjika, Dashamahavidya, sixteen syllables, Kameshwari, Khyapa Parampara, Kameshwara, Cooch Behar"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-15 10:48:00

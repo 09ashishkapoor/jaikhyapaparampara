@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "The Vedas: Ancient Wisdom Revealed by Guru Shyama Khyapa"
-breadcrumbTitle: "The Vedas - Ancient Wisdom"
-description: "Guru Shyama Khyapa explains the four Vedas (Rig, Sama, Yajur, Atharva), the Fifth Veda (Rasayana), the concept of Hiranyagarbha, and the 24 principles of Gayatri."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Vedas, Rigveda, Samaveda, Yajurveda, Atharvaveda, Hiranyagarbha, Gayatri, Tantra, Khyapa Parampara, Spiritual Wisdom"
+title: "The Vedas and the Fifth Veda: Rasayana, Gayatri"
+breadcrumbTitle: "The Vedas and the Fifth Veda"
+description: "Guru Shyama Khyapa on the four Vedas and their deities, the Fifth Veda of Rasayana, the 24 principles of Gayatri and Hiranyagarbha, the Golden Womb."
+metaDescription: "Guru Shyama Khyapa on the four Vedas and their deities, the Fifth Veda of Rasayana, the 24 principles of Gayatri and Hiranyagarbha, the Golden Womb."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Vedas, Rigveda, Samaveda, Yajurveda, Atharvaveda, Hiranyagarbha, Gayatri, Tantra, Khyapa Parampara, Spiritual Wisdom, Fifth Veda, Rasayana"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-15 11:01:00

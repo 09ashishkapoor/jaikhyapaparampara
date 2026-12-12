@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "The Powerful Secret of Uchchhishta Ganapati and Skanda Muruga: Valli Devi"
+title: "Uchchhishta Ganapati and Valli Devi: Maa Matangi's Secret"
 breadcrumbTitle: "Secret of Uchchhishta Ganapati"
-description: "On the occasion of Vinayaka Chaturthi, Shri Praveen Radhakrishna decodes the deeper Tantric meaning behind the folklore of Skanda, Valli Devi, and Ganesha — revealing Uchchhishta Ganapati's cosmic initiation of his brother into the hidden wisdom of Maa Matangi."
-keywords: "Shri Praveen Radhakrishna, Bhairava, Khyapa Parampara, Khepa Tradition, Uchchhishta Ganapati, Skanda Muruga, Valli Devi, Maa Matangi, Devasena, Tantra, Das Mahavidya, Vinayaka Chaturthi, Uchchhishta Chandalini"
+description: "On Vinayaka Chaturthi, Shri Praveen Radhakrishna reads the Skanda-Valli folklore as Tantric initiation, where Uchchhishta Ganapati transmits Matangi's vidya."
+metaDescription: "On Vinayaka Chaturthi, Shri Praveen Radhakrishna reads the Skanda-Valli folklore as Tantric initiation, where Uchchhishta Ganapati transmits Matangi's vidya."
+keywords: "Shri Praveen Radhakrishna, Bhairava, Khyapa Parampara, Khepa Tradition, Uchchhishta Ganapati, Skanda Muruga, Valli Devi, Maa Matangi, Devasena, Tantra, Das Mahavidya, Vinayaka Chaturthi, Uchchhishta Chandalini, Saturn"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Shri Praveen Radhakrishna"
 date: 2026-03-18 01:20:00

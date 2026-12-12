@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "Shirdi Sai Baba: The Saint Who Taught Love, Faith, and Patience"
+title: "Shirdi Sai Baba: The Yogi, the Fakir and Dwarkamai"
 breadcrumbTitle: "Shirdi Sai Baba"
-description: "Guru Shyama Khyapa shares his insights on Shirdi Sai Baba, discussing his life, spiritual teachings, connection with Dattatreya, and the famous saying 'Sabka Malik Ek'."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Shirdi Sai Baba, Dattatreya, spiritual guru, saint, Hindu Muslim unity, Narmada, Shani Shingnapur"
+description: "Guru Shyama Khyapa on Shirdi Sai Baba: the unknown-born yogi and fakir, his mosque Dwarkamai, Sabka Malik Ek, and the three-day samadhi linked to Ramakrishna."
+metaDescription: "Guru Shyama Khyapa on Shirdi Sai Baba: the unknown-born yogi and fakir, his mosque Dwarkamai, Sabka Malik Ek, and the three-day samadhi linked to Ramakrishna."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Shirdi Sai Baba, Dattatreya, spiritual guru, saint, Hindu Muslim unity, Narmada, Shani Shingnapur, Sabka Malik Ek, Dwarkamai"
 category: "Guru Stories and Devotee Lives"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-15 10:16:00
