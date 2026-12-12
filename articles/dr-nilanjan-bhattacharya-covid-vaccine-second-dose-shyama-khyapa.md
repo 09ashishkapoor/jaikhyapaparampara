@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "Gurudev's Disciple Dr. Nilanjan Bhattacharya Takes COVID Vaccine Second Dose"
-breadcrumbTitle: "Dr Nilanjan COVID Vaccine Second Dose"
-description: "In a candid conversation with Guru Shyama Khyapa, Doctor Nilanjan Bhattacharya shares his experience after receiving the second dose of the Covishield COVID-19 vaccine and discusses the current pandemic situation in West Bengal and the future of COVID vaccination."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, COVID-19, vaccine, Covishield, Dr Nilanjan Bhattacharya, West Bengal, second dose, herd immunity, pandemic, Covaxin, CoWIN"
+title: "Covishield Second Dose: Dr Nilanjan Bhattacharya on COVID"
+breadcrumbTitle: "Covishield Second Dose"
+description: "Dr Nilanjan Bhattacharya describes his Covishield second dose as Guru Shyama Khyapa notes COVID is barely visible in West Bengal and asks what comes next."
+metaDescription: "Dr Nilanjan Bhattacharya describes his Covishield second dose as Guru Shyama Khyapa notes COVID is barely visible in West Bengal and asks what comes next."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, COVID-19, vaccine, Covishield, Dr Nilanjan Bhattacharya, West Bengal, second dose, herd immunity, pandemic, Covaxin, CoWIN, Aadhaar"
 category: "Guru Stories and Devotee Lives"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-16 22:13:00

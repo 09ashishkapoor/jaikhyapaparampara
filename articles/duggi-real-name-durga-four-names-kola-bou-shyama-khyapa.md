@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "Not Durga, But Duggi: The Real Names of the Mother and Kola Bou Explained"
-breadcrumbTitle: "Duggi Real Name Durga Four Names"
-description: "Guru Shyama Khyapa reveals that Mother Durga's original name is 'Duggi,' explains her four primary names, and decodes the botanical significance of Kola Bou and the nine plants of Nabapatrika."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Duggi, Durga real name, Katyayani, Dakshayani, Narayani, Shibani, Kola Bou, Nabapatrika, Mahishasura, Nava Durga, Ganesh origin"
+title: "Duggi, Not Durga: The Mother's Real Name and Kola Bou"
+breadcrumbTitle: "Duggi and the Four Names"
+description: "Guru Shyama Khyapa reveals Mother Durga's original name is Duggi, gives her four names Katyayani, Dakshayani, Narayani and Shibani, and explains Kola Bou."
+metaDescription: "Guru Shyama Khyapa reveals Mother Durga's original name is Duggi, gives her four names Katyayani, Dakshayani, Narayani and Shibani, and explains Kola Bou."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Duggi, Durga real name, Katyayani, Dakshayani, Narayani, Shibani, Kola Bou, Nabapatrika, Mahishasura, Nava Durga, Ganesh origin, Kanya Kumari"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-09 19:28:00

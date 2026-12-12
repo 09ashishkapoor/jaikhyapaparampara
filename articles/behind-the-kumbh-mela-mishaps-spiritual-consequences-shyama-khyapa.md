@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "Behind the Kumbh Mela Mishaps: Spiritual Consequences and the Balance of Sin"
-breadcrumbTitle: "Insights on Kumbh Mela Mishaps"
-description: "Guru Shyama Khyapa discusses the spiritual consequences of the tragic events at the Kumbh Mela, explaining how a pilgrimage site loses its sanctity and the effects of carrying unpurified sins."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Kumbh Mela, Spiritual Consequences, Sin and Virtue, Ganga Sagar, Pilgrimage Sanctity"
+title: "Kumbh Mela Mishaps: Shyama Khyapa on Lost Sanctity"
+breadcrumbTitle: "Kumbh Mela Sanctity"
+description: "Guru Shyama Khyapa says a Kumbh site where people die or fire breaks out is no longer a Tirtha, and warns pilgrims against carrying the shadow of mourning."
+metaDescription: "Guru Shyama Khyapa says a Kumbh site where people die or fire breaks out is no longer a Tirtha, and warns pilgrims against carrying the shadow of mourning."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Kumbh Mela, Spiritual Consequences, Sin and Virtue, Ganga Sagar, Pilgrimage Sanctity, Tirtha"
 category: "Discourses, Questions & Practical Life"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-16 12:01:00

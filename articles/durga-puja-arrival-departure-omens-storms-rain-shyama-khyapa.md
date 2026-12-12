@@ -1,15 +1,15 @@
 ---
 layout: article
-title: "Durga Puja Omens: Elephant Arrival, Palanquin Departure and Coming Storms"
-breadcrumbTitle: "Durga Puja Omens and Warnings"
-description: "Guru Shyama Khyapa warns about the spiritual significance of Durga's arrival on an elephant and departure on a palanquin, predicting storms, floods, earthquakes and disasters to follow."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Durga Puja, elephant arrival, palanquin departure, storm prediction, flood warning, earthquake omen, natural disaster, Goddess Durga, spiritual warning, 50-year rain"
+title: "Durga Puja Omens: Elephant Arrival and Palanquin Departure"
+breadcrumbTitle: "Durga Puja Arrival Omens"
+description: "Guru Shyama Khyapa reads Durga's elephant arrival and palanquin departure as omens of storms, floods and earthquakes amid Kolkata's worst rain in 50 years."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Durga Puja, elephant arrival, palanquin departure, storm prediction, flood warning, earthquake omen, natural disaster, Goddess Durga, spiritual warning, 50-year rain, Pandal"
 category: "Prophecy and World Events"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-09 19:22:00
 readingTime: 4
 contentNotice: "disaster"
-metaDescription: "Durga Puja omen teaching on elephant arrival, palanquin departure, storms, floods, and earthquakes."
+metaDescription: "Guru Shyama Khyapa reads Durga's elephant arrival and palanquin departure as omens of storms, floods and earthquakes amid Kolkata's worst rain in 50 years."
 inBrief: "This article explains Guru Shyama Khyapa's reading of Durga Puja arrival and departure omens as signs of storms, floods, earthquakes, and unrest."
 keyPoints:
   - "Frames festival omens through traditional devotional interpretation."

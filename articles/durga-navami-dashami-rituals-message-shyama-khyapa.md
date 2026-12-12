@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "Durga Navami and Dashami: A Special Message from Guptasadhak Shyama Khyapa"
-breadcrumbTitle: "Navami, Dashami Rituals"
-description: "Gurudev explains Nabami and Dashami rituals—Ushmodak, Maha Snan, Ashta Shakti, Dash Dikpal, Ashta Bhairav and Bhairavi, Balidan, 64 Joginis, Batuk, Homa, and why early immersion matters."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Shyama Khyapa, Durga Puja, Navami, Dashami, Ashta Shakti, Balidan, Khyapa Parampara"
+title: "Durga Navami and Dashami Rituals: Shyama Khyapa Explains"
+breadcrumbTitle: "Navami and Dashami Rituals"
+description: "Guru Shyama Khyapa walks through the Nabami and Dashami rituals, from Ushmodak and Maha Snan to the 64 Joginis, Batuk and Homa, and why early immersion matters."
+metaDescription: "Guru Shyama Khyapa walks through the Nabami and Dashami rituals, from Ushmodak and Maha Snan to the 64 Joginis, Batuk and Homa, and why early immersion matters."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Shyama Khyapa, Durga Puja, Navami, Dashami, Ashta Shakti, Balidan, Khyapa Parampara, Ushmodak"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-15 11:32:00

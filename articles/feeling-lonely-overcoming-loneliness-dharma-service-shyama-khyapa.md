@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "Feeling Lonely? Guru Shyama Khyapa on Overcoming Loneliness Through Dharma and Selfless Service"
-breadcrumbTitle: "Feeling Lonely - Solution"
-description: "Guru Shyama Khyapa explains how broken joint families cause loneliness, shares stories of grieving parents finding peace through pilgrimage and service, and says God is the only true companion."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Shyama Khyapa, Loneliness, Joint Family, Dharma, Selfless Service, Suicide Prevention, Pilgrimage, Kedarnath, Amarnath, Pushkar, God"
+title: "Loneliness: Shyama Khyapa on Dharma and Selfless Service"
+breadcrumbTitle: "Loneliness and Dharma"
+description: "Guru Shyama Khyapa traces loneliness to broken joint families and loss, and prescribes pilgrimage, selfless service and the company of God as the way out."
+metaDescription: "Guru Shyama Khyapa traces loneliness to broken joint families and loss, and prescribes pilgrimage, selfless service and the company of God as the way out."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Shyama Khyapa, Loneliness, Joint Family, Dharma, Selfless Service, Suicide Prevention, Pilgrimage, Kedarnath, Amarnath, Pushkar, God, Shantikunj"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-16 10:53:00

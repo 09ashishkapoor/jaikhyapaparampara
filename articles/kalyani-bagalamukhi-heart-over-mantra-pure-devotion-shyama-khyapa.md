@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Kalyani Visit: Guru Shyama Khyapa Meets Mother Bagalamukhi and Teaches Heart Over Mantra"
-breadcrumbTitle: "Kalyani Bagalamukhi Heart Over Mantra Visit"
-description: "Guru Shyama Khyapa visits the home of Mother Bagalamukhi in Kalyani despite his breathing difficulties. A devoted female caretaker shares how Mother guides her worship without formal training, and Gurudev teaches that call her 'Ma' with a pure heart — no money or complex mantras are needed."
+title: "Bagalamukhi in Kalyani: Shyama Khyapa on Pure Devotion"
+breadcrumbTitle: "Kalyani Bagalamukhi Visit"
+description: "Guru Shyama Khyapa visits Mother Bagalamukhi in Kalyani and teaches that calling her Ma with a pure heart suffices, with no money or complex mantra needed."
+metaDescription: "Guru Shyama Khyapa visits Mother Bagalamukhi in Kalyani and teaches that calling her Ma with a pure heart suffices, with no money or complex mantra needed."
 keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Bagalamukhi, Dasha Mahavidyas, Kalyani, Siddha Vidya, Devotion, Heart, Bagala Mantra, Kali Yuga"
 category: "Guru Stories and Devotee Lives"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"

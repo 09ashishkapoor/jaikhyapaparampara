@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "Bagha Jatin: The Tiger-Fighting Revolutionary and the Battle of Burhibalam"
-breadcrumbTitle: "Bagha Jatin - Revolutionary Hero"
-description: "Guru Shyama Khyapa narrates the life of revolutionary freedom fighter Bagha Jatin, his battle with a tiger, the Battle of Burhibalam, and prophetic vision for India's future."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Bagha Jatin, Jatindranath Mukherjee, Burhibalam, Revolutionary, Freedom Fighter, Anushilan Samiti, Rishi Aurobindo"
+title: "Bagha Jatin: The Tiger Fight and the Battle of Burhibalam"
+breadcrumbTitle: "Bagha Jatin and Burhibalam"
+description: "Guru Shyama Khyapa recounts Bagha Jatin's 1900 bare-handed tiger fight, his Anushilan Samiti years and the Battle of Burhibalam, where he refused to surrender."
+metaDescription: "Guru Shyama Khyapa recounts Bagha Jatin's 1900 bare-handed tiger fight, his Anushilan Samiti years and the Battle of Burhibalam, where he refused to surrender."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Bagha Jatin, Jatindranath Mukherjee, Burhibalam, Revolutionary, Freedom Fighter, Anushilan Samiti, Rishi Aurobindo, Jugantar"
 category: "Guru Stories and Devotee Lives"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-15 10:08:00
