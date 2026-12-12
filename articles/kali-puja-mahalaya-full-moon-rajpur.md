@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "Kali Puja Performed on Mahalaya Full Moon Day"
-breadcrumbTitle: "Kali Puja on Mahalaya"
-description: "Guru Shyama Khyapa discusses the traditional Kali Puja performed on the Mahalaya full moon day at Rajpur cremation ground, sharing stories of his 40 years of spiritual practice in this sacred place."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Shyama Khyapa, Kali Puja, Mahalaya, Rajpur, Cremation Ground, Shantikunj, Khyapa Parampara"
+title: "Kali Puja at Rajpur: The Annual Cremation Ground Festival"
+breadcrumbTitle: "Kali Puja at Rajpur"
+description: "Speaking at the annual festival of Rajpur cremation ground, Guru Shyama Khyapa recalls forty years of Kali Puja by funeral pyres and his refusal to take money."
+metaDescription: "Speaking at the annual festival of Rajpur cremation ground, Guru Shyama Khyapa recalls forty years of Kali Puja by funeral pyres and his refusal to take money."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Shyama Khyapa, Kali Puja, Rajpur, Cremation Ground, Shantikunj, Khyapa Parampara, Santragachi"
 category: "Guru Stories and Devotee Lives"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-16 10:02:00

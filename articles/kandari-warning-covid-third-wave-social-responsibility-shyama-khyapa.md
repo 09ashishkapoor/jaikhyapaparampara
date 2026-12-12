@@ -1,15 +1,15 @@
 ---
 layout: article
-title: "Kandari Warning: Gurudev on COVID-19 Third Wave and Social Responsibility"
-breadcrumbTitle: "Kandari Warning and COVID Third Wave"
-description: "Guru Shyama Khyapa warns about the approaching third wave of COVID-19, the breakdown of family and social bonds during the pandemic, and calls for community responsibility rather than isolation of affected families."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Kandari, COVID-19, third wave, pandemic, social isolation, family bonds, vaccine, lockdown"
+title: "COVID Third Wave Warning: Gurudev on Social Responsibility"
+breadcrumbTitle: "COVID Third Wave Warning"
+description: "Guru Shyama Khyapa warns that a third COVID wave may be more horrific, that family bonds are breaking down, and urges neighbours to help infected families."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, COVID-19, third wave, pandemic, social isolation, family bonds, vaccine, lockdown, Shantipur, biological war"
 category: "Prophecy and World Events"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-10 10:39:00
 readingTime: 6
 contentNotice: "health"
-metaDescription: "COVID third-wave warning on social responsibility, family bonds, isolation, vaccines, and lockdown context."
+metaDescription: "Guru Shyama Khyapa warns that a third COVID wave may be more horrific, that family bonds are breaking down, and urges neighbours to help infected families."
 inBrief: "This article records Guru Shyama Khyapa's warning about the COVID-19 third wave and the need for social responsibility during pandemic hardship."
 keyPoints:
   - "Discusses family bonds, isolation, lockdown, vaccines, and community duty."

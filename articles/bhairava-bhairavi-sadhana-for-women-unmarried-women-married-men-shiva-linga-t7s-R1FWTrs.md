@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "Bhairava & Bhairavi Sadhana: For Women, Unmarried Women, Married Men, and the Shiva Linga"
+title: "Bhairava Sadhana for Women: Cycles and the Shiva Linga"
 breadcrumbTitle: "Bhairava & Bhairavi Sadhana"
-description: "Shri Praveen Radhakrishna addresses women’s most common doubts about menstruation and eligibility in Bhairava Sadhana, explaining the body as a *Yantra* and offering a practical way for unmarried women to stabilize Bhairava Tattva through the ovulation cycle and Swarna Akarshana Bhairava."
-keywords: "Shri Praveen Radhakrishna, Bhairava, Khyapa Parampara, Khepa Tradition, Bhairavi, Maa Adya Kali, menstruation, women in sadhana, ovulation, testosterone, Shiva Linga, Nandishwara, Kangayam bull, Swarna Akarshana Bhairava, procedural collapse, Fifth Veda, Brahma, Agamas, Moon cycle, Pournami, Surya Deva"
+description: "Shri Praveen Radhakrishna answers women's doubts about menstruation in Bhairava Sadhana, reading the body as a Yantra and the cycle as a doorway to Shakti."
+metaDescription: "Shri Praveen Radhakrishna answers women's doubts about menstruation in Bhairava Sadhana, reading the body as a Yantra and the cycle as a doorway to Shakti."
+keywords: "Shri Praveen Radhakrishna, Bhairava, Khyapa Parampara, Khepa Tradition, Bhairavi, Maa Adya Kali, menstruation, women in sadhana, ovulation, testosterone, Shiva Linga, Nandishwara, Kangayam bull, Swarna Akarshana Bhairava, procedural collapse, Fifth Veda, Brahma, Agamas, Moon cycle, Pournami, Surya Deva, Shiva Tattva, Sankalpa"
 category: "Spiritual Teachings and Philosophy"
 author: "??? Shri Praveen Radhakrishna"
 date: 2026-03-18 00:30:00

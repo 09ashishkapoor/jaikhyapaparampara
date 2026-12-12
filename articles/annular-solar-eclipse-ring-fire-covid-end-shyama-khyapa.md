@@ -1,15 +1,15 @@
 ---
 layout: article
-title: "Annular Solar Eclipse: Ring of Fire and COVID End - Guru Shyama Khyapa"
+title: "Annular Solar Eclipse: Ring of Fire and COVID Prophecy"
 breadcrumbTitle: "Annular Solar Eclipse: Ring of Fire"
-description: "Guru Shyama Khyapa explains the rare annular solar eclipse, Phalaharini Kali Puja, and how eclipses in one fortnight signal the end of COVID pandemic."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Shyama Khyapa, Solar Eclipse, Annular Eclipse, Ring of Fire, Phalaharini Kali, COVID, Lunar Eclipse, Khyapa Parampara"
+description: "Guru Shyama Khyapa explains the annular eclipse and its Ring of Fire, the Phalaharini Kali Puja, and predicts COVID will subside further rather than vanish."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Shyama Khyapa, Solar Eclipse, Annular Eclipse, Ring of Fire, Phalaharini Kali, COVID, Lunar Eclipse, Khyapa Parampara, Amavasya, Panchagavya"
 category: "Prophecy and World Events"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-16 17:48:00
 readingTime: 7
 contentNotice: "health"
-metaDescription: "Annular solar eclipse teaching on Ring of Fire, Phalaharini Kali Puja, lunar eclipse, and COVID-end prophecy."
+metaDescription: "Guru Shyama Khyapa explains the annular eclipse and its Ring of Fire, the Phalaharini Kali Puja, and predicts COVID will subside further rather than vanish."
 inBrief: "This article explains Guru Shyama Khyapa's view of an annular solar eclipse, the Ring of Fire, Phalaharini Kali Puja, and COVID-end prophecy."
 keyPoints:
   - "Interprets eclipses and ritual timing through devotional astrology."

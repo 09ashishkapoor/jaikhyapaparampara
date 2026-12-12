@@ -1,15 +1,15 @@
 ---
 layout: article
-title: "Jagannath's Invitation Letter: Tantric Certificate and Mahapralay Prophecy"
-breadcrumbTitle: "Jagannath Invitation and Prophecy"
-description: "Guru Shyama Khyapa welcomes Abhijit Bose from Jagannath Puri temple, discusses receiving his Tantric certificate from Lord Jagannath, and warns of the coming Mahapralay after the treasury was broken."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Jagannath, Puri Temple, Tantric, Abhijit Bose, Bhavani Prasad Das, Mahapralay, Treasury, Prophecy"
+title: "Jagannath's Tantric Certificate and the Mahapralay Warning"
+breadcrumbTitle: "Jagannath Tantric Certificate"
+description: "Guru Shyama Khyapa welcomes Abhijit Bose of Jagannath Puri, says Lord Jagannath gave him his Tantric certificate, and warns of a coming Mahapralay."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Jagannath, Puri Temple, Tantric, Abhijit Bose, Bhavani Prasad Das, Mahapralay, Treasury, Prophecy, Sanatan Dharma"
 category: "Guru Stories and Devotee Lives"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-15 10:02:00
 readingTime: 3
 contentNotice: "disaster"
-metaDescription: "Jagannath Puri story on Tantric certificate, temple treasury, Abhijit Bose, and Mahapralay prophecy."
+metaDescription: "Guru Shyama Khyapa welcomes Abhijit Bose of Jagannath Puri, says Lord Jagannath gave him his Tantric certificate, and warns of a coming Mahapralay."
 inBrief: "This article shares Guru Shyama Khyapa's meeting with Abhijit Bose from Jagannath Puri and his warning about Mahapralay after the temple treasury was broken."
 keyPoints:
   - "Combines a Guru story with Jagannath, Tantra, and Puri temple themes."
