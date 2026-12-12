@@ -1,15 +1,15 @@
 ---
 layout: article
-title: "The Disaster of Civilization: 2026 and World War III — Guru Shyama Khyapa's Warning and Spiritual Message"
+title: "World War III in 2026: Guru Shyama Khyapa's Warning"
 breadcrumbTitle: "2026 World War III Warning"
-description: "Guru Shyama Khyapa delivers a grave prophecy about 2026 as the year of impending World War III, massive civilian displacement, and the only refuge available to humanity: Harinam Sankirtan (chanting the divine names) in this Kali Yuga."
+description: "In a New Year message Guru Shyama Khyapa calls 2026 a terrifying year, predicts a Third World War no one can stop, and urges Harinam Sankirtan."
 keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, 2026 Prophecy, World War III, Kali Yuga, Harinam Sankirtan, Prophecy, Spiritual Warning, Divine Protection"
 category: "Prophecy and World Events"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-17 00:03:00
 readingTime: 8
 contentNotice: "disaster"
-metaDescription: "Guru Shyama Khyapa's 2026 prophecy on civilization, World War III fears, disaster, and spiritual warning."
+metaDescription: "In a New Year message Guru Shyama Khyapa calls 2026 a terrifying year, predicts a Third World War no one can stop, and urges Harinam Sankirtan."
 inBrief: "This article records Guru Shyama Khyapa's warning about 2026, civilization-level disaster, World War III fears, and the spiritual meaning of upheaval."
 keyPoints:
   - "Discusses global conflict and civilizational danger through prophecy."

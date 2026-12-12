@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Does the Mother of the Earth Get Sick? Guru Shyama Khyapa Explains"
+title: "When Ma Tara Fell Ill: Bama Deb and the Herbal Tonic"
 breadcrumbTitle: "Ma Tara's Illness"
-description: "Guru Shyama Khyapa reveals the mystical reality of Ma Tara falling ill, how saints sense her pain through yoga, and the secret of drawing universal power into an idol."
+description: "Guru Shyama Khyapa recounts Ma Tara's illness, how saint Bama Deb sensed it through yoga and made a herbal tonic, and how a Tantric could make her unwell."
+metaDescription: "Guru Shyama Khyapa recounts Ma Tara's illness, how saint Bama Deb sensed it through yoga and made a herbal tonic, and how a Tantric could make her unwell."
 keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Shyama Khyapa, Ma Tara, Bama Deb, Tantra, Yoga, God Particle, Khyapa Parampara"
 category: "Guru Stories and Devotee Lives"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"

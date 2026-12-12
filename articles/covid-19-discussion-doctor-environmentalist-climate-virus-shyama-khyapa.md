@@ -1,15 +1,15 @@
 ---
 layout: article
-title: "COVID-19 Discussion: Gurudev, Doctor, and Environmentalist on Virus, Climate, and the Future — Shyama Khyapa"
-breadcrumbTitle: "COVID-19 Expert Discussion with Gurudev"
-description: "Guru Shyama Khyapa joins Dr. Nilanjan Bhattacharjee and environmentalist Sujit Kar for a wide-ranging discussion on COVID-19, its link to climate change, the danger of future viruses from melting glaciers, and the spiritual perspective on humanity's relationship with nature."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, COVID-19, pandemic, climate change, biological warfare, nature, environment"
+title: "COVID-19 and Climate Change: Doctor, Environmentalist, Guru"
+breadcrumbTitle: "COVID-19 Expert Discussion"
+description: "Guru Shyama Khyapa, Dr. Nilanjan Bhattacharjee and environmentalist Sujit Kar discuss COVID-19, climate change, glacier viruses and biological warfare."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, COVID-19, pandemic, climate change, biological warfare, nature, environment, Sujit Kar"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-17 13:44:00
 readingTime: 6
 contentNotice: "health-disaster"
-metaDescription: "COVID-19 discussion with doctor and environmentalist on climate change, future viruses, nature, and spirituality."
+metaDescription: "Guru Shyama Khyapa, Dr. Nilanjan Bhattacharjee and environmentalist Sujit Kar discuss COVID-19, climate change, glacier viruses and biological warfare."
 inBrief: "This article presents a discussion between Guru Shyama Khyapa, Dr. Nilanjan Bhattacharjee, and environmentalist Sujit Kar on COVID-19, climate, and future viruses."
 keyPoints:
   - "Blends medical, environmental, and devotional perspectives."

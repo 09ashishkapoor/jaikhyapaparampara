@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Destiny Cannot Be Written and Refuted | Why Did Gurudev Say This?"
-breadcrumbTitle: "Destiny Cannot Be Written"
-description: "Gurudev discusses the nature of fate, destiny, and spirituality. Explains the concept of Bhagya Vidhata (Giver of Fate) and shares a profound story about fate's writing that cannot be erased."
+title: "Bhagya Vidhata: The Fate That Cannot Be Erased"
+breadcrumbTitle: "Bhagya Vidhata and Fate"
+description: "Guru Shyama Khyapa explains the sixth-day writing of Bhagya Vidhata, the sadhu who tried to change a woman's fate, and why palmistry falls short."
+metaDescription: "Guru Shyama Khyapa explains the sixth-day writing of Bhagya Vidhata, the sadhu who tried to change a woman's fate, and why palmistry falls short."
 keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, fate, destiny, Bhagya Vidhata, Shetra Puja, palmistry, astrology, spirituality"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"

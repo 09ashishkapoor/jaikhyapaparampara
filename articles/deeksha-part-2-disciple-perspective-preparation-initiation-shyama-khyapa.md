@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Deeksha Part 2: The Disciple's Perspective — Preparation and Initiation: Guru Shyama Khyapa"
-breadcrumbTitle: "Deeksha Part 2 Disciple Perspective"
-description: "Guru Shyama Khyapa speaks on Diksha from the seeker's side—preparation, emotions, why parents cannot witness initiation, and what to do after receiving the mantra."
+title: "Deeksha Part 2: Preparation and the Beej Mantra"
+breadcrumbTitle: "Deeksha Part 2"
+description: "Guru Shyama Khyapa explains why almost no one prepares for Diksha, why parents cannot witness it, and how constant japa turns the Beej Mantra into Ajapa."
+metaDescription: "Guru Shyama Khyapa explains why almost no one prepares for Diksha, why parents cannot witness it, and how constant japa turns the Beej Mantra into Ajapa."
 keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Deeksha, Diksha, initiation, Guru disciple, Beej Mantra, Japa, Shantikunj"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"

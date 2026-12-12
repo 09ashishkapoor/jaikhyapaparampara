@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "The Crisis in Child Education — Guru Shyama Khyapa and Headmaster Sujit Kar on Childhood Pressures"
+title: "The Child Education Crisis: Guru Shyama Khyapa and Sujit Kar"
 breadcrumbTitle: "Crisis in Child Education Today"
-description: "Guru Shyama Khyapa and Headmaster Dr. Sujit Kar discuss the alarming pressure on children in modern education, the loss of childhood, disconnection from nature, and the decline of humility and values."
+description: "Guru Shyama Khyapa and Headmaster Sujit Kar on toddlers sent to school at two, heavy bags, lost playtime and children raised without nature or discipline."
+metaDescription: "Guru Shyama Khyapa and Headmaster Sujit Kar on toddlers sent to school at two, heavy bags, lost playtime and children raised without nature or discipline."
 keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, child education, children stress, Dr. Sujit Kar, modern schooling, childhood, parenting, nature, humility, Vidya dadati vinayam"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"

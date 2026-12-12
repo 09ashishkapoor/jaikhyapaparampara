@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Doctor Surgeon's Initiation: Spiritual Connection and COVID-19 Delta Plus Warning"
+title: "A Surgeon's Initiation and the Delta Plus COVID Warning"
 breadcrumbTitle: "Doctor's Initiation Experience"
-description: "A surgeon from Jalpaiguri shares his spiritual journey leading to initiation from Guru Shyama Khyapa, alongside a medical perspective on the Delta Plus variant and COVID protocols."
+description: "A Jalpaiguri surgeon tells how dreams and meditation led him to Guru Shyama Khyapa for initiation, then warns on Delta Plus, vaccination and masks."
+metaDescription: "A Jalpaiguri surgeon tells how dreams and meditation led him to Guru Shyama Khyapa for initiation, then warns on Delta Plus, vaccination and masks."
 keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Doctor, Surgeon, Initiation, COVID-19, Delta Plus, Vaccination, Spiritual Path"
 category: "Guru Stories and Devotee Lives"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"

@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "The One Who Is Invincible Is Durga Part 1: Vehicles, Naba Patrika, and Chamunda — Shyama Khyapa"
+title: "Durga Part 1: Vehicles, Naba Patrika and Chamunda"
 breadcrumbTitle: "Durga: Invincible Goddess Part 1"
-description: "Guru Shyama Khyapa explains the vehicles of Goddess Durga, the true meaning of Naba Patrika, the origin of Chamunda, and the spiritual significance of Sandhi Puja during Durga Puja."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Durga Puja, Chamunda, Naba Patrika, Sandhi Puja, Devi Durga, Mahishasura"
+description: "Guru Shyama Khyapa explains Durga's arrival and departure vehicles, why the Kala Bou is the nine-plant Naba Patrika, and how Chamunda got her name."
+metaDescription: "Guru Shyama Khyapa explains Durga's arrival and departure vehicles, why the Kala Bou is the nine-plant Naba Patrika, and how Chamunda got her name."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Durga Puja, Chamunda, Naba Patrika, Sandhi Puja, Devi Durga, Mahishasura, Kala Bou"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-17 13:38:00
