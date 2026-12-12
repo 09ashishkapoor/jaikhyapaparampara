@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "Kalabhairava Name 6: KasikaPuraNayakaya - Meaning and Significance"
+title: "Kalabhairava Name 6: KasikaPuraNayakaya, Lord of Kashi"
 breadcrumbTitle: "KasikaPuraNayakaya"
-description: "English meaning and spiritual significance of KasikaPuraNayakaya, the 6th name of Lord Kalabhairava: lord and guardian of sacred Kashi."
-keywords: "KasikaPuraNayakaya, Kalabhairava name 6, 108 names of Kalabhairava, Kalabhairava namavali meaning, KasikaPuraNayakaya meaning, Kalabhairava devotional, meaning in English, Kalabhairava in English"
+description: "KasikaPuraNayakaya means lord and guardian of Kashi: Bhairava is the city's Kotwal, protecting its sanctity and guarding the threshold of liberation."
+metaDescription: "KasikaPuraNayakaya means lord and guardian of Kashi: Bhairava is the city's Kotwal, protecting its sanctity and guarding the threshold of liberation."
+keywords: "KasikaPuraNayakaya, Kalabhairava name 6, 108 names of Kalabhairava, Kalabhairava namavali meaning, KasikaPuraNayakaya meaning, Kalabhairava devotional, meaning in English, Kalabhairava in English, Kashi"
 category: "Sacred Texts and Scriptures"
 author: "Kaliputra-Ashish and Kaliputra-Abhi"
 date: 2026-04-12

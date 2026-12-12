@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Kalabhairava Name 58: GaumatiSmitaya - Meaning and Significance"
+title: "Kalabhairava Name 58: GaumatiSmitaya, Gentle Smile of Wisdom"
 breadcrumbTitle: "GaumatiSmitaya"
-description: "English meaning and spiritual significance of GaumatiSmitaya, the 58th name of Lord Kalabhairava, whose gentle smile reveals serene wisdom and benevolent grace."
+description: "GaumatiSmitaya means a gentle smile joined to wisdom: beneath Bhairava's fierce power lies quiet composure and understanding that consoles the sincere seeker."
+metaDescription: "GaumatiSmitaya means a gentle smile joined to wisdom: beneath Bhairava's fierce power lies quiet composure and understanding that consoles the sincere seeker."
 keywords: "GaumatiSmitaya, Kalabhairava name 58, 108 names of Kalabhairava, Kalabhairava namavali meaning, GaumatiSmitaya meaning, Kalabhairava devotional, meaning in English, Kalabhairava in English"
 category: "Sacred Texts and Scriptures"
 author: "Kaliputra-Ashish and Kaliputra-Abhi"

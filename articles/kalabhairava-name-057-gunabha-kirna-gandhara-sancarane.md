@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Kalabhairava Name 57: GunabhaKirnaGandharaSancarane - Meaning and Significance"
+title: "Kalabhairava Name 57: Pervading Gunas and Fragrance"
 breadcrumbTitle: "GunabhaKirnaGandharaSancarane"
-description: "English meaning and spiritual significance of GunabhaKirnaGandharaSancarane, the 57th name of Lord Kalabhairava, whose presence moves through the gunas and the subtle fragrance of creation."
+description: "GunabhaKirnaGandharaSancarane means presence moving through the gunas and subtle fragrance, pervading every quality of existence while exceeding all of them."
+metaDescription: "GunabhaKirnaGandharaSancarane means presence moving through the gunas and subtle fragrance, pervading every quality of existence while exceeding all of them."
 keywords: "GunabhaKirnaGandharaSancarane, Kalabhairava name 57, 108 names of Kalabhairava, Kalabhairava namavali meaning, GunabhaKirnaGandharaSancarane meaning, Kalabhairava devotional, meaning in English, Kalabhairava in English"
 category: "Sacred Texts and Scriptures"
 author: "Kaliputra-Ashish and Kaliputra-Abhi"

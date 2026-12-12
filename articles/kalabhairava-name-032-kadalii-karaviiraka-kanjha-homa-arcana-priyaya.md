@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Kalabhairava Name 32: KadaliiKaraviirakaKanjhaHomaArcanaPriyaya - Meaning and Significance"
+title: "Kalabhairava Name 32: Banana, Oleander and Lotus Offerings"
 breadcrumbTitle: "KadaliiKaraviirakaKanjhaHomaArcanaPriyaya"
-description: "English meaning and spiritual significance of KadaliiKaraviirakaKanjhaHomaArcanaPriyaya, the 32nd name of Lord Kalabhairava: delighted by worship offered with banana blossom, karavira, and lotus."
+description: "KadaliiKaraviirakaKanjhaHomaArcanaPriyaya means Bhairava delights in worship with banana, karavira and lotus flowers, receiving struggle and aspiration alike."
+metaDescription: "KadaliiKaraviirakaKanjhaHomaArcanaPriyaya means Bhairava delights in worship with banana, karavira and lotus flowers, receiving struggle and aspiration alike."
 keywords: "KadaliiKaraviirakaKanjhaHomaArcanaPriyaya, Kalabhairava name 32, 108 names of Kalabhairava, Kalabhairava namavali meaning, KadaliiKaraviirakaKanjhaHomaArcanaPriyaya meaning, Kalabhairava devotional, meaning in English, Kalabhairava in English"
 category: "Sacred Texts and Scriptures"
 author: "Kaliputra-Ashish and Kaliputra-Abhi"

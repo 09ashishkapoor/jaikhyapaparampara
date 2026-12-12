@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Kalabhairava Name 22: KaliKalavatiiDiiksaSamskaaropasanapriyaya - Meaning and Significance"
+title: "Kalabhairava Name 22: Initiation, Purity and Kali Worship"
 breadcrumbTitle: "KaliKalavatiiDiiksaSamskaaropasanapriyaya"
-description: "English meaning and spiritual significance of KaliKalavatiiDiiksaSamskaaropasanapriyaya, the 22nd name of Lord Kalabhairava: delighting in initiation, purification, and worship on the path of Kali."
+description: "KaliKalavatiiDiiksaSamskaaropasanapriyaya praises Bhairava as one who delights in diksa, purifying samskara rites and upasana shaped by Kali's fierce wisdom."
+metaDescription: "KaliKalavatiiDiiksaSamskaaropasanapriyaya praises Bhairava as one who delights in diksa, purifying samskara rites and upasana shaped by Kali's fierce wisdom."
 keywords: "KaliKalavatiiDiiksaSamskaaropasanapriyaya, Kalabhairava name 22, 108 names of Kalabhairava, Kalabhairava namavali meaning, KaliKalavatiiDiiksaSamskaaropasanapriyaya meaning, Kalabhairava devotional, meaning in English, Kalabhairava in English"
 category: "Sacred Texts and Scriptures"
 author: "Kaliputra-Ashish and Kaliputra-Abhi"

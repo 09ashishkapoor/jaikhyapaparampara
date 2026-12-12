@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Kalabhairava Name 26: KaliiDhyanaJapaAsaktaHrdaAkaranaVasakaya - Meaning and Significance"
+title: "Kalabhairava Name 26: Heart Absorbed in Kali Japa"
 breadcrumbTitle: "KaliiDhyanaJapaAsaktaHrdaAkaranaVasakaya"
-description: "English meaning and spiritual significance of KaliiDhyanaJapaAsaktaHrdaAkaranaVasakaya, the 26th name of Lord Kalabhairava: whose heart remains absorbed in Kali meditation and mantra-japa."
+description: "KaliiDhyanaJapaAsaktaHrdaAkaranaVasakaya describes a heart wholly absorbed in Kali: Bhairava rests in meditation and unbroken japa, never separate from Shakti."
+metaDescription: "KaliiDhyanaJapaAsaktaHrdaAkaranaVasakaya describes a heart wholly absorbed in Kali: Bhairava rests in meditation and unbroken japa, never separate from Shakti."
 keywords: "KaliiDhyanaJapaAsaktaHrdaAkaranaVasakaya, Kalabhairava name 26, 108 names of Kalabhairava, Kalabhairava namavali meaning, KaliiDhyanaJapaAsaktaHrdaAkaranaVasakaya meaning, Kalabhairava devotional, meaning in English, Kalabhairava in English"
 category: "Sacred Texts and Scriptures"
 author: "Kaliputra-Ashish and Kaliputra-Abhi"

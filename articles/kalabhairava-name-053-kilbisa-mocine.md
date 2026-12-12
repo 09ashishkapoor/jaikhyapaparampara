@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Kalabhairava Name 53: KilbisaMocine - Meaning and Significance"
+title: "Kalabhairava Name 53: KilbisaMocine, Remover of Sin"
 breadcrumbTitle: "KilbisaMocine"
-description: "English meaning and spiritual significance of KilbisaMocine, the 53rd name of Lord Kalabhairava, praised as the remover of sin and the liberator from moral fault."
+description: "KilbisaMocine means remover of sin and moral fault: Bhairava burns away guilt, inner residue and karmic obstruction, freeing the devotee for sincere return."
+metaDescription: "KilbisaMocine means remover of sin and moral fault: Bhairava burns away guilt, inner residue and karmic obstruction, freeing the devotee for sincere return."
 keywords: "KilbisaMocine, Kalabhairava name 53, 108 names of Kalabhairava, Kalabhairava namavali meaning, KilbisaMocine meaning, Kalabhairava devotional, meaning in English, Kalabhairava in English"
 category: "Sacred Texts and Scriptures"
 author: "Kaliputra-Ashish and Kaliputra-Abhi"

@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Kalabhairava Name 28: Kalyugravasava Braahmii Pramukhacaryanaayakaya - Meaning and Significance"
+title: "Kalabhairava Name 28: Leader of Brahmi and the Matrikas"
 breadcrumbTitle: "Kalyugravasava Braahmii Pramukhacaryanaayakaya"
-description: "English meaning and spiritual significance of Kalyugravasava Braahmii Pramukhacaryanaayakaya, the 28th name of Lord Kalabhairava: leader of Brahmi and the Matrikas, fierce guardian of the Kali age."
+description: "Kalyugravasava Braahmii Pramukhacaryanaayakaya means leader of Brahmi and the Matrikas: in the Kali Yuga Bhairava leads the fierce Mothers who restore dharma."
+metaDescription: "Kalyugravasava Braahmii Pramukhacaryanaayakaya means leader of Brahmi and the Matrikas: in the Kali Yuga Bhairava leads the fierce Mothers who restore dharma."
 keywords: "Kalyugravasava Braahmii Pramukhacaryanaayakaya, Kalabhairava name 28, 108 names of Kalabhairava, Kalabhairava namavali meaning, Kalyugravasava Braahmii Pramukhacaryanaayakaya meaning, Kalabhairava devotional, meaning in English, Kalabhairava in English"
 category: "Sacred Texts and Scriptures"
 author: "Kaliputra-Ashish and Kaliputra-Abhi"

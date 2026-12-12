@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Kalabhairava Name 25: KaliiKurcaSamaYuktaBhuvanaKutaBhasuraya - Meaning and Significance"
+title: "Kalabhairava Name 25: Radiant Seed Syllables of All Worlds"
 breadcrumbTitle: "KaliiKurcaSamaYuktaBhuvanaKutaBhasuraya"
-description: "English meaning and spiritual significance of KaliiKurcaSamaYuktaBhuvanaKutaBhasuraya, the 25th name of Lord Kalabhairava: radiant with the seed powers that underlie the universe."
+description: "KaliiKurcaSamaYuktaBhuvanaKutaBhasuraya means resplendent with mantra seed powers, joined to the hidden core of the worlds and shining as living consciousness."
+metaDescription: "KaliiKurcaSamaYuktaBhuvanaKutaBhasuraya means resplendent with mantra seed powers, joined to the hidden core of the worlds and shining as living consciousness."
 keywords: "KaliiKurcaSamaYuktaBhuvanaKutaBhasuraya, Kalabhairava name 25, 108 names of Kalabhairava, Kalabhairava namavali meaning, KaliiKurcaSamaYuktaBhuvanaKutaBhasuraya meaning, Kalabhairava devotional, meaning in English, Kalabhairava in English"
 category: "Sacred Texts and Scriptures"
 author: "Kaliputra-Ashish and Kaliputra-Abhi"

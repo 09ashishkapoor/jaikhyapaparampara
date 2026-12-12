@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Kalabhairava Name 43: Kandharakaradahaaragasabhaasura Muurtimate - Meaning and Significance"
+title: "Kalabhairava Name 43: Skull Garland and Radiant Bliss"
 breadcrumbTitle: "Kandharakaradahaaragasabhaasura Muurtimate"
-description: "English meaning and spiritual significance of Kandharakaradahaaragasabhaasura Muurtimate, the 43rd name of Lord Kalabhairava, whose radiant form and skull-garland reveal mastery over death and entry into bliss."
+description: "Kandharakaradahaaragasabhaasura Muurtimate describes a radiant embodied form wearing the skull garland, master of death and abiding in bliss beyond fear."
+metaDescription: "Kandharakaradahaaragasabhaasura Muurtimate describes a radiant embodied form wearing the skull garland, master of death and abiding in bliss beyond fear."
 keywords: "Kandharakaradahaaragasabhaasura Muurtimate, Kalabhairava name 43, 108 names of Kalabhairava, Kalabhairava namavali meaning, Kandharakaradahaaragasabhaasura Muurtimate meaning, Kalabhairava devotional, meaning in English, Kalabhairava in English"
 category: "Sacred Texts and Scriptures"
 author: "Kaliputra-Ashish and Kaliputra-Abhi"

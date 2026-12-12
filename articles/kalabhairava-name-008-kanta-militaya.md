@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Kalabhairava Name 8: KantaMilitaya - Meaning and Significance"
+title: "Kalabhairava Name 8: KantaMilitaya, the Beloved Within"
 breadcrumbTitle: "KantaMilitaya"
-description: "English meaning and spiritual significance of KantaMilitaya, the 8th name of Lord Kalabhairava: the beloved presence dwelling close to the devotee."
+description: "KantaMilitaya means the beloved joined close: Bhairava is known not only as guardian and judge but as an indwelling companion, near to the devotee's chant."
+metaDescription: "KantaMilitaya means the beloved joined close: Bhairava is known not only as guardian and judge but as an indwelling companion, near to the devotee's chant."
 keywords: "KantaMilitaya, Kalabhairava name 8, 108 names of Kalabhairava, Kalabhairava namavali meaning, KantaMilitaya meaning, Kalabhairava devotional, meaning in English, Kalabhairava in English"
 category: "Sacred Texts and Scriptures"
 author: "Kaliputra-Ashish and Kaliputra-Abhi"

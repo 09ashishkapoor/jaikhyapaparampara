@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "Kalabhairava Name 27: KalikaVarivastyaadiPradhanaKalpaPadapaya - Meaning and Significance"
+title: "Kalabhairava Name 27: Wish-Fulfilling Tree Rooted in Kali"
 breadcrumbTitle: "KalikaVarivastyaadiPradhanaKalpaPadapaya"
-description: "English meaning and spiritual significance of KalikaVarivastyaadiPradhanaKalpaPadapaya, the 27th name of Lord Kalabhairava: the primordial wish-fulfilling tree rooted in Kali's own power."
-keywords: "KalikaVarivastyaadiPradhanaKalpaPadapaya, Kalabhairava name 27, 108 names of Kalabhairava, Kalabhairava namavali meaning, KalikaVarivastyaadiPradhanaKalpaPadapaya meaning, Kalabhairava devotional, meaning in English, Kalabhairava in English"
+description: "KalikaVarivastyaadiPradhanaKalpaPadapaya names Bhairava as the primordial wish-fulfilling tree rooted in Kali, whose boons mature into discernment and release."
+metaDescription: "KalikaVarivastyaadiPradhanaKalpaPadapaya names Bhairava as the primordial wish-fulfilling tree rooted in Kali, whose boons mature into discernment and release."
+keywords: "KalikaVarivastyaadiPradhanaKalpaPadapaya, Kalabhairava name 27, 108 names of Kalabhairava, Kalabhairava namavali meaning, KalikaVarivastyaadiPradhanaKalpaPadapaya meaning, Kalabhairava devotional, meaning in English, Kalabhairava in English, Kalpavriksha"
 category: "Sacred Texts and Scriptures"
 author: "Kaliputra-Ashish and Kaliputra-Abhi"
 date: 2026-04-12

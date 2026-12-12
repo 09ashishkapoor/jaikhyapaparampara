@@ -58,7 +58,7 @@ test("joined Kalabhairava names match the headings and keep the original article
 	await expect(next).toHaveAttribute("href", second);
 	await next.click();
 	await expect(page).toHaveURL(second);
-	await expect(page.getByRole("heading", { level: 1 })).toHaveText("Kalabhairava Name 2: KalaKalaya - Meaning and Significance");
+	await expect(page.getByRole("heading", { level: 1 })).toHaveText("Kalabhairava Name 2: KalaKalaya, Beyond Time and Death");
 	await expect(page.getByRole("heading", { level: 2, name: "2. KalaKalaya" })).toBeVisible();
 	await expect(page.locator(".breadcrumbs").getByText("KalaKalaya", { exact: true })).toBeVisible();
 	const tag = page.locator(".article-tags").getByRole("link", { name: "KalaKalaya", exact: true });
@@ -69,9 +69,13 @@ test("joined Kalabhairava names match the headings and keep the original article
 });
 
 test("a long joined Kalabhairava name fits on a narrow screen", async ({ page }) => {
+	const longName = "KonaRekhasthaBhadrasthaPradesaBinduPithakaya";
 	await page.setViewportSize({ width: 320, height: 800 });
 	await page.goto(article("kalabhairava-name-031-kona-rekhastha-bhadrastha-pradesa-bindu-pithakaya"));
-	await expect(page.getByRole("heading", { level: 1 })).toContainText("KonaRekhasthaBhadrasthaPradesaBinduPithakaya");
+	// The title now carries the name's meaning, so the joined name lives in the
+	// page heading and breadcrumb; both still have to fit at 320 px.
+	await expect(page.getByRole("heading", { level: 2, name: `31. ${longName}` })).toBeVisible();
+	await expect(page.locator(".breadcrumbs").getByText(longName, { exact: true })).toBeVisible();
 	const overflow = await page.locator(".article-title, .article-content h2, .name-navigation, .breadcrumbs").evaluateAll((nodes) =>
 		nodes.filter((node) => node.scrollWidth > node.clientWidth + 1).map((node) => node.className || node.tagName),
 	);

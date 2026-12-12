@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Kalabhairava Name 52: KarmaKhandaAdhipaya - Meaning and Significance"
+title: "Kalabhairava Name 52: KarmaKhandaAdhipaya, Overlord of Karma"
 breadcrumbTitle: "KarmaKhandaAdhipaya"
-description: "English meaning and spiritual significance of KarmaKhandaAdhipaya, the 52nd name of Lord Kalabhairava, lord of the domains where action ripens into destiny."
+description: "KarmaKhandaAdhipaya means overlord of karma's domains: Bhairava governs where deeds ripen into destiny, an order that is exact yet never closed to grace."
+metaDescription: "KarmaKhandaAdhipaya means overlord of karma's domains: Bhairava governs where deeds ripen into destiny, an order that is exact yet never closed to grace."
 keywords: "KarmaKhandaAdhipaya, Kalabhairava name 52, 108 names of Kalabhairava, Kalabhairava namavali meaning, KarmaKhandaAdhipaya meaning, Kalabhairava devotional, meaning in English, Kalabhairava in English"
 category: "Sacred Texts and Scriptures"
 author: "Kaliputra-Ashish and Kaliputra-Abhi"

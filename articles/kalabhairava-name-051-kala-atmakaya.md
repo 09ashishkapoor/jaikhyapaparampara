@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Kalabhairava Name 51: KalaAtmakaya - Meaning and Significance"
+title: "Kalabhairava Name 51: KalaAtmakaya, Embodiment of Time"
 breadcrumbTitle: "KalaAtmakaya"
-description: "English meaning and spiritual significance of KalaAtmakaya, the 51st name of Lord Kalabhairava, revered as the living embodiment of time and the inner essence of every age."
+description: "KalaAtmakaya means one whose nature is time itself: Bhairava is the living presence within sequence, duration and change, the soul giving the ages coherence."
+metaDescription: "KalaAtmakaya means one whose nature is time itself: Bhairava is the living presence within sequence, duration and change, the soul giving the ages coherence."
 keywords: "KalaAtmakaya, Kalabhairava name 51, 108 names of Kalabhairava, Kalabhairava namavali meaning, KalaAtmakaya meaning, Kalabhairava devotional, meaning in English, Kalabhairava in English"
 category: "Sacred Texts and Scriptures"
 author: "Kaliputra-Ashish and Kaliputra-Abhi"
