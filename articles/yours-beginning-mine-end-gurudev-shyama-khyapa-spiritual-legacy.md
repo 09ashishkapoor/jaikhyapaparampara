@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "Yours is the Beginning, Mine is the End: Gurubaba Shyama Khyapa on Spiritual Legacy and Blessings"
+title: "Guru Shyama Khyapa on Blessings and the Mother's Temple"
 breadcrumbTitle: "Spiritual Legacy and Blessings"
-description: "Gurubaba Shyama Khyapa discusses the continuity of spiritual tradition, the importance of temples, and the true nature of blessings with a young monk from Bangladesh."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, spiritual legacy, blessings, temples, monks"
+description: "Guru Shyama Khyapa welcomes a young monk from Chittagong: why he sees the Mother and not the temple, what a real blessing is, and the coming generation."
+metaDescription: "Guru Shyama Khyapa welcomes a young monk from Chittagong: why he sees the Mother and not the temple, what a real blessing is, and the coming generation."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, spiritual legacy, blessings, temples, monks, Paritoshonanda Brahmachari, Chittagong"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-14 10:03:00

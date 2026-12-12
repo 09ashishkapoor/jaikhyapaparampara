@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "Ramprasad Sen - The Saint Who Felt Mother's Grace But Never Saw Her: Sadhak Ramprasad's Spiritual Journey and Divine Mystery"
-breadcrumbTitle: "Ramprasad Sen - Divine Mother's Mystery"
-description: "Guru Shyama Khyapa reveals the profound spiritual journey of Sadhak Ramprasad Sen, a great Tantric saint of Bengal whose songs expressed his cosmic longing for the Mother. Despite feeling her presence and receiving her grace constantly, he never saw her face."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Ramprasad Sen, Sadhak Ramprasad, Kali, Tantra, Bengal Saints, Divine Grace, Khyapa Parampara"
+title: "Ramprasad Sen: The Saint Who Never Saw the Mother"
+breadcrumbTitle: "Ramprasad Sen's Unseen Mother"
+description: "Guru Shyama Khyapa recounts Bengal's Kali saint Ramprasad Sen: his initiation by Krishnananda Agambagish and the Mother's help, always felt but never seen."
+metaDescription: "Guru Shyama Khyapa recounts Bengal's Kali saint Ramprasad Sen: his initiation by Krishnananda Agambagish and the Mother's help, always felt but never seen."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Ramprasad Sen, Sadhak Ramprasad, Kali, Tantra, Bengal Saints, Divine Grace, Khyapa Parampara, Krishnananda Agambagish"
 category: "Guru Stories and Devotee Lives"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-09

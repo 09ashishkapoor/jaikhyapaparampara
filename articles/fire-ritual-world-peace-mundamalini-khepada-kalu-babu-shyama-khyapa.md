@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "Fire Ritual for World Peace at Mundamalini Tala: Khepada, Kalu Babu, and the Divine Presence"
-breadcrumbTitle: "Fire Ritual for World Peace at Mundamalini"
-description: "A sacred fire ritual performed by Khepada at Mundamalini Tala on the banks of the Dwaraka River for world peace and human welfare, blessed by the mysterious presence of Kalu Babu, the divine dog of Bamdev Baba."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Shyama Khyapa, Fire Ritual, Mundamalini Tala, Khepada, Kalu Babu, World Peace, Dwaraka River, Khyapa Parampara"
+title: "Fire Ritual for World Peace at Mundamalini Tala, Tarapith"
+breadcrumbTitle: "Fire Ritual at Mundamalini Tala"
+description: "At Mundamalini Tala on the Dwaraka River, disciple Khepada keeps a night-long hom for world peace, with Kalu Babu, Bamdev Baba's dog, resting beside him."
+metaDescription: "At Mundamalini Tala on the Dwaraka River, disciple Khepada keeps a night-long hom for world peace, with Kalu Babu, Bamdev Baba's dog, resting beside him."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Shyama Khyapa, Fire Ritual, Mundamalini Tala, Khepada, Kalu Babu, World Peace, Dwaraka River, Khyapa Parampara, Tarapith, Shmashan Kali"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-10 10:12:00

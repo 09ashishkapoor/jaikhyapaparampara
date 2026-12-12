@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "The Living Bhairava: Bama Khepa and the Eternal Khyapa Parampara"
-breadcrumbTitle: "Living Bhairava"
-description: "Explore the life of Bama Khepa, the 'Living Bhairava' of Tarapith. Learn about the Khyapa tradition, Procedural Collapse from Shri Praveen Radhakrishna."
+title: "Bama Khepa: The Khepa Tradition and Procedural Collapse"
+breadcrumbTitle: "Bama Khepa and the Khepa Path"
+description: "Shri Praveen Radhakrishna explains Bama Khepa as Tarapith's living Bhairava, the meaning of Khepa, and the Procedural Collapse that breaks ritual identity."
+metaDescription: "Shri Praveen Radhakrishna explains Bama Khepa as Tarapith's living Bhairava, the meaning of Khepa, and the Procedural Collapse that breaks ritual identity."
 keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Bama Khepa, Bamdev, Tarapith, Khyapa Parampara, Procedural Collapse, Ma Tara, Kali Sadhana, Praveen Radhakrishna, Living Bhairava, Aghori, Tantra"
 category: "Guru Stories and Devotee Lives"
 author: "KaliPutra-Ashish"

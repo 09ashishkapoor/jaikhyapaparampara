@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "Gurudev Answers Devotees' Questions: Death, Krishna's Worship, Bama Baba Grace and Red Moon Omen"
-breadcrumbTitle: "Gurudev Answers Devotee Channel Anniversary"
-description: "On the first anniversary of the YouTube channel, Guru Shyama Khyapa answers viewer questions covering the mystery of death, Lord Krishna's divine worship of Ma Durga, his first guru grace from Bama Baba, the Red Moon omen, and the deeper difference between Sadhu and Sannyasi."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, death mystery, Pancha Bhoota, Prana Vayu, Krishna, Ma Durga, Bama Baba, Ma Tara, Ramakrishna, Sadhu, Sannyasi, Red Moon, saffron"
+title: "Gurudev on Death, Krishna and the Red Moon Omen"
+breadcrumbTitle: "Gurudev's Anniversary Answers"
+description: "On the channel's first anniversary Guru Shyama Khyapa answers devotees on death, Krishna's worship of Durga, Bama Baba's grace and the red moon omen."
+metaDescription: "On the channel's first anniversary Guru Shyama Khyapa answers devotees on death, Krishna's worship of Durga, Bama Baba's grace and the red moon omen."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, death mystery, Pancha Bhoota, Prana Vayu, Krishna, Ma Durga, Bama Baba, Ma Tara, Ramakrishna, Sadhu, Sannyasi, Red Moon, saffron, Vyana Vayu"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-16 22:10:00

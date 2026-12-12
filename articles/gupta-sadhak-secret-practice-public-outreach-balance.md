@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Can a Gupta Sadhak Preach Publicly? Guru Shyama Khyapa Explains the Balance Between Secret Practice and Social Outreach"
-breadcrumbTitle: "Gupta Sadhak Secret Practice and Public Outreach"
-description: "Guru Shyama Khyapa answers Dr. Niranjan Bhattacharjee's question on how a secret practitioner can engage in public education—revealing that his inner Gupta Sadhana never stops even while surrounded by people, that seed mantras are never shared, and that he spiritually follows his disciple walking to Kamakhya on foot."
+title: "Gupta Sadhak Secret Practice and Public Outreach, Explained"
+breadcrumbTitle: "Secret Practice, Public Outreach"
+description: "How can a hidden practitioner teach publicly? Guru Shyama Khyapa explains why his inner sadhana never stops, why seed mantras stay secret, and Pagla Baba."
+metaDescription: "How can a hidden practitioner teach publicly? Guru Shyama Khyapa explains why his inner sadhana never stops, why seed mantras stay secret, and Pagla Baba."
 keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Gupta Sadhana, secret knowledge, Gupta Vidya, Tarapith, Bamdev Baba, Tara, public outreach, seed mantra, Kamakhya, Pagla Baba"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
