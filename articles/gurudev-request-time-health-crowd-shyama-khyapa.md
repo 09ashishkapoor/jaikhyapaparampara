@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Gurudev's Request: 'I Need Some Time' - Guru Shyama Khyapa on Health and Crowds"
+title: "Gurudev Asks Devotees to Stay Away Until He Recovers"
 breadcrumbTitle: "Gurudev's Request for Time"
-description: "Guru Shyama Khyapa makes an emotional appeal to devotees: do not visit Shantikunj while his health is fragile and COVID-19 cases are rising. He needs time to recover before serving again."
+description: "Guru Shyama Khyapa appeals to devotees to stop visiting Shantikunj while his health is fragile, warning that a lethal third COVID-19 wave is coming."
+metaDescription: "Guru Shyama Khyapa appeals to devotees to stop visiting Shantikunj while his health is fragile, warning that a lethal third COVID-19 wave is coming."
 keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Shyama Khyapa, Health, COVID-19, Shantikunj, Devotees, Service, Spiritual Healing, Third Wave"
 category: "Guru Stories and Devotee Lives"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"

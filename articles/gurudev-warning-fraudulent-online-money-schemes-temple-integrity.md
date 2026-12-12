@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Gurudev's Warning: Protecting the Temple from Fraudulent Online Money Requests and False Tantrics"
-breadcrumbTitle: "Warning Against Fraudulent Money"
-description: "Guru Shyama Khyapa issues a direct public warning against fraudulent individuals falsely requesting money on his behalf through online channels, emphasizing the temple's spiritual integrity and calling for devotees not to fall victim to these schemes."
+title: "Gurudev Warns: Fake Tantrics and Online Money Scams"
+breadcrumbTitle: "Warning: Online Money Fraud"
+description: "Guru Shyama Khyapa warns that people pose online as his agents or tantrics to collect money in his name, urges devotees to give nothing and report the fraud."
+metaDescription: "Guru Shyama Khyapa warns that people pose online as his agents or tantrics to collect money in his name, urges devotees to give nothing and report the fraud."
 keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, temple integrity, fraud warning, spiritual protection, devotion, online scams"
 category: "Discourses, Questions & Practical Life"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"

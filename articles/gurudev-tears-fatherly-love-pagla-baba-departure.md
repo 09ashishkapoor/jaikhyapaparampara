@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "Beyond the Spiritual Path: Gurudev's Tears and Fatherly Compassion"
-breadcrumbTitle: "Gurudev's Fatherly Love and Tears"
-description: "Gurudev opens his heart about his pain as his beloved disciple Pagla Baba departs for six months of intense spiritual practice at Kamakhya, revealing the human depths beneath his spiritual mastery."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Pagla Baba, Guru-disciple relationship, spiritual practice, Kamakhya, fatherly love, emotional depth"
+title: "Pagla Baba Leaves for Kamakhya: Gurudev's Fatherly Tears"
+breadcrumbTitle: "Pagla Baba's Departure"
+description: "Gurudev explains his tears as Pagla Baba leaves for Kamakhya to master the Dashamaha Vidya, comparing himself to a coconut hard outside and tender within."
+metaDescription: "Gurudev explains his tears as Pagla Baba leaves for Kamakhya to master the Dashamaha Vidya, comparing himself to a coconut hard outside and tender within."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Pagla Baba, Guru-disciple relationship, spiritual practice, Kamakhya, fatherly love, emotional depth, Dashamaha Vidya"
 category: "Guru Stories and Devotee Lives"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-15 14:03:00

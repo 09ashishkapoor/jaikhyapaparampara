@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Durga Puja Shashti: Guru Shyama Khyapa Explains the Nabapatrika Nine Plants and the Grand Bath Ritual"
-breadcrumbTitle: "Durga Puja Shashti Nabapatrika Nine Plants Explained"
-description: "Guru Shyama Khyapa explains the deep symbolism of Maha Shashti during Durga Puja—listing the nine sacred plants of the Nabapatrika and which goddess each represents, how the Bodhon awakening is performed under the Bael tree, and the rare ingredients required for the auspicious Maha-snan of the Mother."
+title: "Durga Puja Shashti: Nabapatrika Nine Plants and Maha Snan"
+breadcrumbTitle: "Durga Shashti Nabapatrika"
+description: "Guru Shyama Khyapa lists the nine Nabapatrika plants and the goddess each represents, the Bodhon awakening under the Bael tree, and the Mother's Maha-snan."
+metaDescription: "Guru Shyama Khyapa lists the nine Nabapatrika plants and the goddess each represents, the Bodhon awakening under the Bael tree, and the Mother's Maha-snan."
 keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Durga Puja, Maha Shashti, Katyayani, Nabapatrika, nine plants, Mahalakshmi, Kalika, Chamunda, Bodhon, Maha-snan, Saptami, Ashtami, Navami"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"

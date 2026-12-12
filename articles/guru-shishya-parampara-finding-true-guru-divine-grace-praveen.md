@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Guru-Shishya Parampara: Finding a True Guru and the Power of Divine Grace"
-breadcrumbTitle: "Finding a True Guru Divine Grace"
-description: "Praveen Radha Krishna and Guru Shyama Khyapa discuss the sacred guru-disciple relationship, the difference between chasing a guru and being called, and how divine grace manifests through the Guru's lineage."
+title: "Finding a True Guru: Praveen Radha Krishna on Divine Grace"
+breadcrumbTitle: "Finding a True Guru"
+description: "Praveen Radha Krishna explains why a guru should not be chased, how the bond spans lifetimes, and how grace and the Gurumandala open at initiation."
+metaDescription: "Praveen Radha Krishna explains why a guru should not be chased, how the bond spans lifetimes, and how grace and the Gurumandala open at initiation."
 keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Guru-Shishya, Guru-Disciple, Diksha, Initiation, Divine Grace, Sadhana, Gurumandala"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"

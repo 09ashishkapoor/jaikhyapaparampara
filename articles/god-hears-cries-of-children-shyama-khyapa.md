@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Will God Hear the Cries of a Three-Year-Old Child? Secret Ascetic Shyama Khyapa Reveals"
+title: "Will God Hear a Child's Cry? Shyama Khyapa on Divine Justice"
 breadcrumbTitle: "Will God Hear a Child's Cry?"
-description: "A profound discussion with Guru Shyama Khyapa on global unrest, divine justice, and whether God hears the prayers of the innocent. Explores the spiritual significance of current world events."
+description: "Guru Shyama Khyapa says God will reclaim His creation from blood-sucking giants ruling it, and recalls a dying three-year-old's promise to tell God everything."
+metaDescription: "Guru Shyama Khyapa says God will reclaim His creation from blood-sucking giants ruling it, and recalls a dying three-year-old's promise to tell God everything."
 keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Shyama Khyapa, God's Justice, Three-year-old child, Divine transformation, Rahu Ketu, Communism, Islam, Kali Yuga"
 category: "Discourses, Questions & Practical Life"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"

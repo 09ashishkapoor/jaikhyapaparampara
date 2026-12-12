@@ -1,15 +1,15 @@
 ---
 layout: article
-title: "Dwarka Temple Lightning Strike: Guru Shyama Khyapa Warns of Imminent Doomsday"
-breadcrumbTitle: "Dwarka Lightning Doomsday Warning"
-description: "Guru Shyama Khyapa reveals the ominous significance of lightning striking the Dwarkadhish Temple, connecting it to Puri Jagannath incidents, planetary alignments, and the approaching Pralay (apocalypse)."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Shyama Khyapa, Dwarka Temple, Lightning, Pralay, Doomsday, Krishna, Khyapa Parampara"
+title: "Dwarka Temple Lightning: Guru Shyama Khyapa on Pralay"
+breadcrumbTitle: "Dwarka Lightning Omen"
+description: "Guru Shyama Khyapa reads lightning striking the Dwarkadhish Temple as an omen, linking it to Puri, COVID-19 and the moon's shift, and says the Pralay is near."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Shyama Khyapa, Dwarka Temple, Lightning, Pralay, Doomsday, Krishna, Khyapa Parampara, Dwarkadhish"
 category: "Prophecy and World Events"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-16 23:09:00
 readingTime: 6
 contentNotice: "disaster"
-metaDescription: "Dwarka temple lightning omen teaching linked to Puri signs, planetary alignments, Pralay, and doomsday warning."
+metaDescription: "Guru Shyama Khyapa reads lightning striking the Dwarkadhish Temple as an omen, linking it to Puri, COVID-19 and the moon's shift, and says the Pralay is near."
 inBrief: "This article presents Guru Shyama Khyapa's interpretation of lightning striking Dwarkadhish Temple as an omen connected to Puri, planetary alignments, and Pralay."
 keyPoints:
   - "Explains a temple lightning strike through devotional and prophetic symbolism."

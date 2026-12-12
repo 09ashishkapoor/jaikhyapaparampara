@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Gurudev Answers Questions Selected by Devotees"
-breadcrumbTitle: "Devotees' Questions"
-description: "Guru Baba Shyama Khyapa addresses various spiritual questions from devotees, covering topics like seeing God, rituals for children, initiation, Krishna's visit to Mahakal, astrology, Gotra, and protective amulets."
+title: "Gurudev on Gotra, Diksha and the Mahamrityunjaya Kavach"
+breadcrumbTitle: "Gotra, Diksha and Kavach"
+description: "Guru Shyama Khyapa answers devotee questions on seeing God, Vedic rites for childless couples, Krishna at Mahakal, Gotra as DNA and the Mahamrityunjaya Kavach."
+metaDescription: "Guru Shyama Khyapa answers devotee questions on seeing God, Vedic rites for childless couples, Krishna at Mahakal, Gotra as DNA and the Mahamrityunjaya Kavach."
 keywords: "Guru Deva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, God, Panchanana Puja, Diksha, Krishna, Mahakal, Shatabhisha Nakshatra, Gotra, DNA, Mahatara Kavach, Mahamrityunjaya Kavach"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"

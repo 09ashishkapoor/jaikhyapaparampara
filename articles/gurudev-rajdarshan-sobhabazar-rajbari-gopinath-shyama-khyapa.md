@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "Gurudev's Rajdarshan: A Visitor from Sobhabazar Rajbari Speaks of Gopinath"
-breadcrumbTitle: "Gurudev's Rajdarshan and Sobhabazar Rajbari"
-description: "Guru Shyama Khyapa meets a Shebait (custodian) of Gopinath from Sobhabazar Rajbari, discussing the palace temple, Lake Kalibari, and the historic crown of Siraj ud-Daulah."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Sobhabazar Rajbari, Gopinath, Nabakrishna Deb, Lake Kalibari, Mundomanitala"
+title: "Sobhabazar Rajbari: Gopinath and Siraj ud-Daulah's Crown"
+breadcrumbTitle: "Gopinath, Sobhabazar Rajbari"
+description: "A Shebait of Gopinath from Sobhabazar Rajbari describes the Barodol festival and the crown of Siraj ud-Daulah placed on the deity's head by his ancestors."
+metaDescription: "A Shebait of Gopinath from Sobhabazar Rajbari describes the Barodol festival and the crown of Siraj ud-Daulah placed on the deity's head by his ancestors."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Sobhabazar Rajbari, Gopinath, Nabakrishna Deb, Lake Kalibari, Mundomanitala, Barodol, Siraj ud-Daulah"
 category: "Guru Stories and Devotee Lives"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-09 20:02:00

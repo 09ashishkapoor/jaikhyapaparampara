@@ -1,15 +1,15 @@
 ---
 layout: article
-title: "Gurudev Health Update: Hospital Stay, Kali Puja Rituals, and World War Prophecy"
-breadcrumbTitle: "Gurudev Health and Prophecy Update"
-description: "Guru Shyama Khyapa shares his health journey at Paramount Nursing Home, performing Kali Puja from his hospital bed, and delivers prophecies about World War 3 and a dangerous new virus."
+title: "Gurudev Health Update: Kali Puja and World War Prophecy"
+breadcrumbTitle: "Health and War Prophecy"
+description: "Guru Shyama Khyapa describes his hospital stay for a prostate problem, Kali Puja from his bed, and warns that World War 3 has begun and a new virus is coming."
 keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, health update, Paramount Nursing Home, prostate, catheter, Kali Puja, World War 3, Bhavishya Malika, prophecy, virus"
 category: "Guru Stories and Devotee Lives"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-15 10:01:00
 readingTime: 4
 contentNotice: "health-disaster"
-metaDescription: "Gurudev health update with hospital context, Kali Puja, World War III prophecy, and virus warnings."
+metaDescription: "Guru Shyama Khyapa describes his hospital stay for a prostate problem, Kali Puja from his bed, and warns that World War 3 has begun and a new virus is coming."
 inBrief: "This article combines a Gurudev health update with Kali Puja in a hospital setting and warnings about World War III and a new virus."
 keyPoints:
   - "Includes personal health context alongside devotional practice."

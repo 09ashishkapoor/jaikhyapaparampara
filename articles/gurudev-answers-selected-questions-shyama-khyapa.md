@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Guru Shyama Khyapa Answers Selected Questions: Faith, Miracles, and Divine Wisdom"
-breadcrumbTitle: "Gurudev Answers Questions"
-description: "Guru Shyama Khyapa addresses negative comments, explains the miracle of multiplied food, discusses the equality of Brahma Vishnu Maheshwar, and reveals the secrets of Nil Saraswati and Mother Tara."
+title: "Gurudev on Nil Saraswati, Mother Tara and Miracles"
+breadcrumbTitle: "Nil Saraswati and Mother Tara"
+description: "Guru Shyama Khyapa answers critics, explains the multiplied-food miracle, calls Brahma, Vishnu and Shiva equal, and reveals Nil Saraswati's link to Tara."
+metaDescription: "Guru Shyama Khyapa answers critics, explains the multiplied-food miracle, calls Brahma, Vishnu and Shiva equal, and reveals Nil Saraswati's link to Tara."
 keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, selected questions, Brahma Vishnu Maheshwar, Nil Saraswati, Mother Tara, Annapurna, miracle, food multiplication"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"

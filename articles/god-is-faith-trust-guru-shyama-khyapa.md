@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "God is Faith: Guru Shyama Khyapa on Trust in God and Spiritual Initiation"
-breadcrumbTitle: "God is Faith Trust Guru"
-description: "Guru Shyama Khyapa shares his message of faith in God, discusses resuming initiation ceremonies, and announces plans for live sessions despite health challenges at age 78."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Shyama Khyapa, Faith, God, Initiation, Diksha, Khyapa Parampara"
+title: "Guru Shyama Khyapa on Faith in God and Resuming Diksha"
+breadcrumbTitle: "Faith in God and Diksha"
+description: "Guru Shyama Khyapa, nearing 78, says there is no way but through God, describes his health limits and plans to resume Diksha and Sunday live sessions."
+metaDescription: "Guru Shyama Khyapa, nearing 78, says there is no way but through God, describes his health limits and plans to resume Diksha and Sunday live sessions."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Shyama Khyapa, Faith, God, Initiation, Diksha, Khyapa Parampara, Shirdi Sai Baba"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-16 23:12:00

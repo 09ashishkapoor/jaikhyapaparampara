@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Happy Akshaya Tritiya: Guru Shyama Khyapa on Parashurama, Kubera, and the Cursed Year 2025"
+title: "Akshaya Tritiya: Parashurama, Kubera and the Cursed 2025"
 breadcrumbTitle: "Akshaya Tritiya 2025 Warning"
-description: "Guru Shyama Khyapa explains Akshaya Tritiya significance, Parashurama Jayanti, Kubera's wealth, Ravana's death, and warns that 2025 is a cursed year with terrible wars coming."
+description: "Guru Shyama Khyapa explains why good deeds on Akshaya Tritiya become imperishable, and links Parashurama Jayanti, Kubera's penance and a cursed 2025."
+metaDescription: "Guru Shyama Khyapa explains why good deeds on Akshaya Tritiya become imperishable, and links Parashurama Jayanti, Kubera's penance and a cursed 2025."
 keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Shyama Khyapa, Akshaya Tritiya, Parashurama Jayanti, Kubera, Ravana, Kedarnath, Badrinath, 2025 Prophecy, War"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
