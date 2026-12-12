@@ -1,15 +1,15 @@
 ---
 layout: article
-title: "Warning from the Fortune Teller: Guru Shyama Khyapa on Bhavishya Malika and West Bengal"
-breadcrumbTitle: "Bhavishya Malika Warning for West Bengal"
-description: "Guru Shyama Khyapa shares an urgent message from Bhavishya Malika holder Pravin Bhaiyaji: West Bengal must wake up, give up meat, fish, eggs, and alcohol, and chant Krishna's name before it's too late."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Shyama Khyapa, Bhavishya Malika, Prophecy, West Bengal, Krishna, Hare Krishna Mantra, Pravin Bhaiyaji, Jagannath, Warning"
+title: "Bhavishya Malika Warning: Guru Shyama Khyapa on West Bengal"
+breadcrumbTitle: "Bhavishya Malika Warning"
+description: "Guru Shyama Khyapa relays a Bhavishya Malika warning from Pravin Bhaiyaji: West Bengal must give up meat, fish, eggs, and alcohol and chant Krishna's name."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Shyama Khyapa, Bhavishya Malika, Prophecy, West Bengal, Krishna, Hare Krishna Mantra, Pravin Bhaiyaji, Jagannath, Warning, Jagannath Bhagavat, Yavanas"
 category: "Prophecy and World Events"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-15 11:42:00
 readingTime: 5
 contentNotice: "disaster"
-metaDescription: "Bhavishya Malika warning for West Bengal, Pravin Bhaiyaji, Jagannath, Krishna chanting, and spiritual urgency."
+metaDescription: "Guru Shyama Khyapa relays a Bhavishya Malika warning from Pravin Bhaiyaji: West Bengal must give up meat, fish, eggs, and alcohol and chant Krishna's name."
 inBrief: "This article shares Guru Shyama Khyapa's urgent message from Bhavishya Malika holder Pravin Bhaiyaji for West Bengal and devotional practice."
 keyPoints:
   - "Frames diet, Krishna chanting, and Jagannath devotion through prophecy."

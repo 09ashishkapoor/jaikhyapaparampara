@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "The Secret of Bhairava Sadhana: The Fifth Veda, Brahma Kapala, and the Guru of the Shakti Path"
+title: "Bhairava Sadhana: The Fifth Veda and Brahma Kapala"
 breadcrumbTitle: "The Fifth Veda and Brahma Kapala"
-description: "Shri Praveen Radhakrishna reveals that Bhairava's cutting of Brahma's fifth head represents the Fifth Veda — the path to Maa Adya Kali — which can only be attained through procedural collapse, not through Brahma's Vedic design."
-keywords: "Shri Praveen Radhakrishna, Bhairava, Khyapa Parampara, Khepa Tradition, Fifth Veda, Brahma Kapala, Brahma fifth head, Maa Adya Kali, Yoga Maya, procedural collapse, Shakti Path, Guru Tattva, Kashi"
+description: "Shri Praveen Radhakrishna explains why Bhairava cut off Brahma's fifth head: the Fifth Veda is the Shakti path to Maa Adya Kali, held only by Bhairava as Guru."
+metaDescription: "Shri Praveen Radhakrishna explains why Bhairava cut off Brahma's fifth head: the Fifth Veda is the Shakti path to Maa Adya Kali, held only by Bhairava as Guru."
+keywords: "Shri Praveen Radhakrishna, Bhairava, Khyapa Parampara, Khepa Tradition, Fifth Veda, Brahma Kapala, Brahma fifth head, Maa Adya Kali, Yoga Maya, procedural collapse, Shakti Path, Guru Tattva, Kashi, Prakriti"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Shri Praveen Radhakrishna"
 date: 2026-03-18 00:14:00
