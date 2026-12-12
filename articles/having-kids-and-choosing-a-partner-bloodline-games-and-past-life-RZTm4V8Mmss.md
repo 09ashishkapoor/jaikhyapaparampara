@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Having Kids and Choosing a Partner: Bloodline Games and Past Life Desires"
-breadcrumbTitle: "Bloodline Games and Past Life Desires"
-description: "Shri Praveen Radhakrishna draws on his own life story to explain how unfulfilled past-life desires and ancestral urges drive our present choices — and reveals the critical spiritual teaching on bloodlines, choosing a partner, and raising children through the lens of Adya Maha Kali."
+title: "Past Life Desires: Bloodline, Partner and Kids"
+breadcrumbTitle: "Past Life Desires and Bloodline"
+description: "Shri Praveen Radhakrishna shows how past-life and ancestral desires shape bloodlines, the choice of partner and children, and how Adya Maha Kali resolves them."
+metaDescription: "Shri Praveen Radhakrishna shows how past-life and ancestral desires shape bloodlines, the choice of partner and children, and how Adya Maha Kali resolves them."
 keywords: "Shri Praveen Radhakrishna, Bhairava, Khyapa Parampara, Khepa Tradition, past life desires, bloodline karma, ancestors, Karana Sharira, Adya Maha Kali, children sadhana, choosing a partner, Pitru Dosha, Yakshini Sadhana, Sadhana"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Shri Praveen Radhakrishna"

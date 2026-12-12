@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Hey Beginner, Let's Start: Japa Mala, Nama Japa, Sankalp, and Setting Your Asana"
-breadcrumbTitle: "Beginner's Guide to Bhairava Sadhana"
-description: "Shri Praveen Radhakrishna gives a complete practical guide for absolute beginners: how to procure a mala, set an asana, take a sankalp, start Nama Japa, progress to Swarnakarshana Bhairava, and eventually receive the Bija Mantra — without fear and without elaborate ritual."
+title: "Nama Japa for Beginners: Mala, Asana and Sankalp"
+breadcrumbTitle: "Beginner Nama Japa Guide"
+description: "Shri Praveen Radhakrishna gives a beginner guide to Bhairava Sadhana: choosing a mala, setting an asana, taking a sankalp and starting Nama Japa without fear."
+metaDescription: "Shri Praveen Radhakrishna gives a beginner guide to Bhairava Sadhana: choosing a mala, setting an asana, taking a sankalp and starting Nama Japa without fear."
 keywords: "Shri Praveen Radhakrishna, Bhairava, Khyapa Parampara, Khepa Tradition, Bhairava Sadhana, Beginner, Japa Mala, Rudraksha, Nama Japa, Sankalp, Asana, Swarnakarshana Bhairava, Vatuka Bhairava, Bija Mantra"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Shri Praveen Radhakrishna"

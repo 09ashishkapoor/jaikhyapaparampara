@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "Guru Pada Dhara: A Woman's Journey to Guru Through Divine Vision and Spiritual Awakening"
-breadcrumbTitle: "Divine Vision Journey to Guru"
-description: "A woman's profound spiritual story: her divine possession by Mother Goddess, her vision of Guru Shyama Khyapa, and her transformative journey to meet and receive initiation from the Guru."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, spiritual vision, divine possession, goddess bhava, spiritual awakening, Guru Pada Dhara, Shakti Mantra, initiation, spiritual journey"
+title: "A Woman's Vision of Guru Shyama Khyapa and Her Initiation"
+breadcrumbTitle: "A Woman's Vision and Initiation"
+description: "A devotee from Dhubguri recalls her divine possession by the Mother, her vision of Guru Shyama Khyapa under a banyan tree, and her initiation that same day."
+metaDescription: "A devotee from Dhubguri recalls her divine possession by the Mother, her vision of Guru Shyama Khyapa under a banyan tree, and her initiation that same day."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, spiritual vision, divine possession, goddess bhava, spiritual awakening, Guru Pada Dhara, Shakti Mantra, initiation, spiritual journey, Bhar, Dhubguri"
 category: "Guru Stories and Devotee Lives"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-16 10:40:00

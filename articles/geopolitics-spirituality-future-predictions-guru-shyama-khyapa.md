@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Geopolitics, Spirituality, and Future Predictions"
-breadcrumbTitle: "Geopolitics and Future Predictions"
-description: "Guru Shyama Khyapa discusses the impossibility of a third world war, impending global food and water crises, China's predicted downfall through devastating earthquakes, and the protective role of spiritual masters from Gyanganj in guiding world events."
+title: "Shyama Khyapa: No World War III, but China Will Fall"
+breadcrumbTitle: "World War III and China's Fall"
+description: "Guru Shyama Khyapa says a Third World War will not happen, warns of a food and water crisis, and predicts China will fall through devastating earthquakes."
+metaDescription: "Guru Shyama Khyapa says a Third World War will not happen, warns of a food and water crisis, and predicts China will fall through devastating earthquakes."
 keywords: "Guru Deva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, geopolitics, third world war, food crisis, water crisis, China, earthquakes, Gyanganj, Netaji Subhash Chandra Bose, spiritual predictions, biological war, COVID-19"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"

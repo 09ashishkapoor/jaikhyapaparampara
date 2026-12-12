@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "Panchamakara SHHMASHHANA kali Puja Next Saturday: Gurudev Explains the Ritual"
-breadcrumbTitle: "Panchamakara SHHMASHHANA kali Puja Teachings"
-description: "Guru Shyama Khyapa explains the principles, offerings, and strict Tantric rules of SHHMASHHANA kali worship, including Panchamakara practice, blood offering protocol, and night-only cremation-ground rituals."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Panchamakara, SHHMASHHANA kali, Tantric puja, Pashvachar, Hom Yajna, cremation ground rituals"
+title: "Shmashana Kali Puja: Panchamakara Ritual Explained"
+breadcrumbTitle: "Shmashana Kali Puja"
+description: "Guru Shyama Khyapa sets out the rules of Shmashana Kali worship: Panchamakara offerings, the thigh blood offering, and a night-long cremation ground ritual."
+metaDescription: "Guru Shyama Khyapa sets out the rules of Shmashana Kali worship: Panchamakara offerings, the thigh blood offering, and a night-long cremation ground ritual."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Panchamakara, Tantric puja, Pashvachar, Hom Yajna, cremation ground rituals, Shmashana Kali"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-16 23:59:08

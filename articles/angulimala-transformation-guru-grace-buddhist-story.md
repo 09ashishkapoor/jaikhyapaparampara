@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "From Fierce Robber to Buddhist Monk: The Transformation of Angulimala and the Power of Guru's Grace"
-breadcrumbTitle: "Angulimala Transformation"
-description: "Guru Shyama Khyapa recounts the legendary story of Angulimala, the mass murderer turned Buddhist saint, demonstrating that even the most wicked can transform through the grace of a true Guru and sincere spiritual practice."
+title: "Angulimala: From Robber to Monk Through Guru's Grace"
+breadcrumbTitle: "Angulimala's Transformation"
+description: "Guru Shyama Khyapa tells how the finger-necklace killer Angulimala met the Buddha, took initiation, and was transformed by a true Guru's grace."
+metaDescription: "Guru Shyama Khyapa tells how the finger-necklace killer Angulimala met the Buddha, took initiation, and was transformed by a true Guru's grace."
 keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Angulimala, Buddha, transformation, spiritual grace"
 category: "Guru Stories and Devotee Lives"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"

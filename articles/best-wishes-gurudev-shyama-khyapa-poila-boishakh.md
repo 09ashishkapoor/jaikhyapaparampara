@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "Best Wishes from Gurubaba Shyama Khyapa on Poila Boishakh, Banglar Notun Bochor"
-breadcrumbTitle: "Poila Boishakh Wishes"
-description: "Gurubaba Shyama Khyapa shares his thoughts on Poila Boishakh (Bengali New Year), the disappearing Bengali traditions, COVID-19 pandemic, and the significance of Akshaya Tritiya."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Shyama Khyapa, Poila Boishakh, Bengali New Year, COVID-19, Khyapa Parampara, Lakshmi Ganesh Puja"
+title: "Poila Boishakh: Shyama Khyapa on Bengali New Year Traditions"
+breadcrumbTitle: "Poila Boishakh Traditions"
+description: "Guru Shyama Khyapa marks Poila Boishakh 1427 by lamenting lost Bengali traditions, urging Lakshmi-Ganesh puja on Akshaya Tritiya and warning of COVID panic."
+metaDescription: "Guru Shyama Khyapa marks Poila Boishakh 1427 by lamenting lost Bengali traditions, urging Lakshmi-Ganesh puja on Akshaya Tritiya and warning of COVID panic."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Shyama Khyapa, Poila Boishakh, Bengali New Year, COVID-19, Khyapa Parampara, Lakshmi Ganesh Puja, Akshaya Tritiya"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-17 00:03:00

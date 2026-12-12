@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Devotees from Bangladesh Receive Initiation: Gurudev's Teaching on Honest Living"
-breadcrumbTitle: "Bangladesh Devotees Initiation"
-description: "Devotees from Bangladesh travel to receive diksha (initiation) from Guru Shyama Khyapa. Gurudev emphasizes that true instruction is living honestly and purely, reminding householders to always remember God."
+title: "Bangladesh Devotees' Diksha: Gurudev on Honest Living"
+breadcrumbTitle: "Bangladesh Devotees' Diksha"
+description: "Bangladeshi devotees receive diksha from Guru Shyama Khyapa, who tells them instruction means living honestly, working without deceit and remembering God."
+metaDescription: "Bangladeshi devotees receive diksha from Guru Shyama Khyapa, who tells them instruction means living honestly, working without deceit and remembering God."
 keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Shyama Khyapa, Diksha, Initiation, Bangladesh, Barisal, Spiritual Instruction, Honest Living, Khyapa Parampara"
 category: "Guru Stories and Devotee Lives"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"

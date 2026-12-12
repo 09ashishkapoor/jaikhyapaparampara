@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Shut Up and Dance: Faking Spirituality Won't Help — The Life of Girish Ghosh"
-breadcrumbTitle: "Girish Ghosh: The Bhairava of Ramakrishna"
-description: "Using the extraordinary life of Sri Girish Ghosh — playwright, drinker, rescuer of women, and the man Sri Ramakrishna gave the 12th ochre robe — Shri Praveen Radhakrishna dismantles the performance of spirituality and reveals a timeless teaching: that surrender of one's entire creative life to the Guru is the fastest path to Devi."
+title: "Girish Ghosh: Sri Ramakrishna's 12th Ochre Robe"
+breadcrumbTitle: "Girish Ghosh and Ramakrishna"
+description: "Shri Praveen Radhakrishna reads the life of Girish Ghosh, the playwright Sri Ramakrishna gave the 12th ochre robe, as proof that surrender beats performance."
+metaDescription: "Shri Praveen Radhakrishna reads the life of Girish Ghosh, the playwright Sri Ramakrishna gave the 12th ochre robe, as proof that surrender beats performance."
 keywords: "Shri Praveen Radhakrishna, Bhairava, Khyapa Parampara, Khepa Tradition, Girish Ghosh, Sri Ramakrishna Paramahansa, Bhairava Tattva, Sakama, Nishkama, Nati Binodini, Power of Attorney, ochre robe, Guru surrender, Kali Sadhana, identity crisis"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Shri Praveen Radhakrishna"
