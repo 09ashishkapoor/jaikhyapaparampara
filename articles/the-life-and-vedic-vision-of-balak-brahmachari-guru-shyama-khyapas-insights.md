@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "The Life and Vedic Vision of Balak Brahmachari: Guru Shyama Khyapa's Insights"
-breadcrumbTitle: "Balak Brahmachari and the Vedas"
-description: "Guru Shyama Khyapa discusses the life of the Janmasiddha saint Balak Brahmachari, his connection to Netaji Subhas Chandra Bose, and his mission to rejuvenate India through the Vedas."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Shyama Khyapa, Balak Brahmachari, Netaji Subhas Chandra Bose, Vedas, Upanishads, Sanatana Dharma, Gyan Gunj, Khyapa Parampara"
+title: "Who Was Balak Brahmachari? Guru Shyama Khyapa Explains"
+breadcrumbTitle: "Balak Brahmachari's Lineage"
+description: "Guru Shyama Khyapa introduces Balak Brahmachari as Janmasiddha, a soul realized from birth, and names the devout family and lineage he was born into."
+metaDescription: "Guru Shyama Khyapa introduces Balak Brahmachari as Janmasiddha, a soul realized from birth, and names the devout family and lineage he was born into."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Shyama Khyapa, Balak Brahmachari, Netaji Subhas Chandra Bose, Vedas, Upanishads, Sanatana Dharma, Gyan Gunj, Khyapa Parampara, Janmasiddha"
 category: "Guru Stories and Devotee Lives"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-09
