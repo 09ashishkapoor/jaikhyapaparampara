@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "Totka: Easy Way to Remove Sorrows and Miseries — Secret Ascetic Shyamakhapa"
+title: "Totka for Daridra Yoga and a Weak Sun: Gurudev's Remedies"
 breadcrumbTitle: "Totka for Sorrows and Miseries"
-description: "Guru Shyama Khyapa shares folk remedies (totka): breaking Daridra Yoga by feeding black ants jaggery, strengthening a weak Sun with Bel root and Arghya, and the crow's twig (Kaker Kuti)."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Shyama Khyapa, Totka, Daridra Yoga, Sun remedy, Kaker Kuti, Khyapa Parampara"
+description: "Guru Shyama Khyapa gives folk remedies for Daridra Yoga: feeding black ants jaggery, a Bel-root Sun remedy, and the crow's twig known as Kaker Kuti."
+metaDescription: "Guru Shyama Khyapa gives folk remedies for Daridra Yoga: feeding black ants jaggery, a Bel-root Sun remedy, and the crow's twig known as Kaker Kuti."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Shyama Khyapa, Totka, Daridra Yoga, Sun remedy, Kaker Kuti, Khyapa Parampara, Panchamrita"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-15 11:25:00

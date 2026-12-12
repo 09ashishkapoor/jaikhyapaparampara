@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "The World Situation: Jagannath, the Brahma Padartha and the Coming Famine"
+title: "Bhabishya Malika: Jagannath, Famine and Satya Yuga in 2027"
 breadcrumbTitle: "Message on the World Situation"
-description: "Guru Shyama Khyapa reads the Bhabishya Malika on Jagannath leaving Puri, the Brahma Padartha, El Nino, famine, eclipses and Satya Yuga from 2027."
+description: "Guru Shyama Khyapa reads the Bhabishya Malika on Jagannath leaving Puri, the Brahma Padartha, El Nino famine, and Satya Yuga beginning in 2027."
+metaDescription: "Guru Shyama Khyapa reads the Bhabishya Malika on Jagannath leaving Puri, the Brahma Padartha, El Nino famine, and Satya Yuga beginning in 2027."
 keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Bhabishya Malika, Jagannath Puri, Brahma Padartha, Nabakalebara, El Nino, Kalki Avatar, Satya Yuga, Navagraha, Eclipse, Mala Masa"
 category: "Prophecy and World Events"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"

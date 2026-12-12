@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "I Saw a Woman with a Round Face in My Dream: Guru Shyama Khyapa on Devotee Imon's Spiritual Experience"
+title: "Guru Shyama Khyapa on Imon's Dream of the Divine Mother"
 breadcrumbTitle: "Dream Vision - Imon's Experience"
-description: "Guru Shyama Khyapa responds to devotee Imon's dream vision of seeing both the Guru and Divine Mother, explains how he visits devotees in subtle body, and offers initiation."
+description: "Guru Shyama Khyapa tells devotee Imon that deep faith can bring such dreams, that he visits devotees in a subtle body, and invites him for initiation."
+metaDescription: "Guru Shyama Khyapa tells devotee Imon that deep faith can bring such dreams, that he visits devotees in a subtle body, and invites him for initiation."
 keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Shyama Khyapa, Dream Vision, Imon 360, Subtle Body, Sukshma Deha, Initiation, Diksha, Divine Mother, COVID-19 Warning"
 category: "Guru Stories and Devotee Lives"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"

@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Mother Kamakhya as the Maha Sati: The Seven Chaste Women and the Four Batuk Guardians"
-breadcrumbTitle: "Kamakhya Sapta Sati Seven Chaste Women Batuks"
-description: "Guru Shyama Khyapa explains that Mother Kamakhya's form is composed of the seven Satis—Gouri, Gandhari, Shobari, Kirati, Matangi, Krishna (Draupadi), and Yashoda—each represented by a different color. He also clarifies the four Batuk guardian deities who must be worshipped at the end of every puja ritual."
+title: "Mother Kamakhya: Seven Satis and Four Batuk Guardians"
+breadcrumbTitle: "Kamakhya Sapta Sati"
+description: "Guru Shyama Khyapa names the seven Satis behind Mother Kamakhya's form and explains the four Batuk guardians worshipped at the end of every puja."
+metaDescription: "Guru Shyama Khyapa names the seven Satis behind Mother Kamakhya's form and explains the four Batuk guardians worshipped at the end of every puja."
 keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Kamakhya, Sapta Sati, Maha Sati, Gouri, Gandhari, Shobari, Kirati, Matangi, Draupadi, Yashoda, Batuk, Siddhputra, Ganesh, Brahma, Tantra, Jonipuja"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"

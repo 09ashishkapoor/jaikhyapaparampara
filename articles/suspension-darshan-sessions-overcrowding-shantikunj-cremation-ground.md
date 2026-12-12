@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "Suspension of Darshan Sessions: Overcrowding and Safety Concerns at Shantikunj"
+title: "Darshan Suspended at Shantikunj: Crowds and Health Risks"
 breadcrumbTitle: "Suspension of Darshan Sessions"
-description: "Due to overwhelming crowds, safety concerns at the cremation ground, and Guru Shyama Khyapa's fragile health, all in-person darshan sessions are temporarily suspended."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Shantikunja, Cremation Ground, Darshan Suspended, Devotee Crowds, Health Concerns, Temple Administration, Spiritual Boundary"
+description: "Guru Shyama Khyapa explains why darshan at Shantikunja is suspended: crowds beyond the doctors' limit, complaints from the cremation ground, and his health."
+metaDescription: "Guru Shyama Khyapa explains why darshan at Shantikunja is suspended: crowds beyond the doctors' limit, complaints from the cremation ground, and his health."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Shantikunja, Cremation Ground, Darshan Suspended, Devotee Crowds, Health Concerns, Spiritual Boundary, Cremation Office"
 category: "Guru Stories and Devotee Lives"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-15 10:37:00

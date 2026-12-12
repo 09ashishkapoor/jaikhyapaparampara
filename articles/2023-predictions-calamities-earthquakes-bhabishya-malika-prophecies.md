@@ -1,15 +1,15 @@
 ---
 layout: article
-title: "The Coming Calamities of 2023: Earthquakes, Epidemics, and the Bhabishya Malika Prophecies"
+title: "2023 Bhabishya Malika: Earthquakes, Epidemics and Famine"
 breadcrumbTitle: "2023 Predictions and Prophecies"
-description: "Gurudev reveals alarming predictions for 2023 from the ancient Bhabishya Malika, including catastrophic earthquakes at Kedar-Badri, a deadly epidemic, food shortages, and the need for spiritual protection."
+description: "Gurudev reads the Bhabishya Malika's 2023 warnings: earthquakes at Kedar-Badri, a new epidemic, food shortages, and the need for spiritual protection."
 keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, 2023 predictions, Bhabishya Malika, Kedar-Badri, prophecy, disasters, COVID, Kali Yuga"
 category: "Prophecy and World Events"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-15 14:02:00
 readingTime: 13
 contentNotice: "disaster"
-metaDescription: "A devotional prophecy article on 2023 calamities, earthquakes, epidemics, and Bhabishya Malika themes."
+metaDescription: "Gurudev reads the Bhabishya Malika's 2023 warnings: earthquakes at Kedar-Badri, a new epidemic, food shortages, and the need for spiritual protection."
 inBrief: "This article presents 2023 warnings through Bhabishya Malika themes, including earthquakes, epidemics, natural calamities, and spiritual interpretation."
 keyPoints:
   - "Frames calamities and epidemics through scriptural and prophetic language."

@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "Staying Home During Solar Eclipse: Guru Shyama Khyapa on Rituals and Eclipse Significance"
+title: "Solar Eclipse Homa: Guru Shyama Khyapa on Ritual Power"
 breadcrumbTitle: "Solar Eclipse Rituals"
-description: "Guru Shyama Khyapa explains the importance of performing Homa rituals during a solar eclipse, the power of mantras during eclipses, and the purpose of rituals for world peace."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Solar Eclipse, Homa, Rituals, Mantras, World Peace, Eclipse Significance"
+description: "Guru Shyama Khyapa explains the Homa held during the Amavasya solar eclipse at Shantikhunj and why mantra japa and meditation are especially potent then."
+metaDescription: "Guru Shyama Khyapa explains the Homa held during the Amavasya solar eclipse at Shantikhunj and why mantra japa and meditation are especially potent then."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Solar Eclipse, Homa, Rituals, Mantras, World Peace, Eclipse Significance, Amavasya"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-14 10:07:00

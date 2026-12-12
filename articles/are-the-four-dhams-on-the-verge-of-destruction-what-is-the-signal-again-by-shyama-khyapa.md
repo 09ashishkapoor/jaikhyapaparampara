@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "Are the Four Dhams on the Verge of Destruction? What is the Signal Again? by Shyama Khyapa"
+title: "Four Dhams in Danger: Harinam Sankirtan as the Only Remedy"
 breadcrumbTitle: "Four Dhams Destruction"
-description: "Guru Shyama Khyapa warns of the end of Kali Yuga, impending pandemics, wars, the emergence of Kalki, and emphasizes Harinam Sankirtan as the path to deliverance."
-keywords: "Guru Deva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara"
+description: "Guru Shyama Khyapa says the four Dhams face destruction and that constant chanting of Harinam Sankirtan is the only remedy in these final days."
+metaDescription: "Guru Shyama Khyapa says the four Dhams face destruction and that constant chanting of Harinam Sankirtan is the only remedy in these final days."
+keywords: "Guru Deva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Harinam Sankirtan, Bhabishya Malika"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-05
