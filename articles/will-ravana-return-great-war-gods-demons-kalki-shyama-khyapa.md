@@ -1,15 +1,15 @@
 ---
 layout: article
-title: "Will Ravana Return? The Great War Between Gods and Demons - Guru Shyama Khyapa"
+title: "Will Ravana Be Alive Again? The Prophecy of His Return"
 breadcrumbTitle: "Ravana Return and Kalki War"
-description: "Guru Shyama Khyapa discusses the return of Ravana, the coming of Kalki avatar, the seven immortals, and the great war between gods and demons prophesied for the end times."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Shyama Khyapa, Ravana, Kalki avatar, Chiranjivi, seven immortals, gods, demons, end times, prophecy, Vibhishana, Khyapa Parampara"
+description: "Guru Shyama Khyapa says yes: Ravana's body was found and he will return to life, along with Kalki and the seven immortals, before the prophesied end-times war."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Shyama Khyapa, Ravana, Kalki avatar, Chiranjivi, seven immortals, gods, demons, end times, prophecy, Vibhishana, Khyapa Parampara, Ravana alive again"
 category: "Prophecy and World Events"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-15 10:41:00
 readingTime: 7
 contentNotice: "disaster"
-metaDescription: "End-times prophecy on Ravana's return, Kalki Avatar, seven immortals, and the war of gods and demons."
+metaDescription: "Guru Shyama Khyapa says yes: Ravana's body was found and he will return to life, along with Kalki and the seven immortals, before the prophesied end-times war."
 inBrief: "This article discusses Guru Shyama Khyapa's teaching on Ravana's return, Kalki Avatar, the seven immortals, and the end-times war between gods and demons."
 keyPoints:
   - "Connects Ravana, Vibhishana, Chiranjivis, and Kalki Avatar prophecy."

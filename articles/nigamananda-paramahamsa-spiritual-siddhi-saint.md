@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "Nigamananda Paramahamsa: The Saint Who Attained Siddhi in Four Spiritual Paths"
-breadcrumbTitle: "Biography of Nigamananda Paramahamsa"
-description: "Guru Shyama Khyapa reveals the extraordinary life of Swami Nigamananda Saraswati, who mastered Tara Sadhana, Brahma-tattva, Yoga, and the path of Divine Love within just 55 years."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Nigamananda, Paramahamsa, Saint, Siddhi, Spiritual Master, Bengal"
+title: "Nigamananda Paramahansa: Master of Four Spiritual Paths"
+breadcrumbTitle: "Nigamananda Paramahansa"
+description: "Nigamananda Paramahansa was the Bengali saint who lost his wife, found his guru, and was said to attain siddhi in four spiritual paths before his 1935 death."
+metaDescription: "Nigamananda Paramahansa was the Bengali saint who lost his wife, found his guru, and was said to attain siddhi in four spiritual paths before his 1935 death."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Nigamananda, Paramahamsa, Saint, Siddhi, Spiritual Master, Bengal, Paramahansa"
 category: "Guru Stories and Devotee Lives"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-15 13:29:00
