@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "Saptarshi: The New Biography of Gurubaba Shyama Khyapa"
-breadcrumbTitle: "Saptarshi Biography Book"
-description: "Guru Shyama Khyapa introduces his new biography written and edited by Dr. Sujit Kar (Saptarshi), published in Mumbai for the Bengali community, chronicling his life and spiritual journey."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Saptarshi, Dr. Sujit Kar, biography, book, Mumbai, Shiksha Ratna, Bhabadeb Baba, Tantra initiation, Saptarshi constellation, divine prophecy"
+title: "Shyama Khepa's New Biography: The Saptarshi Book"
+breadcrumbTitle: "Shyama Khepa Biography"
+description: "Shyama Khepa introduces Saptarshi, the new biography of his life and sadhana written and edited by Dr. Sujit Kar, published in Mumbai for Bengali readers."
+metaDescription: "Shyama Khepa introduces Saptarshi, the new biography of his life and sadhana written and edited by Dr. Sujit Kar, published in Mumbai for Bengali readers."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Saptarshi, Dr. Sujit Kar, biography, book, Mumbai, Shiksha Ratna, Bhabadeb Baba, Tantra initiation, Saptarshi constellation, divine prophecy, Shyama Khepa, Gurubaba Shyama Khepa"
 category: "Guru Stories and Devotee Lives"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-09 19:31:00

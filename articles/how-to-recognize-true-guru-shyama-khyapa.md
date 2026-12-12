@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "How to Recognize a True Guru in the Age of Confusion"
+title: "Shyamakhyapa: How to Recognize a True Sath-Guru"
 breadcrumbTitle: "Recognizing a True Guru"
-description: "How to distinguish between a real guru and a fake one? Guru Baba Shyama Khyapa explains the eight markers of a Sath-Guru and the true meaning of 'Om Tat Sat'."
+description: "Shyamakhyapa explains how to test a guru before diksha and names the eight Sath markers, from pure deeds and speech to pure memory and samadhi."
+metaDescription: "Shyamakhyapa explains how to test a guru before diksha and names the eight Sath markers, from pure deeds and speech to pure memory and samadhi."
 keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Baba Shyama Khyapa, Sath-Guru, True Guru, Om Tat Sat, Guru Purnima, Diksha, Initiation, Rakshas-kal, Spiritual Testing, Bagalamukhi, Vashikaran"
 category: "Guru Stories and Devotee Lives"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
