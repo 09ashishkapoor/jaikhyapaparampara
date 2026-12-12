@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "Pagla Baba's Pilgrimage to Kamakhya: A Journey of Devotion and Blessing"
+title: "Pagla Baba's Farewell: Setting Out on Foot for Kamakhya"
 breadcrumbTitle: "Pagla Baba's Sacred Journey"
-description: "Witness the emotional departure of Pagla Baba as he begins his pilgrimage on foot to Kamakhya, blessed by Gurubaba Shyama Khyapa and the devoted community at Shantikunj."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Pagla Baba, Kamakhya, pilgrimage, Mother Tara, Shantikunj, devotion, sacred journey, Khyapa Parampara, spiritual practice"
+description: "At Shantikunj, devotees and Guru Shyama Khyapa give an emotional send-off as Pagla Baba sets out on foot for Kamakhya during the COVID period."
+metaDescription: "At Shantikunj, devotees and Guru Shyama Khyapa give an emotional send-off as Pagla Baba sets out on foot for Kamakhya during the COVID period."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Pagla Baba, Kamakhya, pilgrimage, Mother Tara, Shantikunj, devotion, sacred journey, Khyapa Parampara, spiritual practice, on foot"
 category: "Guru Stories and Devotee Lives"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-14 10:01:00

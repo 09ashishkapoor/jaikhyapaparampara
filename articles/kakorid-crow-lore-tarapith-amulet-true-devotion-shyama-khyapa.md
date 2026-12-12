@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "God is Pleased with One Who Does Their Own Work: Kakorid, Tarapith, and True Devotion"
-breadcrumbTitle: "Kakorid Tarapith Crow Lore True Devotion"
-description: "Guru Shyama Khyapa explains the secret craft of Kakorid (Crow Lore) practiced near Tarapith, the famous story of the monk, the housewife, and the butcher, and why God is pleased with those who perform their own duty faithfully."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Kakorid, Tarapith, Crow Lore, Amulet, Duty, Karma, Housewife Monk Butcher Story, Spiritual Teaching"
+title: "Kakorid of Tarapith: Crow Lore, Amulets, and True Devotion"
+breadcrumbTitle: "Kakorid of Tarapith"
+description: "Guru Shyama Khyapa explains the crow-based Kakorid craft behind Tarapith amulet sellers and the monk, the housewife and the butcher story of duty."
+metaDescription: "Guru Shyama Khyapa explains the crow-based Kakorid craft behind Tarapith amulet sellers and the monk, the housewife and the butcher story of duty."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Kakorid, Tarapith, Crow Lore, Amulet, Duty, Karma, Housewife Monk Butcher Story, Spiritual Teaching, tabiz"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-17 06:59:00

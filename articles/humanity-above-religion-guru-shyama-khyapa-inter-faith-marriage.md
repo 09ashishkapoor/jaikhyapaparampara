@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "Humanity Above Religion: Guru Shyama Khyapa on Inter-Faith Marriage and Social Norms"
+title: "Guru Shyama Khyapa on Inter-Faith Marriage and Social Norms"
 breadcrumbTitle: "Humanity Above Religious Norms"
-description: "Guru Shyama Khyapa explains why he arranged a Hindu girl's marriage to a Christian man, revealing that humanity and compassion transcend religious boundaries and social conventions."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Shyama Khyapa, Inter-religious Marriage, Humanity, Religion, Lineage, Kultayg, Social Norms, Compassion"
+description: "Why Guru Shyama Khyapa arranged a Hindu Punjabi woman's marriage to a Christian man, and why he says compassion outranks lineage and social norms."
+metaDescription: "Why Guru Shyama Khyapa arranged a Hindu Punjabi woman's marriage to a Christian man, and why he says compassion outranks lineage and social norms."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Shyama Khyapa, Inter-religious Marriage, Humanity, Religion, Lineage, Kultayg, Social Norms, Compassion, Punjabi, Christian"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-15 11:36:00

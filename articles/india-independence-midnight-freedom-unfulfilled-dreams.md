@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "India's Independence at Midnight: Was It Truly Freedom? Guru's Commentary on 74 Years of Unfulfilled Dreams"
+title: "India's Independence at Midnight: Was It Truly Freedom?"
 breadcrumbTitle: "India Independence Freedom"
-description: "Guru Shyama Khyapa reflects on India's 74th Independence Day, questioning whether the midnight declaration of freedom was truly independence and discussing the unfulfilled dreams of martyrs and the need for a spiritual awakening of conscience."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Independence Day, freedom, India, martyrs, Hindutva"
+description: "Guru Shyama Khyapa questions India's midnight independence, recalls its forgotten martyrs and Netaji, and calls for a social awakening of conscience."
+metaDescription: "Guru Shyama Khyapa questions India's midnight independence, recalls its forgotten martyrs and Netaji, and calls for a social awakening of conscience."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Independence Day, freedom, India, martyrs, Hindutva, Netaji Subhash Chandra Bose"
 category: "Discourses, Questions & Practical Life"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-16 11:00:00

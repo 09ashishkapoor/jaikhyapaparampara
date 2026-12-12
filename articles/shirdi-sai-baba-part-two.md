@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "Shirdi Sai Baba Part Two"
+title: "Shirdi Sai Baba Part Two: Sabka Malik Ek and Sufism"
 breadcrumbTitle: "Shirdi Sai Baba Part 2"
-description: "Gurubaba Shyama Khyapa discusses Shirdi Sai Baba, his connection to Dattatreya, the profound spiritual relationship between Sai Baba and Sri Ramakrishna, and the unity of all religions."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Shyama Khyapa, Sai Baba, Shirdi, Dattatreya, Ramakrishna, Spiritual Teachings, Khyapa Parampara"
+description: "Guru Shyama Khyapa on Shirdi Sai Baba's unknown origins, 'Sabka Malik Ek', his status as a Dattatreya incarnation, and his use of Sufism for Muslims."
+metaDescription: "Guru Shyama Khyapa on Shirdi Sai Baba's unknown origins, 'Sabka Malik Ek', his status as a Dattatreya incarnation, and his use of Sufism for Muslims."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Shyama Khyapa, Sai Baba, Shirdi, Dattatreya, Ramakrishna, Spiritual Teachings, Khyapa Parampara, Sabka Malik Ek, Sufism"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-17 00:02:00

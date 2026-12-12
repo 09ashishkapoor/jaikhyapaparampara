@@ -1,15 +1,15 @@
 ---
 layout: article
-title: "Science and Prophecy: Geologist Sujib Sir and Guru Shyama Khyapa on Future Disasters"
+title: "Future Disasters: Guru Shyama Khyapa and Geologist Sujib"
 breadcrumbTitle: "Future Disasters and Prophecies"
-description: "A geologist and Guru Shyama Khyapa discuss the scientific and spiritual signs of impending natural disasters, including cyclones, earthquakes, and the end of Kali Yuga."
+description: "Guru Shyama Khyapa and geologist Sujib Sir discuss cyclones, earthquakes, Kolkata's hollow ground and the signs that the Kali Yuga is ending."
 keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Geologist Sujib Sir, Future Predictions, Natural Disasters, Cyclones, Earthquakes, Global Warming, Kolkata Disaster, Himalayas, Kali Yuga End, Environmental Crisis"
 category: "Prophecy and World Events"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-15 10:09:00
 readingTime: 7
 contentNotice: "disaster"
-metaDescription: "A science-and-spirituality conversation on future disasters, prophecy, geology, and devotional interpretation."
+metaDescription: "Guru Shyama Khyapa and geologist Sujib Sir discuss cyclones, earthquakes, Kolkata's hollow ground and the signs that the Kali Yuga is ending."
 inBrief: "This article brings together geologist Sujib Sir and Guru Shyama Khyapa in a conversation about future disasters, prophecy, science, and spiritual interpretation."
 keyPoints:
   - "Explores where scientific observation and devotional prophecy are discussed together."

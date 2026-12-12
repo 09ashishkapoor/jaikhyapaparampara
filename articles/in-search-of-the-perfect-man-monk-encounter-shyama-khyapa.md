@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "In Search of the Perfect Man: A Monk's Encounter with Gurudev"
+title: "A Monk from Benares on Past Lives and Guru Shyama Khyapa"
 breadcrumbTitle: "A Monk's Encounter with Gurudev"
-description: "A visiting monk from Benares shares his profound spiritual experiences, discusses soul connections across lifetimes, and delves into Lord Shiva's true spiritual nature with Gurudev."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Monk from Benares, Past lives, Soul connections, Spiritual aura, Lord Shiva, Divine intervention"
+description: "A monk from Benares tells Guru Shyama Khyapa why strangers can feel instantly familiar, and the guru explains the soul's memory across lifetimes."
+metaDescription: "A monk from Benares tells Guru Shyama Khyapa why strangers can feel instantly familiar, and the guru explains the soul's memory across lifetimes."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Monk from Benares, Past lives, Soul connections, Spiritual aura, Lord Shiva, Divine intervention, Sanyasi, Harishchandra Ghat"
 category: "Guru Stories and Devotee Lives"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-16 12:07:00

@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "The Power of a Saint - They Don't Know It Themselves! Inner Workings Revealed by Guru Shyama Khyapa"
+title: "Guru Shyama Khyapa on the Hidden Power of Saints"
 breadcrumbTitle: "Power and Mystery of Saints"
-description: "Guru Shyama Khyapa reveals how saints work miracles, their relationship with divine forces, and the mysterious ways in which spiritual power manifests through pure devotion, penance, and divine grace."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Siddhi, Spiritual Power, Saints, Miracles, Divine Grace, Penance, Khyapa Parampara"
+description: "Guru Shyama Khyapa says even he does not fully understand the power behind his rituals, and describes his bond with Indra, Varuna and Hanuman."
+metaDescription: "Guru Shyama Khyapa says even he does not fully understand the power behind his rituals, and describes his bond with Indra, Varuna and Hanuman."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Siddhi, Spiritual Power, Saints, Miracles, Divine Grace, Penance, Khyapa Parampara, Indra, Hanuman"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-09

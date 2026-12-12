@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "Weather Patterns, Monsoon Dynamics, and Climate Disaster Ahead: Dr. Sujit Kar on Atmospheric Systems"
-breadcrumbTitle: "Monsoon and Climate Disaster Analysis"
-description: "Climate specialist Dr. Sujit Kar explains incoming monsoon systems, potential cyclone formation in the Bay of Bengal, and the alarming long-term climate crisis facing coastal India."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Climate Change, Monsoon, Cyclone, Weather Prediction, Environmental Crisis"
+title: "Bengal Monsoon and Cyclone Risk: Dr. Sujit Kar Explains"
+breadcrumbTitle: "Monsoon and Cyclone Risk"
+description: "Climate specialist Dr. Sujit Kar explains the Bay of Bengal weather systems, flood risk in South Bengal, and the coastal climate crisis facing India."
+metaDescription: "Climate specialist Dr. Sujit Kar explains the Bay of Bengal weather systems, flood risk in South Bengal, and the coastal climate crisis facing India."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Climate Change, Monsoon, Cyclone, Weather Prediction, Environmental Crisis, South Bengal, Bay of Bengal"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-15 13:24:00

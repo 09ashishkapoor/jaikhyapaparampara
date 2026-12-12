@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "Observation of Holi and Dolyatra at Shantikunj: The Power of Harinam Sankirtan"
+title: "Holi and Dolyatra at Shantikunj: Harinam Sankirtan"
 breadcrumbTitle: "Holi and Dolyatra at Shantikunj"
-description: "Guru Shyama Khyapa explains the significance of Dol Purnima, the presence of Narayan at the cremation ground, and why Harinam Sankirtan is the ultimate path in Kali Yuga."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Holi, Dol Purnima, Harinam Sankirtan, Kali Yuga, Shantikunj, Salagram Shila"
+description: "At Shantikunj on Dol Purnima, Guru Shyama Khyapa explains the fire rituals, Gita chanting and why Harinam Sankirtan is the path in Kali Yuga."
+metaDescription: "At Shantikunj on Dol Purnima, Guru Shyama Khyapa explains the fire rituals, Gita chanting and why Harinam Sankirtan is the path in Kali Yuga."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Holi, Dol Purnima, Harinam Sankirtan, Kali Yuga, Shantikunj, Salagram Shila, Vrindavan, Narayan"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-16 10:00:00
