@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Kalabhairava Name 61: KarmaSaksine - Meaning and Significance"
+title: "Kalabhairava Name 61: KarmaSaksine, Witness of All Karma"
 breadcrumbTitle: "KarmaSaksine"
-description: "English meaning and spiritual significance of KarmaSaksine, the 61st name of Lord Kalabhairava, the witness of all actions and the guardian of karmic order."
+description: "KarmaSaksine, the 61st name, presents Kalabhairava as the witness of every deed and thought, the guardian of karmic order who calls the seeker to honesty."
+metaDescription: "KarmaSaksine, the 61st name, presents Kalabhairava as the witness of every deed and thought, the guardian of karmic order who calls the seeker to honesty."
 keywords: "KarmaSaksine, Kalabhairava name 61, 108 names of Kalabhairava, Kalabhairava namavali meaning, KarmaSaksine meaning, Kalabhairava devotional, meaning in English, Kalabhairava in English"
 category: "Sacred Texts and Scriptures"
 author: "Kaliputra-Ashish and Kaliputra-Abhi"

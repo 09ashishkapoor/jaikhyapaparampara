@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Kalabhairava Name 74: KabandhanaAvaya - Meaning and Significance"
+title: "Kalabhairava Name 74: KabandhanaAvaya, Cuts Inner Bondage"
 breadcrumbTitle: "KabandhanaAvaya"
-description: "English meaning and spiritual significance of KabandhanaAvaya, the 74th name of Lord Kalabhairava, who removes the inner bondage and obstacles that keep the seeker confined."
+description: "KabandhanaAvaya, the 74th name, praises Kalabhairava as the remover of bondage and obstruction, the fierce grace that cuts ignorance, ego and karma."
+metaDescription: "KabandhanaAvaya, the 74th name, praises Kalabhairava as the remover of bondage and obstruction, the fierce grace that cuts ignorance, ego and karma."
 keywords: "KabandhanaAvaya, Kalabhairava name 74, 108 names of Kalabhairava, Kalabhairava namavali meaning, KabandhanaAvaya meaning, Kalabhairava devotional, meaning in English, Kalabhairava in English"
 category: "Sacred Texts and Scriptures"
 author: "Kaliputra-Ashish and Kaliputra-Abhi"

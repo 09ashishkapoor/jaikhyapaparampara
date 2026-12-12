@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Kalabhairava Name 82: KaraGrihaVimocakaya - Meaning and Significance"
+title: "Kalabhairava Name 82: Liberator from the Prison of Life"
 breadcrumbTitle: "KaraGrihaVimocakaya"
-description: "English meaning and spiritual significance of KaraGrihaVimocakaya, the 82nd name of Lord Kalabhairava, who frees the soul from bondage and the prison of worldly existence."
+description: "KaraGrihaVimocakaya, the 82nd name, praises Kalabhairava as the liberator from the prison of conditioned existence, breaking the soul's karmic bonds."
+metaDescription: "KaraGrihaVimocakaya, the 82nd name, praises Kalabhairava as the liberator from the prison of conditioned existence, breaking the soul's karmic bonds."
 keywords: "KaraGrihaVimocakaya, Kalabhairava name 82, 108 names of Kalabhairava, Kalabhairava namavali meaning, KaraGrihaVimocakaya meaning, Kalabhairava devotional, meaning in English, Kalabhairava in English"
 category: "Sacred Texts and Scriptures"
 author: "Kaliputra-Ashish and Kaliputra-Abhi"

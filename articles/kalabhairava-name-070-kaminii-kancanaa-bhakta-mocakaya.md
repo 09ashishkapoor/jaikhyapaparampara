@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Kalabhairava Name 70: KaminiiKancanaaBhaktaMocakaya - Meaning and Significance"
+title: "Kalabhairava Name 70: Freedom from Lust and Greed"
 breadcrumbTitle: "KaminiiKancanaaBhaktaMocakaya"
-description: "English meaning and spiritual significance of KaminiiKancanaaBhaktaMocakaya, the 70th name of Lord Kalabhairava, who frees devotees from bondage to lust and greed."
+description: "KaminiiKancanaaBhaktaMocakaya, the 70th name, honors Kalabhairava as the liberator of devotees from bondage to lust and greed, freeing the mind from craving."
+metaDescription: "KaminiiKancanaaBhaktaMocakaya, the 70th name, honors Kalabhairava as the liberator of devotees from bondage to lust and greed, freeing the mind from craving."
 keywords: "KaminiiKancanaaBhaktaMocakaya, Kalabhairava name 70, 108 names of Kalabhairava, Kalabhairava namavali meaning, KaminiiKancanaaBhaktaMocakaya meaning, Kalabhairava devotional, meaning in English, Kalabhairava in English"
 category: "Sacred Texts and Scriptures"
 author: "Kaliputra-Ashish and Kaliputra-Abhi"

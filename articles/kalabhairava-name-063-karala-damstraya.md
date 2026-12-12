@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Kalabhairava Name 63: KaralaDamstraya - Meaning and Significance"
+title: "Kalabhairava Name 63: KaralaDamstraya, Fangs That Tear Evil"
 breadcrumbTitle: "KaralaDamstraya"
-description: "English meaning and spiritual significance of KaralaDamstraya, the 63rd name of Lord Kalabhairava, whose fearsome fangs tear through evil, ego, and obstruction."
+description: "KaralaDamstraya, the 63rd name, shows Kalabhairava with dreadful fangs: terror to adharma, refuge for the devotee, and the power that tears away ignorance."
+metaDescription: "KaralaDamstraya, the 63rd name, shows Kalabhairava with dreadful fangs: terror to adharma, refuge for the devotee, and the power that tears away ignorance."
 keywords: "KaralaDamstraya, Kalabhairava name 63, 108 names of Kalabhairava, Kalabhairava namavali meaning, KaralaDamstraya meaning, Kalabhairava devotional, meaning in English, Kalabhairava in English"
 category: "Sacred Texts and Scriptures"
 author: "Kaliputra-Ashish and Kaliputra-Abhi"

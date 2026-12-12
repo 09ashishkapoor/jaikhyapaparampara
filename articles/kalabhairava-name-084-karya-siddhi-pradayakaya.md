@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Kalabhairava Name 84: KaryaSiddhiPradayakaya - Meaning and Significance"
+title: "Kalabhairava Name 84: Success in Worthy Undertakings"
 breadcrumbTitle: "KaryaSiddhiPradayakaya"
-description: "English meaning and spiritual significance of KaryaSiddhiPradayakaya, the 84th name of Lord Kalabhairava, who grants the successful completion of worthy undertakings."
+description: "KaryaSiddhiPradayakaya, the 84th name, honors Kalabhairava as the giver of success in undertakings, bringing sincere effort to completion and clearing the way."
+metaDescription: "KaryaSiddhiPradayakaya, the 84th name, honors Kalabhairava as the giver of success in undertakings, bringing sincere effort to completion and clearing the way."
 keywords: "KaryaSiddhiPradayakaya, Kalabhairava name 84, 108 names of Kalabhairava, Kalabhairava namavali meaning, KaryaSiddhiPradayakaya meaning, Kalabhairava devotional, meaning in English, Kalabhairava in English"
 category: "Sacred Texts and Scriptures"
 author: "Kaliputra-Ashish and Kaliputra-Abhi"

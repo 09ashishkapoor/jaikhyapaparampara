@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Kalabhairava Name 60: KalyanaKrtKaliDhvamsine - Meaning and Significance"
+title: "Kalabhairava Name 60: Doer of Good, Destroyer of Kali's Ills"
 breadcrumbTitle: "KalyanaKrtKaliDhvamsine"
-description: "English meaning and spiritual significance of KalyanaKrtKaliDhvamsine, the 60th name of Lord Kalabhairava, the auspicious benefactor who destroys the disorders of Kali Yuga."
+description: "KalyanaKrtKaliDhvamsine, the 60th name, honors Kalabhairava as the doer of auspicious good who destroys the corruption and decline of the Kali Yuga."
+metaDescription: "KalyanaKrtKaliDhvamsine, the 60th name, honors Kalabhairava as the doer of auspicious good who destroys the corruption and decline of the Kali Yuga."
 keywords: "KalyanaKrtKaliDhvamsine, Kalabhairava name 60, 108 names of Kalabhairava, Kalabhairava namavali meaning, KalyanaKrtKaliDhvamsine meaning, Kalabhairava devotional, meaning in English, Kalabhairava in English"
 category: "Sacred Texts and Scriptures"
 author: "Kaliputra-Ashish and Kaliputra-Abhi"

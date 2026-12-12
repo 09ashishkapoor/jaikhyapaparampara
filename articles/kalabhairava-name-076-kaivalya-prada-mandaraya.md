@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Kalabhairava Name 76: KaivalyaPradaMandaraya - Meaning and Significance"
+title: "Kalabhairava Name 76: Giver of Ultimate Freedom"
 breadcrumbTitle: "KaivalyaPradaMandaraya"
-description: "English meaning and spiritual significance of KaivalyaPradaMandaraya, the 76th name of Lord Kalabhairava, revered as the giver of liberation and the bliss of ultimate freedom."
+description: "KaivalyaPradaMandaraya, the 76th name, reveres Kalabhairava as the giver of kaivalya, final liberation and the quiet bliss of consciousness freed from samsara."
+metaDescription: "KaivalyaPradaMandaraya, the 76th name, reveres Kalabhairava as the giver of kaivalya, final liberation and the quiet bliss of consciousness freed from samsara."
 keywords: "KaivalyaPradaMandaraya, Kalabhairava name 76, 108 names of Kalabhairava, Kalabhairava namavali meaning, KaivalyaPradaMandaraya meaning, Kalabhairava devotional, meaning in English, Kalabhairava in English"
 category: "Sacred Texts and Scriptures"
 author: "Kaliputra-Ashish and Kaliputra-Abhi"

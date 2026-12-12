@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Kalabhairava Name 65: KamaBhedanaya - Meaning and Significance"
+title: "Kalabhairava Name 65: KamaBhedanaya, Piercer of Desire"
 breadcrumbTitle: "KamaBhedanaya"
-description: "English meaning and spiritual significance of KamaBhedanaya, the 65th name of Lord Kalabhairava, who pierces desire and helps the seeker overcome lust and attachment."
+description: "KamaBhedanaya, the 65th name, presents Kalabhairava as the piercer of desire, the grace that cuts lust and craving at the root and frees the mind for devotion."
+metaDescription: "KamaBhedanaya, the 65th name, presents Kalabhairava as the piercer of desire, the grace that cuts lust and craving at the root and frees the mind for devotion."
 keywords: "KamaBhedanaya, Kalabhairava name 65, 108 names of Kalabhairava, Kalabhairava namavali meaning, KamaBhedanaya meaning, Kalabhairava devotional, meaning in English, Kalabhairava in English"
 category: "Sacred Texts and Scriptures"
 author: "Kaliputra-Ashish and Kaliputra-Abhi"

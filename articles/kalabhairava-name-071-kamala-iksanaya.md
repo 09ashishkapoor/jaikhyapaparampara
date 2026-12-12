@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Kalabhairava Name 71: KamalaIksanaya - Meaning and Significance"
+title: "Kalabhairava Name 71: KamalaIksanaya, Eyes Like a Lotus"
 breadcrumbTitle: "KamalaIksanaya"
-description: "English meaning and spiritual significance of KamalaIksanaya, the 71st name of Lord Kalabhairava, whose lotus-like eyes reveal beauty, grace, and compassion."
+description: "KamalaIksanaya, the 71st name, describes Kalabhairava's lotus-like eyes: a gaze of purity, compassion and clear awareness behind his fierce form."
+metaDescription: "KamalaIksanaya, the 71st name, describes Kalabhairava's lotus-like eyes: a gaze of purity, compassion and clear awareness behind his fierce form."
 keywords: "KamalaIksanaya, Kalabhairava name 71, 108 names of Kalabhairava, Kalabhairava namavali meaning, KamalaIksanaya meaning, Kalabhairava devotional, meaning in English, Kalabhairava in English"
 category: "Sacred Texts and Scriptures"
 author: "Kaliputra-Ashish and Kaliputra-Abhi"

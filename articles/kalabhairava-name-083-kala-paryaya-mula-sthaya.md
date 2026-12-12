@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Kalabhairava Name 83: KalaParyayaMulaSthaya - Meaning and Significance"
+title: "Kalabhairava Name 83: Root of the Cycles of Time"
 breadcrumbTitle: "KalaParyayaMulaSthaya"
-description: "English meaning and spiritual significance of KalaParyayaMulaSthaya, the 83rd name of Lord Kalabhairava, the abiding source behind the cycles and transformations of time."
+description: "KalaParyayaMulaSthaya, the 83rd name, reveals Kalabhairava as the root behind time's cycles, the changeless source abiding beneath all transformation."
+metaDescription: "KalaParyayaMulaSthaya, the 83rd name, reveals Kalabhairava as the root behind time's cycles, the changeless source abiding beneath all transformation."
 keywords: "KalaParyayaMulaSthaya, Kalabhairava name 83, 108 names of Kalabhairava, Kalabhairava namavali meaning, KalaParyayaMulaSthaya meaning, Kalabhairava devotional, meaning in English, Kalabhairava in English"
 category: "Sacred Texts and Scriptures"
 author: "Kaliputra-Ashish and Kaliputra-Abhi"

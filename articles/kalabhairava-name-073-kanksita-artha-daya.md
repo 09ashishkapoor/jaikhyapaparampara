@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Kalabhairava Name 73: KanksitaArthaDaya - Meaning and Significance"
+title: "Kalabhairava Name 73: KanksitaArthaDaya, Grants Sought Aims"
 breadcrumbTitle: "KanksitaArthaDaya"
-description: "English meaning and spiritual significance of KanksitaArthaDaya, the 73rd name of Lord Kalabhairava, who grants the sincerely sought aims and blessings of his devotees."
+description: "KanksitaArthaDaya, the 73rd name, honors Kalabhairava as the giver of sincerely sought aims, granting what is truly needed: protection, clarity or strength."
+metaDescription: "KanksitaArthaDaya, the 73rd name, honors Kalabhairava as the giver of sincerely sought aims, granting what is truly needed: protection, clarity or strength."
 keywords: "KanksitaArthaDaya, Kalabhairava name 73, 108 names of Kalabhairava, Kalabhairava namavali meaning, KanksitaArthaDaya meaning, Kalabhairava devotional, meaning in English, Kalabhairava in English"
 category: "Sacred Texts and Scriptures"
 author: "Kaliputra-Ashish and Kaliputra-Abhi"

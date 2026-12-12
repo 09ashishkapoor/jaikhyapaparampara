@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Kalabhairava Name 78: KriyaIcchaJnanaSaktiPradiipakaAnalaLocanaya - Meaning and Significance"
+title: "Kalabhairava Name 78: Fiery Eyes of Three Divine Powers"
 breadcrumbTitle: "KriyaIcchaJnanaSaktiPradiipakaAnalaLocanaya"
-description: "English meaning and spiritual significance of KriyaIcchaJnanaSaktiPradiipakaAnalaLocanaya, the 78th name of Lord Kalabhairava, whose fiery eyes illumine action, will, and knowledge."
+description: "KriyaIcchaJnanaSaktiPradiipakaAnalaLocanaya, the 78th name, praises fiery eyes that illumine the powers of will, knowledge and action, uniting all three."
+metaDescription: "KriyaIcchaJnanaSaktiPradiipakaAnalaLocanaya, the 78th name, praises fiery eyes that illumine the powers of will, knowledge and action, uniting all three."
 keywords: "KriyaIcchaJnanaSaktiPradiipakaAnalaLocanaya, Kalabhairava name 78, 108 names of Kalabhairava, Kalabhairava namavali meaning, KriyaIcchaJnanaSaktiPradiipakaAnalaLocanaya meaning, Kalabhairava devotional, meaning in English, Kalabhairava in English"
 category: "Sacred Texts and Scriptures"
 author: "Kaliputra-Ashish and Kaliputra-Abhi"

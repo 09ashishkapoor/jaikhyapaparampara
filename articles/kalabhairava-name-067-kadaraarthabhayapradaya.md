@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Kalabhairava Name 67: Kadaraartha'Bhayapradaya - Meaning and Significance"
+title: "Kalabhairava Name 67: Giver of Fearlessness in Danger"
 breadcrumbTitle: "Kadaraartha'Bhayapradaya"
-description: "English meaning and spiritual significance of Kadaraartha'Bhayapradaya, the 67th name of Lord Kalabhairava, the giver of fearlessness in danger, hardship, and anxiety."
+description: "Kadaraartha'Bhayapradaya, the 67th name, invokes Kalabhairava as the giver of fearlessness in danger and hardship, the refuge who steadies the heart in peril."
+metaDescription: "Kadaraartha'Bhayapradaya, the 67th name, invokes Kalabhairava as the giver of fearlessness in danger and hardship, the refuge who steadies the heart in peril."
 keywords: "Kadaraartha'Bhayapradaya, Kalabhairava name 67, 108 names of Kalabhairava, Kalabhairava namavali meaning, Kadaraartha'Bhayapradaya meaning, Kalabhairava devotional, meaning in English, Kalabhairava in English"
 category: "Sacred Texts and Scriptures"
 author: "Kaliputra-Ashish and Kaliputra-Abhi"
