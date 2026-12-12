@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "The Rigors of True Tantra: Guru Shyama Khyapa on Sadhana, Gurus, and Resisting Temptation"
+title: "True Tantra: Guru Shyama Khyapa on Sadhana and Temptation"
 breadcrumbTitle: "True Tantra Rigors"
-description: "Guru Shyama Khyapa explains the demanding path of genuine Tantric practice, the scarcity of true Gurus, the immense temptations faced by practitioners, and his personal journey guided by Baba Bama-Deb and the recognition of Jagannath Dev."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Tantra, Tantric practice, Sadhana, Guru, Baba Bama-Deb, Jagannath Dev, Rajpur cremation ground, temptation, spiritual discipline, Siddhi, Kali Yuga, Tarapith, Kamakhya, Benares, Chinnamasta puja, Basudeb Jagannath"
+description: "Guru Shyama Khyapa explains why genuine Tantric sadhana is hard, how few true Gurus remain, and how temptation and misconduct destroy a practitioner's progress."
+metaDescription: "Guru Shyama Khyapa explains why genuine Tantric sadhana is hard, how few true Gurus remain, and how temptation and misconduct destroy a practitioner's progress."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Tantra, Tantric practice, Sadhana, Guru, Baba Bama-Deb, Jagannath Dev, Rajpur cremation ground, temptation, spiritual discipline, Siddhi, Kali Yuga, Tarapith, Kamakhya, Benares, Chinnamasta puja, Basudeb Jagannath, Bankim Bhattacharya, Six Internal Enemies"
 category: "Guru Stories and Devotee Lives"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-09

@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "The Sacred Path of Initiation: Guru Shyama Khyapa and the New Generation"
+title: "Diksha: Guru Shyama Khyapa and the Educated Youth"
 breadcrumbTitle: "Initiation and the New Generation"
-description: "Guru Shyama Khyapa discusses the significance of Diksha (initiation), the awakening of spiritual energy, and why highly educated youth are turning towards the Divine Mother."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Shyama Khyapa, Diksha, Initiation, Shantikunj, Tara Maa, Spiritual Awakening, Youth Spirituality, Khyapa Parampara"
+description: "Guru Shyama Khyapa explains Diksha: how he initiates after Maa's permission, what the ritual involves, and why educated young women turn to the Divine Mother."
+metaDescription: "Guru Shyama Khyapa explains Diksha: how he initiates after Maa's permission, what the ritual involves, and why educated young women turn to the Divine Mother."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Shyama Khyapa, Diksha, Initiation, Shantikunj, Tara Maa, Spiritual Awakening, Youth Spirituality, Khyapa Parampara, Haritaki"
 category: "Guru Stories and Devotee Lives"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-09

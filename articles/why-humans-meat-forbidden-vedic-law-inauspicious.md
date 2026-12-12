@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "Why Humans Should Not Eat Meat: Vedic Prohibitions and the Consequences of Inauspicious Food at Sacred Ceremonies"
+title: "Why Meat Is Forbidden in Vedic Law: Guru Shyama Khyapa"
 breadcrumbTitle: "Meat Prohibition Vedic"
-description: "Guru Shyama Khyapa teaches why meat consumption is forbidden according to Vedic law, explaining that meat is the food of demons and linking its consumption to family discord and marriage breakdown in modern times."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, meat prohibition, vegetarian, Vedic law, inauspicious"
+description: "Guru Shyama Khyapa explains why Vedic law forbids meat as the food of demons, linking it at weddings to negative energies, divorce, and family discord."
+metaDescription: "Guru Shyama Khyapa explains why Vedic law forbids meat as the food of demons, linking it at weddings to negative energies, divorce, and family discord."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, meat prohibition, vegetarian, Vedic law, inauspicious, Food of Demons, Amangolik"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-16 10:59:00

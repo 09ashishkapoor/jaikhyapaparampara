@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "The Path of Japa: Achieving Spiritual Perfection Through Disciplined Chanting"
+title: "Japa Siddhi: Guru Shyama Khyapa on Timing and Discipline"
 breadcrumbTitle: "Achieving Perfection Through Japa"
-description: "Guru Shyama Khyapa explains the rigorous discipline required for Japa (mantra chanting), the importance of precise timing (Khon), and the spiritual insights of Gopinath Kaviraj on attaining Siddhi."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Japa, Siddhi, Mantra, Gopinath Kaviraj, Initiation, Spiritual Discipline"
+description: "Guru Shyama Khyapa explains why Japa needs a fixed hour, silent repetition, and strict discipline, citing Gopinath Kaviraj's rules for attaining Siddhi."
+metaDescription: "Guru Shyama Khyapa explains why Japa needs a fixed hour, silent repetition, and strict discipline, citing Gopinath Kaviraj's rules for attaining Siddhi."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Japa, Siddhi, Mantra, Gopinath Kaviraj, Initiation, Spiritual Discipline, Khon, Ajapa"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-16 21:14:00

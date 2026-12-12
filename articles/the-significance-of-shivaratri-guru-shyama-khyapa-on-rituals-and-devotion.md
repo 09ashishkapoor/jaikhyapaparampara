@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "The Significance of Shivaratri: Guru Shyama Khyapa on Rituals and Devotion"
+title: "Shivaratri Rituals: Guru Shyama Khyapa on the Four Prahars"
 breadcrumbTitle: "Shivaratri Significance"
-description: "Guru Shyama Khyapa explains the true meaning of Shivaratri, the four prahars of worship, the scientific symbolism behind Mahadev's appearance, and the traditional rules for this sacred vow."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Shivaratri, Mahadev, Tantra, Shiva Puja, Spiritual Vows, Hindu Traditions, Guru Shyama Khyapa"
+description: "Guru Shyama Khyapa explains Shivaratri as a vow for women, the four prahars of worship, the foods offered, and the meaning behind Mahadev's form and ash."
+metaDescription: "Guru Shyama Khyapa explains Shivaratri as a vow for women, the four prahars of worship, the foods offered, and the meaning behind Mahadev's form and ash."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Shivaratri, Mahadev, Tantra, Shiva Puja, Spiritual Vows, Hindu Traditions, Guru Shyama Khyapa, Four Prahars, Ishan"
 category: "Guru Stories and Devotee Lives"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-09

@@ -1,15 +1,15 @@
 ---
 layout: article
-title: "The Sinking Peaks: Gurudev on Rudraprayag, Ancient Weapons, Brihaspati, and the Coming Cataclysm"
+title: "Kailash Sinking and the Coming Cataclysm: Gurudev's Warning"
 breadcrumbTitle: "Kailash & The Cataclysm"
-description: "Gurubaba Shyama Khyapa reveals the spiritual significance of Rudraprayag and the mythology of Daksha Yagna, discusses hidden Mahabharata artifacts including Karna's armor at Konark Temple, and delivers a prophetic warning about a massive impending earthquake as Kailash sinks, water levels rise, and the Kalki Avatar emerges. Learn about Brihaspati, Shukracharya, the seven immortals, and the critical six years ahead."
-keywords: "Guru Deva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Rudraprayag, Shiva, Sati, Daksha Yagna, Karna Armor, Konark Temple, Brihaspati, Shukracharya, Kalki Avatar, Bhavishya Malika, Kailash Sinking, Earthquake Prophecy, Chiranjivis, Ashwatthama, Vibhishana, Jagannath, Kirat Deity"
+description: "Gurubaba Shyama Khyapa links Rudraprayag, Daksha Yagna, hidden Mahabharata relics, and a prophecy that Kailash is sinking and a massive earthquake may come."
+keywords: "Guru Deva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Rudraprayag, Shiva, Sati, Daksha Yagna, Karna Armor, Konark Temple, Brihaspati, Shukracharya, Kalki Avatar, Bhavishya Malika, Kailash Sinking, Earthquake Prophecy, Chiranjivis, Ashwatthama, Vibhishana, Jagannath, Kirat Deity, Badrinath, Tandava"
 category: "Guru Stories and Devotee Lives"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-06
 readingTime: 32
 contentNotice: "disaster"
-metaDescription: "Rudraprayag teaching on ancient weapons, Kailash sinking, earthquake prophecy, Kalki Avatar, and cataclysm."
+metaDescription: "Gurubaba Shyama Khyapa links Rudraprayag, Daksha Yagna, hidden Mahabharata relics, and a prophecy that Kailash is sinking and a massive earthquake may come."
 inBrief: "This article connects Rudraprayag, Daksha Yagna, hidden Mahabharata artifacts, Kailash sinking, earthquake prophecy, and Kalki Avatar themes."
 keyPoints:
   - "Blends sacred geography, mythology, and prophetic disaster language."

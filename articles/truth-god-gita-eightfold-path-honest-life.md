@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "Truth is God: The Gita's Message on Honesty and the Eightfold Path by Guru Shyama Khyapa"
+title: "Truth is God: Guru Shyama Khyapa on the Eightfold Path"
 breadcrumbTitle: "Truth God Gita Eightfold"
-description: "Guru Shyama Khyapa teaches that truth and God are inseparable, explaining how deception prevents spiritual progress and sharing the wisdom of Buddha's Eightfold Path for living an honest, virtuous life."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Gita truth, eightfold path, Buddha teaching, honesty, spiritual wisdom"
+description: "Guru Shyama Khyapa teaches that truth and God are inseparable, warns that deceit blocks progress, and explains Buddha's Eightfold Path for honest living."
+metaDescription: "Guru Shyama Khyapa teaches that truth and God are inseparable, warns that deceit blocks progress, and explains Buddha's Eightfold Path for honest living."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Gita truth, eightfold path, Buddha teaching, honesty, spiritual wisdom, Ashtamarga, Om Tat Sat"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-16 10:48:00

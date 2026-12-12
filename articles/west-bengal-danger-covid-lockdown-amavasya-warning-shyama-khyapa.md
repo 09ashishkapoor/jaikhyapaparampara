@@ -1,15 +1,15 @@
 ---
 layout: article
-title: "The Fate of West Bengal is in Danger: COVID Lockdown and Amavasya Warnings from Guru Shyama Khyapa"
-breadcrumbTitle: "West Bengal Danger and COVID Lockdown"
-description: "Guru Shyama Khyapa announces a COVID lockdown at Shanti Kunj due to rising cases, explains why Amavasya is dangerous for crematorium visits, and warns about negative energies."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Shyama Khyapa, West Bengal, COVID Lockdown, Amavasya, Crematorium, Negative Energy, Shashan, Khyapa Parampara"
+title: "West Bengal in Danger: COVID Lockdown and Amavasya Warnings"
+breadcrumbTitle: "West Bengal COVID Warning"
+description: "Guru Shyama Khyapa closes Shanti Kunj in a COVID lockdown, forbids crematorium visits on Amavasya, and warns of negative energies and West Bengal's plight."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Shyama Khyapa, West Bengal, COVID Lockdown, Amavasya, Crematorium, Negative Energy, Shashan, Khyapa Parampara, Pratipada, Solar Energy"
 category: "Prophecy and World Events"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-15 10:31:00
 readingTime: 6
 contentNotice: "health-disaster"
-metaDescription: "Spiritual warning on West Bengal, COVID lockdown fears, Amavasya, and responsible health and safety context."
+metaDescription: "Guru Shyama Khyapa closes Shanti Kunj in a COVID lockdown, forbids crematorium visits on Amavasya, and warns of negative energies and West Bengal's plight."
 inBrief: "This article presents Guru Shyama Khyapa's warning about West Bengal, COVID lockdown concerns, Amavasya timing, and spiritual responsibility during crisis."
 keyPoints:
   - "Combines pandemic fears, regional concern, and devotional timing around Amavasya."
