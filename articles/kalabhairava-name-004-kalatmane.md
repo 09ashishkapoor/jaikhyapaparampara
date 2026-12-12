@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Kalabhairava Name 4: Kalatmane - Meaning and Significance"
+title: "Kalabhairava Name 4: Kalatmane, the Soul of Time"
 breadcrumbTitle: "Kalatmane"
-description: "English meaning and spiritual significance of Kalatmane, the 4th name of Lord Kalabhairava: the soul of time and the inner essence moving through all existence."
+description: "Kalatmane means the soul of time: Bhairava is not a distant ruler outside the passing moments but the consciousness animating emergence, duration and decay."
+metaDescription: "Kalatmane means the soul of time: Bhairava is not a distant ruler outside the passing moments but the consciousness animating emergence, duration and decay."
 keywords: "Kalatmane, Kalabhairava name 4, 108 names of Kalabhairava, Kalabhairava namavali meaning, Kalatmane meaning, Kalabhairava devotional, meaning in English, Kalabhairava in English"
 category: "Sacred Texts and Scriptures"
 author: "Kaliputra-Ashish and Kaliputra-Abhi"

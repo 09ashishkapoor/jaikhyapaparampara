@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Kalabhairava Name 31: KonaRekhasthaBhadrasthaPradesaBinduPithakaya - Meaning and Significance"
+title: "Kalabhairava Name 31: Seated in the Yantra's Bindu"
 breadcrumbTitle: "KonaRekhasthaBhadrasthaPradesaBinduPithakaya"
-description: "English meaning and spiritual significance of KonaRekhasthaBhadrasthaPradesaBinduPithakaya, the 31st name of Lord Kalabhairava: whose sacred seat rests in the subtle bindu of auspicious divine geometry."
+description: "KonaRekhasthaBhadrasthaPradesaBinduPithakaya places Bhairava's seat at the bindu where yantra lines meet, the exact still centre of consecrated sacred space."
+metaDescription: "KonaRekhasthaBhadrasthaPradesaBinduPithakaya places Bhairava's seat at the bindu where yantra lines meet, the exact still centre of consecrated sacred space."
 keywords: "KonaRekhasthaBhadrasthaPradesaBinduPithakaya, Kalabhairava name 31, 108 names of Kalabhairava, Kalabhairava namavali meaning, KonaRekhasthaBhadrasthaPradesaBinduPithakaya meaning, Kalabhairava devotional, meaning in English, Kalabhairava in English"
 category: "Sacred Texts and Scriptures"
 author: "Kaliputra-Ashish and Kaliputra-Abhi"

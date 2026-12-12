@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Kalabhairava Name 3: KalaDandaDhrite - Meaning and Significance"
+title: "Kalabhairava Name 3: KalaDandaDhrite, Bearer of Time's Rod"
 breadcrumbTitle: "KalaDandaDhrite"
-description: "English meaning and spiritual significance of KalaDandaDhrite, the 3rd name of Lord Kalabhairava: bearer of the rod of time, discipline, and divine judgment."
+description: "KalaDandaDhrite names Bhairava as bearer of the rod of time: the staff by which karma ripens, judgement stays exact and discipline becomes a form of grace."
+metaDescription: "KalaDandaDhrite names Bhairava as bearer of the rod of time: the staff by which karma ripens, judgement stays exact and discipline becomes a form of grace."
 keywords: "KalaDandaDhrite, Kalabhairava name 3, 108 names of Kalabhairava, Kalabhairava namavali meaning, KalaDandaDhrite meaning, Kalabhairava devotional, meaning in English, Kalabhairava in English"
 category: "Sacred Texts and Scriptures"
 author: "Kaliputra-Ashish and Kaliputra-Abhi"

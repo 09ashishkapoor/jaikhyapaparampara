@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Kalabhairava Name 55: KalaKanthaRavaNandine - Meaning and Significance"
+title: "Kalabhairava Name 55: KalaKanthaRavaNandine, Joy in Birdsong"
 breadcrumbTitle: "KalaKanthaRavaNandine"
-description: "English meaning and spiritual significance of KalaKanthaRavaNandine, the 55th name of Lord Kalabhairava, who delights in the sweet cry of the dark-throated bird and the harmony within creation."
+description: "KalaKanthaRavaNandine means one who rejoices in the sweet call of the dark-throated bird, delighting in the subtle melody and sacred sound in creation."
+metaDescription: "KalaKanthaRavaNandine means one who rejoices in the sweet call of the dark-throated bird, delighting in the subtle melody and sacred sound in creation."
 keywords: "KalaKanthaRavaNandine, Kalabhairava name 55, 108 names of Kalabhairava, Kalabhairava namavali meaning, KalaKanthaRavaNandine meaning, Kalabhairava devotional, meaning in English, Kalabhairava in English"
 category: "Sacred Texts and Scriptures"
 author: "Kaliputra-Ashish and Kaliputra-Abhi"

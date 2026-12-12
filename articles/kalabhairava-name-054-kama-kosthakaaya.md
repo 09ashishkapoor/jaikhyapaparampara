@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Kalabhairava Name 54: KamaKosthakaaya - Meaning and Significance"
+title: "Kalabhairava Name 54: KamaKosthakaaya, Womb of Desire"
 breadcrumbTitle: "KamaKosthakaaya"
-description: "English meaning and spiritual significance of KamaKosthakaaya, the 54th name of Lord Kalabhairava, revered as the indwelling source of desire and the granter of worthy wishes."
+description: "KamaKosthakaaya means dweller in the womb of desire: Bhairava abides at the hidden origin of longing and grants wishes that serve the seeker's real good."
+metaDescription: "KamaKosthakaaya means dweller in the womb of desire: Bhairava abides at the hidden origin of longing and grants wishes that serve the seeker's real good."
 keywords: "KamaKosthakaaya, Kalabhairava name 54, 108 names of Kalabhairava, Kalabhairava namavali meaning, KamaKosthakaaya meaning, Kalabhairava devotional, meaning in English, Kalabhairava in English"
 category: "Sacred Texts and Scriptures"
 author: "Kaliputra-Ashish and Kaliputra-Abhi"

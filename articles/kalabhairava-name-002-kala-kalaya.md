@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Kalabhairava Name 2: KalaKalaya - Meaning and Significance"
+title: "Kalabhairava Name 2: KalaKalaya, Beyond Time and Death"
 breadcrumbTitle: "KalaKalaya"
-description: "English meaning and spiritual significance of KalaKalaya, the 2nd name of Lord Kalabhairava: the Lord who stands beyond time, death, and destruction."
+description: "KalaKalaya means the Kala of Kala: even time, death and dissolution must yield to Bhairava, who stands beyond the ending that governs every embodied life."
+metaDescription: "KalaKalaya means the Kala of Kala: even time, death and dissolution must yield to Bhairava, who stands beyond the ending that governs every embodied life."
 keywords: "KalaKalaya, Kalabhairava name 2, 108 names of Kalabhairava, Kalabhairava namavali meaning, KalaKalaya meaning, Kalabhairava devotional, meaning in English, Kalabhairava in English"
 category: "Sacred Texts and Scriptures"
 author: "Kaliputra-Ashish and Kaliputra-Abhi"

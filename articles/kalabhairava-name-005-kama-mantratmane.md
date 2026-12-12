@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Kalabhairava Name 5: KamaMantratmane - Meaning and Significance"
+title: "Kalabhairava Name 5: KamaMantratmane, Kama Mantra Essence"
 breadcrumbTitle: "KamaMantratmane"
-description: "English meaning and spiritual significance of KamaMantratmane, the 5th name of Lord Kalabhairava: embodiment of the kama mantra and the divine force of creative will."
+description: "KamaMantratmane joins desire, mantra and atman: Bhairava is the living essence of the kama mantra, the primal urge by which the unmanifest becomes manifest."
+metaDescription: "KamaMantratmane joins desire, mantra and atman: Bhairava is the living essence of the kama mantra, the primal urge by which the unmanifest becomes manifest."
 keywords: "KamaMantratmane, Kalabhairava name 5, 108 names of Kalabhairava, Kalabhairava namavali meaning, KamaMantratmane meaning, Kalabhairava devotional, meaning in English, Kalabhairava in English"
 category: "Sacred Texts and Scriptures"
 author: "Kaliputra-Ashish and Kaliputra-Abhi"

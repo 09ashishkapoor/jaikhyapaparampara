@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Kalabhairava Name 50: KanthadyaAkhilaDesaAhiBhusanaAdhyaya - Meaning and Significance"
+title: "Kalabhairava Name 50: All Directions as His Ornament"
 breadcrumbTitle: "KanthadyaAkhilaDesaAhiBhusanaAdhyaya"
-description: "English meaning and spiritual significance of KanthadyaAkhilaDesaAhiBhusanaAdhyaya, the 50th name of Lord Kalabhairava, whose very adornment is the vast expanse of space and direction."
+description: "KanthadyaAkhilaDesaAhiBhusanaAdhyaya means that from the throat upward the whole expanse of space and every direction becomes Bhairava's own ornament."
+metaDescription: "KanthadyaAkhilaDesaAhiBhusanaAdhyaya means that from the throat upward the whole expanse of space and every direction becomes Bhairava's own ornament."
 keywords: "KanthadyaAkhilaDesaAhiBhusanaAdhyaya, Kalabhairava name 50, 108 names of Kalabhairava, Kalabhairava namavali meaning, KanthadyaAkhilaDesaAhiBhusanaAdhyaya meaning, Kalabhairava devotional, meaning in English, Kalabhairava in English"
 category: "Sacred Texts and Scriptures"
 author: "Kaliputra-Ashish and Kaliputra-Abhi"

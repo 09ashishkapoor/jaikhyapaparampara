@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Kalabhairava Name 1: KalaBhairavaDevaya - Meaning and Significance"
+title: "Kalabhairava Name 1: KalaBhairavaDevaya, Lord of Time"
 breadcrumbTitle: "KalaBhairavaDevaya"
-description: "English meaning and spiritual significance of KalaBhairavaDevaya, the 1st name of Lord Kalabhairava: the divine Lord who rules time and stands beyond it."
+description: "A complete salutation to Shiva as Kala Bhairava: devaya makes the Lord of time also the personal deity who receives reverence, worship and surrender."
+metaDescription: "A complete salutation to Shiva as Kala Bhairava: devaya makes the Lord of time also the personal deity who receives reverence, worship and surrender."
 keywords: "KalaBhairavaDevaya, Kalabhairava name 1, 108 names of Kalabhairava, Kalabhairava namavali meaning, KalaBhairavaDevaya meaning, Kalabhairava devotional, meaning in English, Kalabhairava in English"
 category: "Sacred Texts and Scriptures"
 author: "Kaliputra-Ashish and Kaliputra-Abhi"

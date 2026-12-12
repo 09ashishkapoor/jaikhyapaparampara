@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Kalabhairava Name 7: KarunaVaridhaye - Meaning and Significance"
+title: "Kalabhairava Name 7: KarunaVaridhaye, Ocean of Compassion"
 breadcrumbTitle: "KarunaVaridhaye"
-description: "English meaning and spiritual significance of KarunaVaridhaye, the 7th name of Lord Kalabhairava: the boundless ocean of compassion."
+description: "KarunaVaridhaye means an ocean of compassion: beneath Bhairava's fierce form lies boundless mercy, the grace that cuts through delusion and holds the seeker."
+metaDescription: "KarunaVaridhaye means an ocean of compassion: beneath Bhairava's fierce form lies boundless mercy, the grace that cuts through delusion and holds the seeker."
 keywords: "KarunaVaridhaye, Kalabhairava name 7, 108 names of Kalabhairava, Kalabhairava namavali meaning, KarunaVaridhaye meaning, Kalabhairava devotional, meaning in English, Kalabhairava in English"
 category: "Sacred Texts and Scriptures"
 author: "Kaliputra-Ashish and Kaliputra-Abhi"

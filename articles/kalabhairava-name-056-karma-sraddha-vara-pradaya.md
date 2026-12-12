@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Kalabhairava Name 56: KarmaSraddhaVaraPradaya - Meaning and Significance"
+title: "Kalabhairava Name 56: KarmaSraddhaVaraPradaya, Boon of Faith"
 breadcrumbTitle: "KarmaSraddhaVaraPradaya"
-description: "English meaning and spiritual significance of KarmaSraddhaVaraPradaya, the 56th name of Lord Kalabhairava, bestower of steadfast faith in righteous action and disciplined effort."
+description: "KarmaSraddhaVaraPradaya means giver of the boon of faith in action: Bhairava steadies right effort, so duty and sadhana are carried with conviction, not doubt."
+metaDescription: "KarmaSraddhaVaraPradaya means giver of the boon of faith in action: Bhairava steadies right effort, so duty and sadhana are carried with conviction, not doubt."
 keywords: "KarmaSraddhaVaraPradaya, Kalabhairava name 56, 108 names of Kalabhairava, Kalabhairava namavali meaning, KarmaSraddhaVaraPradaya meaning, Kalabhairava devotional, meaning in English, Kalabhairava in English"
 category: "Sacred Texts and Scriptures"
 author: "Kaliputra-Ashish and Kaliputra-Abhi"
