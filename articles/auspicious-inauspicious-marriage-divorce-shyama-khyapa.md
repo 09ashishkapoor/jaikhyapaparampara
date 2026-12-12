@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Auspicious vs. Inauspicious: Guru Shyama Khyapa on Marriage, Divorce, and Sacred Traditions"
-breadcrumbTitle: "Auspicious vs Inauspicious Marriage"
-description: "Guru Shyama Khyapa explains the connection between mixing auspicious and inauspicious elements in marriage ceremonies, the rising divorce rates, and the decline of traditional values in modern society."
+title: "Marriage and Divorce: Shyama Khyapa on Sacred Rites"
+breadcrumbTitle: "Marriage, Meat and Divorce"
+description: "Guru Shyama Khyapa ties rising divorces, some within days of the wedding, to meat served at auspicious ceremonies and to abandoned marriage rituals and symbols."
+metaDescription: "Guru Shyama Khyapa ties rising divorces, some within days of the wedding, to meat served at auspicious ceremonies and to abandoned marriage rituals and symbols."
 keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Shyama Khyapa, Auspicious, Inauspicious, Mangolik, Amangolik, Marriage, Divorce, Meat, Traditions, Khyapa Parampara"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"

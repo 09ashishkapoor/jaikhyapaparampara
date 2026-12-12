@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "Gurudev Shyamakshayapa Sheds Light on the Mystery of Chandi"
-breadcrumbTitle: "Mystery of Chandi Revealed"
-description: "The ancient story of how Mother Durga first descended to Earth according to the Markandeya Purana, at the ashram of Sage Medha in Chittagong, Bangladesh, as revealed by Gurubaba Shyama Khyapa."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Shyama Khyapa, Chandi, Durga, Markandeya Purana, Sage Medha, Khyapa Parampara, King Suratha, Samadhi"
+title: "Shyama Khyapa on Chandi: The First Durga Puja"
+breadcrumbTitle: "The First Durga Puja"
+description: "Guru Shyama Khyapa recounts how King Suratha and the merchant Samadhi worshipped clay images of Durga at Sage Medha ashram in Chittagong, the first Durga Puja."
+metaDescription: "Guru Shyama Khyapa recounts how King Suratha and the merchant Samadhi worshipped clay images of Durga at Sage Medha ashram in Chittagong, the first Durga Puja."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Shyama Khyapa, Chandi, Durga, Markandeya Purana, Sage Medha, Khyapa Parampara, King Suratha, Samadhi, Durga Puja"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-17 00:01:00

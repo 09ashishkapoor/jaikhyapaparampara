@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Aum Bhairavaya Namah: A Fake Mantra? Good and Bad Days in Sadhana, the Agni Chakra"
-breadcrumbTitle: "Aum Bhairavaya Namah & Agni"
-description: "Shri Praveen Radhakrishna explains why *Om Bhairavaya Namaha* is a valid and effective *Nama Japa*, why visualization and form matter, and how the inner *Agni Chakra* (inner Homa) burns karma when you stop \"throwing the Samagri outside\" through constant venting and victim mindset."
+title: "Om Bhairavaya Namaha: A Valid Nama Japa, Not Fake"
+breadcrumbTitle: "Om Bhairavaya Namaha"
+description: "Shri Praveen Radhakrishna settles the Om Bhairavaya Namaha debate, why visualization matters, and how the inner Agni Chakra burns karma instead of venting it."
+metaDescription: "Shri Praveen Radhakrishna settles the Om Bhairavaya Namaha debate, why visualization matters, and how the inner Agni Chakra burns karma instead of venting it."
 keywords: "Shri Praveen Radhakrishna, Bhairava, Khyapa Parampara, Khepa Tradition, Om Bhairavaya Namaha, Aum Bhairavaya Namah, Nama Japa, visualization, mantra, Procedural Collapse, Fifth Head, Brahma, Shiva, Sri Krishna, Swarna Akarshana Bhairava, Kala Bhairava, Batuka Bhairava, Samsara, karma, Agni Chakra, Homa Chakra, Samudra Manthan, Sankalpa, Garbhagriha, Maa Adhya, Maa Kali, Vana Durga, Krim"
 category: "Discourses, Questions & Practical Life"
 author: "??? Shri Praveen Radhakrishna"

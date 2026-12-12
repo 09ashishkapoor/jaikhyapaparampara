@@ -1,15 +1,15 @@
 ---
 layout: article
-title: "Guru Shyama Khyapa's Dire Warnings: World War 3, Famine, and the Bhavishya Malika Prophecies"
-breadcrumbTitle: "World War 3 & Prophecies"
-description: "Guru Shyama Khyapa discusses the recent Durga and Lakshmi Pujas, then delivers a stark warning about the impending Third World War, nuclear threats, a global famine, and the unfolding prophecies of the Bhavishya Malika. He also shares insights into the current state of the world and his own health."
+title: "Shyama Khyapa on World War 3, Famine and Bhavishya Malika"
+breadcrumbTitle: "World War 3 and Bhavishya Malika"
+description: "Guru Shyama Khyapa marks Kojagari Lakshmi Puja, says the Third World War has already begun, and links nuclear smoke to famine and the Bhavishya Malika prophecy."
 keywords: "Guru Deva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Durga Puja, Kali Puja, Lakshmi Puja, Kojagari, World War 3, Nuclear War, Famine, Bhavishya Malika, Prophecy, Biological Warfare, Saturn in Pisces, Health, Spiritual Healing, Gupta Sadhak Shyamakhyapa"
 category: "Guru Stories and Devotee Lives"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-09
 readingTime: 8
 contentNotice: "health-disaster"
-metaDescription: "Gurudev's warnings on World War III, nuclear threat, famine, Bhavishya Malika, and health context."
+metaDescription: "Guru Shyama Khyapa marks Kojagari Lakshmi Puja, says the Third World War has already begun, and links nuclear smoke to famine and the Bhavishya Malika prophecy."
 inBrief: "This article combines Durga and Lakshmi Puja reflections with Guru Shyama Khyapa's warnings about World War III, famine, nuclear threat, and Bhavishya Malika prophecy."
 keyPoints:
   - "Links current events, ritual context, and prophecy themes."

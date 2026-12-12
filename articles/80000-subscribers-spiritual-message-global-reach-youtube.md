@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "80,000 Subscribers: A Journey of Spiritual Messages and Global Impact"
-breadcrumbTitle: "YouTube Channel Milestone 80K"
-description: "Gurudev reflects on two and a half years of his YouTube channel, discussing 700+ episodes, 12.4 million views, and the surprising demographics showing younger generations deeply engaged in spirituality."
+title: "Shyama Khyapa's YouTube: 80,000 Subscribers, 12M Views"
+breadcrumbTitle: "80K Subscribers and 12M Views"
+description: "Gurudev marks 80,000 subscribers and 12.4 million views across 700+ episodes, noting that nearly half of viewers are 18 to 34 and most watch late at night."
+metaDescription: "Gurudev marks 80,000 subscribers and 12.4 million views across 700+ episodes, noting that nearly half of viewers are 18 to 34 and most watch late at night."
 keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, YouTube channel, spirituality, younger generation, digital reach, spiritual teaching"
 category: "Discourses, Questions & Practical Life"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"

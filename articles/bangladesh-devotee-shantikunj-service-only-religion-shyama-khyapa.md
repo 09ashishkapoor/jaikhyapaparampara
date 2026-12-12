@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Devotee from Bangladesh Visits Shantikunj: Guru Shyama Khyapa on Service as the Only Religion"
-breadcrumbTitle: "Bangladesh Devotee Shantikunj Service as Religion"
-description: "A devotee named Suman from Bangladesh visits Guru Shyama Khyapa at Shantikunj (Raajpul Cemetery) and receives guidance on the highest spiritual practice: selfless service. The Guru explains that serving humanity without expectation of money or fame is the true path to God."
+title: "Bangladesh Devotee at Shantikunj: Service as Religion"
+breadcrumbTitle: "Bangladesh Devotee at Shantikunj"
+description: "A Bangladeshi devotee named Suman visits Shantikunj and asks only to serve; Guru Shyama Khyapa answers that service, not money or caste, is the only religion."
+metaDescription: "A Bangladeshi devotee named Suman visits Shantikunj and asks only to serve; Guru Shyama Khyapa answers that service, not money or caste, is the only religion."
 keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Bangladesh devotee, Shantikunj, service humanity, Nirvikalpa service, Diksha, Maha Mrityunjaya Yagna, Nikumbhila Yagna"
 category: "Guru Stories and Devotee Lives"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"

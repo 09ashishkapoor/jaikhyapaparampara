@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Ambubachi || by Shyama Khyapa"
-breadcrumbTitle: "Ambubachi Festival Insights"
-description: "Guru Shyama Khyapa explains the significance of Ambubachi, the Earth's menstruation period, temple closures in Kamakhya, and warnings against commercialization of the festival."
+title: "Ambubachi: Four Days When the Kamakhya Temple Closes"
+breadcrumbTitle: "Ambubachi and Kamakhya"
+description: "Guru Shyama Khyapa explains Ambubachi as the Earth's menstruation, why the Kamakhya temple closes four days, and why selling red cloth in Her name is shameful."
+metaDescription: "Guru Shyama Khyapa explains Ambubachi as the Earth's menstruation, why the Kamakhya temple closes four days, and why selling red cloth in Her name is shameful."
 keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Ambubachi, Kamakhya temple, Earth menstruation, Tantra practices, Shakti Peethas"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"

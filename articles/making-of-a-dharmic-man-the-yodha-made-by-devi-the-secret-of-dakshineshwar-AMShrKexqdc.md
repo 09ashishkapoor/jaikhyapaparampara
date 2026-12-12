@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "The Making of a Dharmic Man: The Warrior Made by Devi and the Secret of Dakshineshwar"
-breadcrumbTitle: "The Dharmic Man Made by Devi"
-description: "Shri Praveen Radhakrishna reveals Devi's grand design in transforming Mahavishnu from Parashurama to Sri Rama — and how this cosmic PHATT moment teaches that no man can embody true Dharma without first embracing and worshipping femininity."
+title: "Parashurama and Sri Rama: The Secret of Dakshineshwar"
+breadcrumbTitle: "The Dakshineshwar Secret"
+description: "Shri Praveen Radhakrishna traces Mahavishnu from Parashurama to Sri Rama, and why Devi's Dakshineshwar lesson means Dharma needs the feminine."
+metaDescription: "Shri Praveen Radhakrishna traces Mahavishnu from Parashurama to Sri Rama, and why Devi's Dakshineshwar lesson means Dharma needs the feminine."
 keywords: "Shri Praveen Radhakrishna, Bhairava, Khyapa Parampara, Khepa Tradition, Parashurama, Sri Rama, Ma Sita, Mahavishnu, Dharma, Dakshineshwar, Brihannala, Arjuna, Panchali, Kali Yuga, Bow and Arrow"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Shri Praveen Radhakrishna"

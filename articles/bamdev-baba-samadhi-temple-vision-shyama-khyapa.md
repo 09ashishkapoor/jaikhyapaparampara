@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Guru Shyama Khyapa at Bamdev Baba's Samadhi Temple: Vision of Mother Goddess"
+title: "Bamdev Baba Samadhi Temple: The Mother Goddess Vision"
 breadcrumbTitle: "Bamdev Baba Samadhi"
-description: "Guru Shyama Khyapa visits the Samadhi temple of Bamdev Baba, describing the sacred site where Baba had his vision of Mother Goddess and left his body through Brahmarandhra."
+description: "At Bamdev Baba's Samadhi, Guru Shyama Khyapa describes the spot where the Mother Goddess appeared to him and how he left his body through the Brahmarandhra."
+metaDescription: "At Bamdev Baba's Samadhi, Guru Shyama Khyapa describes the spot where the Mother Goddess appeared to him and how he left his body through the Brahmarandhra."
 keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Bamdev Baba, Bama Khepa, Samadhi, temple, vision, Mother Goddess, Bardhaman, Logen Kaka"
 category: "Guru Stories and Devotee Lives"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"

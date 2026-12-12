@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Vasudev Kutumbakam | What did Gurudev Gupta Sadhak Shyamakhyapa say about Bangladesh?"
-breadcrumbTitle: "Vasudev Kutumbakam - Gurudev on Bangladesh"
-description: "Guru Shyama Khyapa responds to a follower from Bangladesh, emphasizing universal blessings and spiritual unity, sharing stories of devotees and the spiritual heritage of Bangladesh."
+title: "Gurudev Shyama Khyapa on Bangladesh and Universal Blessings"
+breadcrumbTitle: "Gurudev on Bangladesh"
+description: "Guru Shyama Khyapa answers a Bangladeshi follower with the image of the sun shining equally everywhere, and recalls calls about marriage, illness and surgery."
+metaDescription: "Guru Shyama Khyapa answers a Bangladeshi follower with the image of the sun shining equally everywhere, and recalls calls about marriage, illness and surgery."
 keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Bangladesh, Vasudev Kutumbakam, universal blessings, spiritual unity"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"

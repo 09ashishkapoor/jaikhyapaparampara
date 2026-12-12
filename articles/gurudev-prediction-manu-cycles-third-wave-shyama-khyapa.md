@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Gurudev's Prediction: Fears of the Future Due to the Influence of Manu — Shyama Khyapa"
-breadcrumbTitle: "Manu Cycles, Third Wave and Future Fears"
-description: "Guru Shyama Khyapa explains his 2021 predictions coming true, fears of the Black Fungus third phase, the approaching cyclone, and how we are entering the age of the Shudras under the 9th Manu cycle as described in the Bhagavat."
+title: "Shyama Khyapa: 9th Manu Cycle and the Feared Third Wave"
+breadcrumbTitle: "The 9th Manu and Third Wave"
+description: "Guru Shyama Khyapa says his 2021 predictions are coming true, warns of a Black Fungus third phase and a cyclone, and calls this the 9th Manu age of the Shudras."
+metaDescription: "Guru Shyama Khyapa says his 2021 predictions are coming true, warns of a Black Fungus third phase and a cyclone, and calls this the 9th Manu age of the Shudras."
 keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Manu Cycles, Third Wave, Coronavirus, Black Fungus, Prophecy, Bhagavat, Age of Shudras"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"

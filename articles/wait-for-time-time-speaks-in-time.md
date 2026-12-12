@@ -1,15 +1,15 @@
 ---
 layout: article
-title: "Wait for the Time | Time Speaks in Time Itself"
-breadcrumbTitle: "Wait for the Time"
-description: "Guru Shama Khapa discusses the Suraiya star (Pleiades), the decline of COVID-19, natural disasters like Cyclone Amphan, and predictions about upcoming catastrophes."
+title: "Guru Shyama Khyapa: Suraiya Star and Coming Disasters"
+breadcrumbTitle: "Suraiya Star and Disasters"
+description: "Guru Shyama Khyapa links the rising Suraiya star to intense heat, says COVID-19 is largely over, and reads fires, locusts and Cyclone Amphan as signs of worse."
 keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Suraiya star, Pleiades, Corona, pandemic, Cyclone Amphan, natural disaster"
 category: "Prophecy and World Events"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-15 10:22:00
 readingTime: 5
 contentNotice: "health-disaster"
-metaDescription: "Prophecy teaching on Suraiya star, COVID decline, Cyclone Amphan, natural disasters, and time's unfolding."
+metaDescription: "Guru Shyama Khyapa links the rising Suraiya star to intense heat, says COVID-19 is largely over, and reads fires, locusts and Cyclone Amphan as signs of worse."
 inBrief: "This article presents Guru Shama Khapa's teaching on waiting for time, the Suraiya star, COVID-19 decline, Cyclone Amphan, and upcoming catastrophes."
 keyPoints:
   - "Connects Pleiades, pandemic decline, natural disasters, and prophecy."

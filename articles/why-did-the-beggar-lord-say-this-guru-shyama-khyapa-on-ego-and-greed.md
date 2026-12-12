@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Why Did the Beggar Lord Say This? Guru Shyama Khyapa on Ego and Greed"
-breadcrumbTitle: "The Beggar Lord and Ego"
-description: "Guru Shyama Khyapa explains why he forbids money in his temple, the dangers of ego in spiritual practice, and why one must approach the Divine as a beggar."
+title: "Why Guru Shyama Khyapa's Temple Takes No Money"
+breadcrumbTitle: "The Temple That Takes No Money"
+description: "Guru Shyama Khyapa explains why his 24 Parganas temple accepts no money, why offering cash is ego, and why devotees must come to the Mother as beggars."
+metaDescription: "Guru Shyama Khyapa explains why his 24 Parganas temple accepts no money, why offering cash is ego, and why devotees must come to the Mother as beggars."
 keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Shyama Khyapa, Ego, Greed, Spiritual Practice, Temple Donations, Khyapa Parampara"
 category: "Guru Stories and Devotee Lives"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
