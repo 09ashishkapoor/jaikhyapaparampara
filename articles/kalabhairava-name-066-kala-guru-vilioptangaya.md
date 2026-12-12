@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Kalabhairava Name 66: KalaGuruVilioptangaya - Meaning and Significance"
+title: "Kalabhairava Name 66: Dark Adornment of Fierce Splendor"
 breadcrumbTitle: "KalaGuruVilioptangaya"
-description: "English meaning and spiritual significance of KalaGuruVilioptangaya, the 66th name of Lord Kalabhairava, whose dark adornment expresses fierce majesty, mystery, and protective power."
+description: "KalaGuruVilioptangaya, the 66th name, pictures Kalabhairava's limbs in dark, grave adornment, a fierce splendour of mystery, time and protective power."
+metaDescription: "KalaGuruVilioptangaya, the 66th name, pictures Kalabhairava's limbs in dark, grave adornment, a fierce splendour of mystery, time and protective power."
 keywords: "KalaGuruVilioptangaya, Kalabhairava name 66, 108 names of Kalabhairava, Kalabhairava namavali meaning, KalaGuruVilioptangaya meaning, Kalabhairava devotional, meaning in English, Kalabhairava in English"
 category: "Sacred Texts and Scriptures"
 author: "Kaliputra-Ashish and Kaliputra-Abhi"

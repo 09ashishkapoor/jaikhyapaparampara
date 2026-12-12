@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Kalabhairava Name 79: KamyaAdiKarmmaSarvasvaPhalaDaya - Meaning and Significance"
+title: "Kalabhairava Name 79: Fruit of All Desired Actions"
 breadcrumbTitle: "KamyaAdiKarmmaSarvasvaPhalaDaya"
-description: "English meaning and spiritual significance of KamyaAdiKarmmaSarvasvaPhalaDaya, the 79th name of Lord Kalabhairava, who grants the fruits of all desire-driven actions."
+description: "KamyaAdiKarmmaSarvasvaPhalaDaya, the 79th name, honors Kalabhairava as the giver of the fruits of all desire-driven actions, ripening karma in due season."
+metaDescription: "KamyaAdiKarmmaSarvasvaPhalaDaya, the 79th name, honors Kalabhairava as the giver of the fruits of all desire-driven actions, ripening karma in due season."
 keywords: "KamyaAdiKarmmaSarvasvaPhalaDaya, Kalabhairava name 79, 108 names of Kalabhairava, Kalabhairava namavali meaning, KamyaAdiKarmmaSarvasvaPhalaDaya meaning, Kalabhairava devotional, meaning in English, Kalabhairava in English"
 category: "Sacred Texts and Scriptures"
 author: "Kaliputra-Ashish and Kaliputra-Abhi"

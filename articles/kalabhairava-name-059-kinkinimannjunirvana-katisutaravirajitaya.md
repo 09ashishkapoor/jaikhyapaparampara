@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Kalabhairava Name 59: KinkinimannjunirvanaKatisutaravirajitaya - Meaning and Significance"
+title: "Kalabhairava Name 59: Bell Girdle of Liberation"
 breadcrumbTitle: "KinkinimannjunirvanaKatisutaravirajitaya"
-description: "English meaning and spiritual significance of KinkinimannjunirvanaKatisutaravirajitaya, the 59th name of Lord Kalabhairava, adorned with a girdle of bells whose sound points toward liberation."
+description: "The 59th name, KinkinimannjunirvanaKatisutaravirajitaya, pictures Kalabhairava with a sweet bell girdle whose sound points to nirvana and release from bondage."
+metaDescription: "The 59th name, KinkinimannjunirvanaKatisutaravirajitaya, pictures Kalabhairava with a sweet bell girdle whose sound points to nirvana and release from bondage."
 keywords: "KinkinimannjunirvanaKatisutaravirajitaya, Kalabhairava name 59, 108 names of Kalabhairava, Kalabhairava namavali meaning, KinkinimannjunirvanaKatisutaravirajitaya meaning, Kalabhairava devotional, meaning in English, Kalabhairava in English"
 category: "Sacred Texts and Scriptures"
 author: "Kaliputra-Ashish and Kaliputra-Abhi"

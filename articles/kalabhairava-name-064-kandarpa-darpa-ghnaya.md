@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Kalabhairava Name 64: KandarpaDarpaGhnaya - Meaning and Significance"
+title: "Kalabhairava Name 64: KandarpaDarpaGhnaya, Slayer of Desire"
 breadcrumbTitle: "KandarpaDarpaGhnaya"
-description: "English meaning and spiritual significance of KandarpaDarpaGhnaya, the 64th name of Lord Kalabhairava, who crushes the pride of Kama and reveals mastery over desire."
+description: "KandarpaDarpaGhnaya, the 64th name, praises Kalabhairava as the shatterer of Kama's pride, the master before whom desire loses its hold on the seeker."
+metaDescription: "KandarpaDarpaGhnaya, the 64th name, praises Kalabhairava as the shatterer of Kama's pride, the master before whom desire loses its hold on the seeker."
 keywords: "KandarpaDarpaGhnaya, Kalabhairava name 64, 108 names of Kalabhairava, Kalabhairava namavali meaning, KandarpaDarpaGhnaya meaning, Kalabhairava devotional, meaning in English, Kalabhairava in English"
 category: "Sacred Texts and Scriptures"
 author: "Kaliputra-Ashish and Kaliputra-Abhi"

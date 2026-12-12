@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Kalabhairava Name 75: KamakhyaKancyaAdiKsetrapalakaya - Meaning and Significance"
+title: "Kalabhairava Name 75: Guardian of Kamakhya and Kanchi"
 breadcrumbTitle: "KamakhyaKancyaAdiKsetrapalakaya"
-description: "English meaning and spiritual significance of KamakhyaKancyaAdiKsetrapalakaya, the 75th name of Lord Kalabhairava, honored as guardian of sacred seats such as Kamakhya and Kanchi."
+description: "KamakhyaKancyaAdiKsetrapalakaya, the 75th name, honors Kalabhairava as guardian of sacred seats such as Kamakhya and Kanchi and of Devi worship."
+metaDescription: "KamakhyaKancyaAdiKsetrapalakaya, the 75th name, honors Kalabhairava as guardian of sacred seats such as Kamakhya and Kanchi and of Devi worship."
 keywords: "KamakhyaKancyaAdiKsetrapalakaya, Kalabhairava name 75, 108 names of Kalabhairava, Kalabhairava namavali meaning, KamakhyaKancyaAdiKsetrapalakaya meaning, Kalabhairava devotional, meaning in English, Kalabhairava in English"
 category: "Sacred Texts and Scriptures"
 author: "Kaliputra-Ashish and Kaliputra-Abhi"

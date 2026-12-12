@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Kalabhairava Name 62: KritaJnapaya - Meaning and Significance"
+title: "Kalabhairava Name 62: KritaJnapaya, Honored for His Deeds"
 breadcrumbTitle: "KritaJnapaya"
-description: "English meaning and spiritual significance of KritaJnapaya, the 62nd name of Lord Kalabhairava, honored for divine deeds that uphold dharma and cosmic order."
+description: "KritaJnapaya, the 62nd name, remembers Kalabhairava for divine deeds that protect, purify and restore dharma, and for the reverence they awaken in the devotee."
+metaDescription: "KritaJnapaya, the 62nd name, remembers Kalabhairava for divine deeds that protect, purify and restore dharma, and for the reverence they awaken in the devotee."
 keywords: "KritaJnapaya, Kalabhairava name 62, 108 names of Kalabhairava, Kalabhairava namavali meaning, KritaJnapaya meaning, Kalabhairava devotional, meaning in English, Kalabhairava in English"
 category: "Sacred Texts and Scriptures"
 author: "Kaliputra-Ashish and Kaliputra-Abhi"

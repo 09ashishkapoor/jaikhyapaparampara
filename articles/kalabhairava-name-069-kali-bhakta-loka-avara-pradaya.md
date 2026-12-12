@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Kalabhairava Name 69: KaliBhaktaLokaAvaraPradaya - Meaning and Significance"
+title: "Kalabhairava Name 69: Blessings for Kali's Devotees"
 breadcrumbTitle: "KaliBhaktaLokaAvaraPradaya"
-description: "English meaning and spiritual significance of KaliBhaktaLokaAvaraPradaya, the 69th name of Lord Kalabhairava, who grants blessings to the devotees of Goddess Kali."
+description: "KaliBhaktaLokaAvaraPradaya, the 69th name, praises Kalabhairava as the bestower of blessings on Kali's devotees, guarding the shared Shaiva and Shakta path."
+metaDescription: "KaliBhaktaLokaAvaraPradaya, the 69th name, praises Kalabhairava as the bestower of blessings on Kali's devotees, guarding the shared Shaiva and Shakta path."
 keywords: "KaliBhaktaLokaAvaraPradaya, Kalabhairava name 69, 108 names of Kalabhairava, Kalabhairava namavali meaning, KaliBhaktaLokaAvaraPradaya meaning, Kalabhairava devotional, meaning in English, Kalabhairava in English"
 category: "Sacred Texts and Scriptures"
 author: "Kaliputra-Ashish and Kaliputra-Abhi"

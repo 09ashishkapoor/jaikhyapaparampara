@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Kalabhairava Name 81: KaryaKaranaNirmatre - Meaning and Significance"
+title: "Kalabhairava Name 81: Maker of Cause and Effect"
 breadcrumbTitle: "KaryaKaranaNirmatre"
-description: "English meaning and spiritual significance of KaryaKaranaNirmatre, the 81st name of Lord Kalabhairava, who stands as the source and shaper of cause and effect."
+description: "KaryaKaranaNirmatre, the 81st name, honors Kalabhairava as the architect of cause and effect, the ordering intelligence in which all karma coheres."
+metaDescription: "KaryaKaranaNirmatre, the 81st name, honors Kalabhairava as the architect of cause and effect, the ordering intelligence in which all karma coheres."
 keywords: "KaryaKaranaNirmatre, Kalabhairava name 81, 108 names of Kalabhairava, Kalabhairava namavali meaning, KaryaKaranaNirmatre meaning, Kalabhairava devotional, meaning in English, Kalabhairava in English"
 category: "Sacred Texts and Scriptures"
 author: "Kaliputra-Ashish and Kaliputra-Abhi"

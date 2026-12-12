@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Kalabhairava Name 68: KalantikaBharaDaya - Meaning and Significance"
+title: "Kalabhairava Name 68: KalantikaBharaDaya, End of All Time"
 breadcrumbTitle: "KalantikaBharaDaya"
-description: "English meaning and spiritual significance of KalantikaBharaDaya, the 68th name of Lord Kalabhairava, who bears the end of time and the mystery of cosmic dissolution."
+description: "KalantikaBharaDaya, the 68th name, shows Kalabhairava bearing the end of time and dissolution, the threshold where all returns to source and renewal begins."
+metaDescription: "KalantikaBharaDaya, the 68th name, shows Kalabhairava bearing the end of time and dissolution, the threshold where all returns to source and renewal begins."
 keywords: "KalantikaBharaDaya, Kalabhairava name 68, 108 names of Kalabhairava, Kalabhairava namavali meaning, KalantikaBharaDaya meaning, Kalabhairava devotional, meaning in English, Kalabhairava in English"
 category: "Sacred Texts and Scriptures"
 author: "Kaliputra-Ashish and Kaliputra-Abhi"

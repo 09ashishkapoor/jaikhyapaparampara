@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Kalabhairava Name 72: KadambariRasaSvaadaLolupaya - Meaning and Significance"
+title: "Kalabhairava Name 72: Tasting the Bliss of Kadambari"
 breadcrumbTitle: "KadambariRasaSvaadaLolupaya"
-description: "English meaning and spiritual significance of KadambariRasaSvaadaLolupaya, the 72nd name of Lord Kalabhairava, who delights in the blissful essence symbolized by kadambari."
+description: "KadambariRasaSvaadaLolupaya, the 72nd name, presents Kalabhairava delighting in the rasa of kadambari, the divine intoxication and bliss of inner fullness."
+metaDescription: "KadambariRasaSvaadaLolupaya, the 72nd name, presents Kalabhairava delighting in the rasa of kadambari, the divine intoxication and bliss of inner fullness."
 keywords: "KadambariRasaSvaadaLolupaya, Kalabhairava name 72, 108 names of Kalabhairava, Kalabhairava namavali meaning, KadambariRasaSvaadaLolupaya meaning, Kalabhairava devotional, meaning in English, Kalabhairava in English"
 category: "Sacred Texts and Scriptures"
 author: "Kaliputra-Ashish and Kaliputra-Abhi"

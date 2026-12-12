@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Kalabhairava Name 77: KotiSuryaSamaPrabhaya - Meaning and Significance"
+title: "Kalabhairava Name 77: Radiant as Ten Million Suns"
 breadcrumbTitle: "KotiSuryaSamaPrabhaya"
-description: "English meaning and spiritual significance of KotiSuryaSamaPrabhaya, the 77th name of Lord Kalabhairava, whose radiance is likened to ten million suns."
+description: "KotiSuryaSamaPrabhaya, the 77th name, compares Kalabhairava's radiance to ten million suns, the blazing light of awareness that dispels all ignorance."
+metaDescription: "KotiSuryaSamaPrabhaya, the 77th name, compares Kalabhairava's radiance to ten million suns, the blazing light of awareness that dispels all ignorance."
 keywords: "KotiSuryaSamaPrabhaya, Kalabhairava name 77, 108 names of Kalabhairava, Kalabhairava namavali meaning, KotiSuryaSamaPrabhaya meaning, Kalabhairava devotional, meaning in English, Kalabhairava in English"
 category: "Sacred Texts and Scriptures"
 author: "Kaliputra-Ashish and Kaliputra-Abhi"
