@@ -1,11 +1,11 @@
 ---
 layout: article
-title: "Kalabhairava 1000 Names in English with Pronunciation Splits"
-breadcrumbTitle: "Kalabhairava 1000 Names"
-description: "Read 1000 names of Kalabhairava in English with chant-friendly pause-based pronunciation splits and one-line devotional meanings for study, japa, and contemplation."
-metaTitle: "Kalabhairava 1000 Names in English with Pronunciation Splits"
-metaDescription: "A devotional list of 1000 Kalabhairava names with pause-based pronunciation splits and simple one-line meanings for chanting, japa, study, and contemplation."
-keywords: "Kalabhairava 1000 names, Kalabhairava sahasranama, Kala Bhairava 1000 names in English, Bhairava sahasranama meanings, Kalabhairava names pronunciation, Bhairava namavali, Kalabhairava devotional reading, Bhairava names with meaning"
+title: "Kaal Bhairav 1000 Names: Pronunciation Splits in English"
+breadcrumbTitle: "Kaal Bhairav 1000 Names"
+description: "Read all 1000 names of Kaal Bhairav in English with pause-based pronunciation splits and one-line meanings for chanting, japa and quiet study."
+metaTitle: "Kaal Bhairav 1000 Names: Pronunciation Splits in English"
+metaDescription: "Read all 1000 names of Kaal Bhairav in English with pause-based pronunciation splits and one-line meanings for chanting, japa and quiet study."
+keywords: "Kalabhairava 1000 names, Kalabhairava sahasranama, Kala Bhairava 1000 names in English, Bhairava sahasranama meanings, Kalabhairava names pronunciation, Bhairava namavali, Kalabhairava devotional reading, Bhairava names with meaning, Kaal Bhairav names, Kaal Bhairav"
 category: "Sacred Texts and Scriptures"
 author: "KaliPutra-Ashish"
 date: 2026-05-10
