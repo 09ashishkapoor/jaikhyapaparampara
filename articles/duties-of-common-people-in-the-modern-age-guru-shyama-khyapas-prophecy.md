@@ -1,15 +1,15 @@
 ---
 layout: article
-title: "Duties of Common People in the Modern Age: Guru Shyama Khyapa's Prophecy"
-breadcrumbTitle: "Modern Age Duties"
-description: "Guru Shyama Khyapa reveals the dire astrological predictions for the modern age, including widespread death, new diseases, natural disasters, economic collapse, and societal anarchy, urging people to find inner peace amidst the chaos."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Shyama Khyapa, Modern Age, Kali Yuga, Prophecy, Astrology, Kurukshetra, Coronavirus, Economic Collapse, Anarchy, Spiritual Peace, Khyapa Parampara"
+title: "Anarchy Has Begun: Guru Shyama Khyapa on the Modern Age"
+breadcrumbTitle: "Anarchy in the Modern Age"
+description: "Guru Shyama Khyapa says today's astrology mirrors the eve of Kurukshetra, with pandemics, storms, economic collapse and anarchy underway, and no relief."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Shyama Khyapa, Modern Age, Kali Yuga, Prophecy, Astrology, Kurukshetra, Coronavirus, Economic Collapse, Anarchy, Spiritual Peace, Khyapa Parampara, Eclipse Yoga, Poverty Yoga"
 category: "Guru Stories and Devotee Lives"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-09
 readingTime: 7
 contentNotice: "health-disaster"
-metaDescription: "Modern-age prophecy on disease, disasters, economic collapse, anarchy, astrology, and inner peace."
+metaDescription: "Guru Shyama Khyapa says today's astrology mirrors the eve of Kurukshetra, with pandemics, storms, economic collapse and anarchy underway, and no relief."
 inBrief: "This article presents Guru Shyama Khyapa's teaching on the duties of common people amid predictions of disease, disasters, economic collapse, and social unrest."
 keyPoints:
   - "Frames modern crisis through Kali Yuga, astrology, and spiritual peace."

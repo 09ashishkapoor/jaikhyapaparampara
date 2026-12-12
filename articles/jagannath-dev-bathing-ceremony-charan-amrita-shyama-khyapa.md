@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "Jagannath Dev's Bathing Ceremony: Sacred Rituals and Charan-Amrita Blessing"
-breadcrumbTitle: "Jagannath Bathing Ceremony"
-description: "Guru Shyama Khyapa presides over the sacred bathing ceremony of Lord Jagannath, featuring Vedic mantras, Charan-Amrita distribution, and the Guru's prophetic call for rain."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Shyama Khyapa, Jagannath Dev, Bathing Ceremony, Charan-Amrita, Vedic Mantras, Snana Yatra, Khyapa Parampara"
+title: "Jagannath Puja: Washing the Guru's Feet as Charan-Amrita"
+breadcrumbTitle: "Jagannath Puja and Charan-Amrita"
+description: "During an evening of worship for Lord Jagannath, Guru Shyama Khyapa's feet are washed and the water becomes Charan-amrita for devotees; he then calls for rain."
+metaDescription: "During an evening of worship for Lord Jagannath, Guru Shyama Khyapa's feet are washed and the water becomes Charan-amrita for devotees; he then calls for rain."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Shyama Khyapa, Jagannath Dev, Charan-Amrita, Vedic Mantras, Khyapa Parampara, rain"
 category: "Guru Stories and Devotee Lives"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-09 18:30:00

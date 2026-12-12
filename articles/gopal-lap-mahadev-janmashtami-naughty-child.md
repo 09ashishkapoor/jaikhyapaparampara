@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "Gopal in the Lap of Mahadev: Janmashtami with the Naughty Divine Child"
-breadcrumbTitle: "Gopal Lap Mahadev Janmashtami"
-description: "A brief but heartwarming glimpse of Gurudev with Gopal (Krishna) on his lap during Janmashtami, capturing the playful and mischievous nature of the divine child."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Gopal, Krishna, Janmashtami, Mahadev, naughty, mischievous, divine child"
+title: "Gopal in Gurudev's Lap: A Naughty Janmashtami Moment"
+breadcrumbTitle: "Gopal in Gurudev's Lap"
+description: "On Janmashtami, after temple fire rituals, Gopal (Krishna) sits in Gurudev's lap and keeps knocking over the lamps, showing his mischievous nature."
+metaDescription: "On Janmashtami, after temple fire rituals, Gopal (Krishna) sits in Gurudev's lap and keeps knocking over the lamps, showing his mischievous nature."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Gopal, Krishna, Janmashtami, naughty, mischievous, divine child"
 category: "Guru Stories and Devotee Lives"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-09 20:02:00

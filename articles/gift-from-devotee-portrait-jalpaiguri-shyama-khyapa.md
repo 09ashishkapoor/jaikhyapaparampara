@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "Gurudev is a Gift from His Devotee: A Portrait from Jalpaiguri"
-breadcrumbTitle: "Gift From Devotee Portrait"
-description: "Guru Shyama Khyapa shares the touching story of a young girl from Jalpaiguri who drew his portrait after watching him on YouTube, never having seen him in person."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Portrait, Gift, Devotee, Samrita De, Jalpaiguri, Art, Drawing, Blessings"
+title: "A Devotee's Portrait: Samrita De's Gift from Jalpaiguri"
+breadcrumbTitle: "Devotee Portrait from Jalpaiguri"
+description: "Guru Shyama Khyapa receives a portrait of himself drawn by Samrita De, a devotee from Jalpaiguri who knew him only from YouTube, and gives her his blessing."
+metaDescription: "Guru Shyama Khyapa receives a portrait of himself drawn by Samrita De, a devotee from Jalpaiguri who knew him only from YouTube, and gives her his blessing."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Portrait, Gift, Devotee, Samrita De, Jalpaiguri, Art, Drawing, Blessings, YouTube"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-10 11:31:00

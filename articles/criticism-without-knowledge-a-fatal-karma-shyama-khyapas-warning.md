@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "Criticism Without Knowledge: A Fatal Karma - Shyama Khyapa's Warning"
-breadcrumbTitle: "Fatal Karma of Criticism"
-description: "Guru Baba Shyama Khyapa warns against making baseless criticisms and shares his knowledge of scriptures like the Quran and Tantric practices."
-keywords: "Guru Deva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara"
+title: "Baseless Criticism: Shyama Khyapa on the Quran and Tantra"
+breadcrumbTitle: "Baseless Criticism Warning"
+description: "Guru Shyama Khyapa answers claims he has not read the Quran, shows his Bengali-translated copy and the Hadith, and warns against commenting without knowledge."
+metaDescription: "Guru Shyama Khyapa answers claims he has not read the Quran, shows his Bengali-translated copy and the Hadith, and warns against commenting without knowledge."
+keywords: "Guru Deva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Quran, Adorini Tantra"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-05
