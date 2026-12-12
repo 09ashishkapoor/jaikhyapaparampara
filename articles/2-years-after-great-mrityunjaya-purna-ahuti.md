@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "Celebrating 2 Years After the Great Mahamrityunjaya Purna Ahuti"
+title: "Mahamrityunjaya Yajna: 1,000 Days and the Anniversary"
 breadcrumbTitle: "Mahamrityunjaya Anniversary Celebration"
-description: "Guru Shyama Khyapa celebrates the anniversary of the 1000-day Mahamrityunjaya Yajna performed at Rajpur cremation ground, discussing the significance of this rare spiritual accomplishment."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Shyama Khyapa, Mahamrityunjaya Yajna, Anniversary, 1000 Days, Ritual, Rajpur, Shantikunj, Khyapa Parampara"
+description: "Guru Shyama Khyapa marks the anniversary of the thousand-day Mahamrityunjaya Yajna at a crematorium, crediting the Goddess and Lord Shiva for the rare rite."
+metaDescription: "Guru Shyama Khyapa marks the anniversary of the thousand-day Mahamrityunjaya Yajna at a crematorium, crediting the Goddess and Lord Shiva for the rare rite."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Shyama Khyapa, Mahamrityunjaya Yajna, Anniversary, 1000 Days, Ritual, Rajpur, Shantikunj, Khyapa Parampara, Sage Bashistha"
 category: "Guru Stories and Devotee Lives"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-16 10:00:00

@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "Ants Grow Wings and Die: Secret Seeker Shyama Khyapa and Dr. Sujeeb Kar on Afghanistan"
-breadcrumbTitle: "Ants Grow Wings and Die"
-description: "Guru Shyama Khyapa and Dr. Sujeeb Kar discuss the Taliban takeover in Afghanistan, oppression of women, and the call for resistance and spiritual intervention."
-keywords: "Guru Deva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Shyama Khyapa, Afghanistan, Taliban, Oppression, Women, Spiritual Power"
+title: "Afghanistan and the Taliban: Gurudev and Dr. Sujeeb Kar"
+breadcrumbTitle: "Afghanistan and the Taliban"
+description: "Dr. Sujeeb Kar and Guru Shyama Khyapa discuss Afghanistan under the Taliban, the oppression of women, and why Gurudev will not waste spiritual power on them."
+metaDescription: "Dr. Sujeeb Kar and Guru Shyama Khyapa discuss Afghanistan under the Taliban, the oppression of women, and why Gurudev will not waste spiritual power on them."
+keywords: "Guru Deva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Shyama Khyapa, Afghanistan, Taliban, Oppression, Women, Spiritual Power, Gyanganj, East Bengal"
 category: "Guru Stories and Devotee Lives"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-05

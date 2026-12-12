@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "Beware! Mother Does Not Tolerate Injustice: A Divine Warning Through Possession"
+title: "Divine Mother's Warning: Temple Impurity and Possession"
 breadcrumbTitle: "Divine Warning at Temple"
-description: "Guru Shyama Khyapa witnesses a startling supernatural event where a devotee from Dhubguri enters a trance, delivering an urgent warning from the Divine Mother about impurity threatening the temple."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Shyama Khyapa, Divine Possession, Dhubguri, Impurity Warning, Trance, Divine Mother, Temple Purity, Khyapa Parampara"
+description: "A devotee from Dhubguri falls into a trance at the temple and warns that impurity must stop or the Divine Mother will leave, leaving Gurudev deeply unsettled."
+metaDescription: "A devotee from Dhubguri falls into a trance at the temple and warns that impurity must stop or the Divine Mother will leave, leaving Gurudev deeply unsettled."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Shyama Khyapa, Divine Possession, Dhubguri, Impurity Warning, Trance, Divine Mother, Temple Purity, Khyapa Parampara, Shanti Kunj"
 category: "Guru Stories and Devotee Lives"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-09 11:00:00

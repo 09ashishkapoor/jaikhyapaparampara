@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "Big Mistakes, Pronunciation Errors in Mantras, and the Dangers of Mantras"
+title: "Mantra Pronunciation Errors: Do They Really Harm Sadhana?"
 breadcrumbTitle: "Pronunciation Errors in Mantras"
-description: "Shri Praveen Radhakrishna addresses the overwhelming fear of mantra mispronunciation in Kali Sadhana, explaining why sincere intent and devotion matter far more than technical perfection — and how the Manasic Guru resolves all such doubts."
-keywords: "Shri Praveen Radhakrishna, Bhairava, Khyapa Parampara, Khepa Tradition, Kali Sadhana, Mantra pronunciation, Manasic Guru, Adya Kali, Vama Khepa, Matru Bhav"
+description: "Shri Praveen Radhakrishna explains why mispronounced mantras do not harm a sincere sadhaka, and why intent and the Manasic Guru matter more than perfect sound."
+metaDescription: "Shri Praveen Radhakrishna explains why mispronounced mantras do not harm a sincere sadhaka, and why intent and the Manasic Guru matter more than perfect sound."
+keywords: "Shri Praveen Radhakrishna, Bhairava, Khyapa Parampara, Khepa Tradition, Kali Sadhana, Mantra pronunciation, Manasic Guru, Adya Kali, Vama Khepa, Matru Bhav, Sri Guru Shyama Khepa, Bija Mantra"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Shri Praveen Radhakrishna"
 date: 2026-03-18 01:17:00

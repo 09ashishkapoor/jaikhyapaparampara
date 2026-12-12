@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "Akshaya Tritiya: Sins Removed by Charity - Guru Shyama Khyapa's Teachings"
+title: "Akshaya Tritiya: Why Charity Given Today Never Runs Out"
 breadcrumbTitle: "Akshaya Tritiya and Charity"
-description: "Guru Shyama Khyapa explains the spiritual significance of Akshaya Tritiya, emphasizing that charity given on this day becomes eternal and can overcome obstacles and dangers."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Shyama Khyapa, Akshaya Tritiya, Charity, Homa, Fire Ritual, Spiritual Giving, Khyapa Parampara"
+description: "Guru Shyama Khyapa explains that charity given on Akshaya Tritiya becomes eternal, can shield the donor in catastrophe, and should go to the poor and sick."
+metaDescription: "Guru Shyama Khyapa explains that charity given on Akshaya Tritiya becomes eternal, can shield the donor in catastrophe, and should go to the poor and sick."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Shyama Khyapa, Akshaya Tritiya, Charity, Homa, Fire Ritual, Spiritual Giving, Khyapa Parampara, Akshaya, Siddha Sadhaka"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-16 20:02:00

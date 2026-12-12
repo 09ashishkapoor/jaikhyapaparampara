@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "Gurudev Serves a Patient in Asansol: A Healing Testimony"
-breadcrumbTitle: "Gurudev Serves Patient in Asansol"
-description: "A young man shares how his brother was healed by Gurubaba Shyama Khyapa after doctors gave up hope, and now brings his bedridden maternal uncle with complete faith and hope."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Asansol, Healing, Testimony, Medical Miracle, Divine Grace, Spiritual Healing"
+title: "Healing Testimony: A Bedridden Patient from Asansol"
+breadcrumbTitle: "Healing Testimony from Asansol"
+description: "A young man tells how his brother recovered after one visit to Guru Shyama Khyapa, and now brings a bedridden uncle from Asansol as a last hope."
+metaDescription: "A young man tells how his brother recovered after one visit to Guru Shyama Khyapa, and now brings a bedridden uncle from Asansol as a last hope."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Asansol, Healing, Testimony, Medical Miracle, Divine Grace, Spiritual Healing, Faith, Bamdev"
 category: "Guru Stories and Devotee Lives"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-10 10:43:00

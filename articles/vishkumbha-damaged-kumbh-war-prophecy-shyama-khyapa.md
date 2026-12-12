@@ -1,15 +1,15 @@
 ---
 layout: article
-title: "Vishkumbha: Guru Shyama Khyapa on the Damaged Kumbh and Coming War"
-breadcrumbTitle: "Vishkumbha Damaged Kumbh Warning"
-description: "Guru Shyama Khyapa reveals why householders should not attend Kumbh, how the Pishach Yoga caused fires and deaths, and why the same planetary positions as Kurukshetra signal inevitable war."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Shyama Khyapa, Maha Kumbh, Vishkumbha, Pishach Yoga, War Prophecy, Bhavishya Malika, Kurukshetra, Planetary Alignment, Sadhus"
+title: "Damaged Kumbh and Pishach Yoga: Gurudev's War Warning"
+breadcrumbTitle: "Damaged Kumbh Warning"
+description: "Guru Shyama Khyapa calls the Maha Kumbh damaged, blames the Pishach Yoga for fires and deaths, and warns that Kurukshetra-like positions make war inevitable."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Shyama Khyapa, Maha Kumbh, Pishach Yoga, War Prophecy, Bhavishya Malika, Kurukshetra, Planetary Alignment, Sadhus, Akshaya Moksha"
 category: "Prophecy and World Events"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-15 11:54:00
 readingTime: 6
 contentNotice: "disaster"
-metaDescription: "Vishkumbha teaching on damaged Kumbh, Pishach Yoga, fires, deaths, Kurukshetra alignments, and war."
+metaDescription: "Guru Shyama Khyapa calls the Maha Kumbh damaged, blames the Pishach Yoga for fires and deaths, and warns that Kurukshetra-like positions make war inevitable."
 inBrief: "This article presents Guru Shyama Khyapa's Vishkumbha warning about Kumbh, Pishach Yoga, fires, deaths, planetary alignments, and coming war."
 keyPoints:
   - "Connects Kumbh Mela, sadhus, Bhavishya Malika, and Kurukshetra symbolism."
