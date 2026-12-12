@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "Shani's Sade Sati 2023: Precautions and Remedies Explained"
+title: "Shani's Sade Sati: Astrologer Explains the 7.5-Year Cycle"
 breadcrumbTitle: "Shani Sade Sati"
-description: "Guru Shyama Khyapa and astrologer Shantanu discuss Shani's Sade Sati, explaining the true meaning of Saturn's seven-and-a-half-year influence, misconceptions, and the scientific perspective on astrology."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Shani, Sade Sati, Saturn, Astrology, Remedies, 2023"
+description: "Astrologer Shantanu explains Shani's Sade Sati to Guru Shyama Khyapa: the seven-and-a-half-year cycle, common misconceptions, and Shani as a soul purifier."
+metaDescription: "Astrologer Shantanu explains Shani's Sade Sati to Guru Shyama Khyapa: the seven-and-a-half-year cycle, common misconceptions, and Shani as a soul purifier."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Shani, Sade Sati, Saturn, Astrology, Nakshatra, Shantanu"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-16 10:15:00

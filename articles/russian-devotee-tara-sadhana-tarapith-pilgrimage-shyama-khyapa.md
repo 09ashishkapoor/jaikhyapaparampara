@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "From Russia to India for Tantra Education: A Russian Devotee's Tara Sadhana Journey"
+title: "Tarapith Tara Sadhana: A Russian Devotee's Journey"
 breadcrumbTitle: "Russian Devotee Tara Sadhana"
-description: "A Russian visitor explains his fifteen-year journey practicing Tara Sadhana, having traveled from Moscow to Tarapith multiple times. Guru Shyama Khyapa discusses the importance of choosing one deity (Ishta-Devi), Rasa (spiritual flavor), and staying loyal to one's Guru."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Tara Sadhana, Tara Puja, Chinnamasta, Tantra, Russian Devotee, Tarapith, Ishta-Devi, Spiritual Practice, Khyapa Parampara"
+description: "A Russian devotee describes fifteen years of Tara Japa and his pilgrimages to Tarapith, while Guru Shyama Khyapa urges one Ishta-Devi and one Guru."
+metaDescription: "A Russian devotee describes fifteen years of Tara Japa and his pilgrimages to Tarapith, while Guru Shyama Khyapa urges one Ishta-Devi and one Guru."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Tara Sadhana, Tara Puja, Chinnamasta, Tantra, Russian Devotee, Tarapith, Ishta-Devi, Spiritual Practice, Khyapa Parampara, Moscow, Kavacha"
 category: "Guru Stories and Devotee Lives"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-14 10:04:00

@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "Did Gurudev Find the Body Bad in the Judgment of Sins and Virtues? With Aghori Baba"
+title: "Gurudev's Illness as Danda: A Talk with Aghori Baba"
 breadcrumbTitle: "Gurudev Illness, Danda, Aghori"
-description: "Guru Shyama Khyapa and Aghori Baba Maharudra Nath speak on Gurudev's illness, the spiritual penalty (danda) for helping others, the cobra-bite girl, the doctor's mother, and why one must not perform negative rituals at Tarapith."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Shyama Khyapa, Aghori, Tarapith, Danda, Sins, Virtues, Khyapa Parampara"
+description: "Guru Shyama Khyapa explains his illness as a danda, a spiritual penalty for ritual help, while Aghori Baba Maharudra Nath warns against negative Tarapith rites."
+metaDescription: "Guru Shyama Khyapa explains his illness as a danda, a spiritual penalty for ritual help, while Aghori Baba Maharudra Nath warns against negative Tarapith rites."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Shyama Khyapa, Aghori, Tarapith, Danda, Khyapa Parampara, Maharudra Nath, Bhairav"
 category: "Guru Stories and Devotee Lives"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-15 11:24:00
