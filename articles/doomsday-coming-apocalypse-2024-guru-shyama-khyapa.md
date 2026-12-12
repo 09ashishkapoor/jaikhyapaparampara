@@ -1,15 +1,15 @@
 ---
 layout: article
-title: "The Doomsday is Coming: Apocalyptic Warnings and Prophecies for 2024 by Guru Shyama Khyapa"
+title: "2024: The Year of Death and the Puri Tsunami Prophecy"
 breadcrumbTitle: "Doomsday Warnings 2024"
-description: "On the eve of Guru Purnima, Guru Shyama Khyapa delivers dire warnings about 2024 as a 'year of death,' discussing cyber threats, train disasters, Jagannath temple omens, and the coming global upheaval."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Shyama Khyapa, Doomsday 2024, Apocalypse, Year of Death, Global Upheaval, Bhavishya Malika, Prophecy, Khyapa Parampara"
+description: "On Guru Purnima's eve Guru Shyama Khyapa calls 2024 a year of death, citing grounded planes, cyber chaos, Jagannath's fall and a tsunami near Puri."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Shyama Khyapa, Doomsday 2024, Apocalypse, Year of Death, Global Upheaval, Bhavishya Malika, Prophecy, Khyapa Parampara, Maran Jajna"
 category: "Prophecy and World Events"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-09 16:00:00
 readingTime: 8
 contentNotice: "disaster"
-metaDescription: "Apocalyptic 2024 prophecy from Guru Shyama Khyapa, covering spiritual warnings and responsible context."
+metaDescription: "On Guru Purnima's eve Guru Shyama Khyapa calls 2024 a year of death, citing grounded planes, cyber chaos, Jagannath's fall and a tsunami near Puri."
 inBrief: "This article presents Guru Shyama Khyapa's apocalyptic warnings for 2024, including doomsday language, spiritual urgency, and calls for moral reflection."
 keyPoints:
   - "Uses strong prophetic language to discuss crisis and Kali Yuga."

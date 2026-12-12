@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "The Devoted Disciple: A True Guru Can Manifest Divine Protection Through Love and Surrender"
+title: "Guru Shyama Khyapa's Disciple Gargi on Divine Protection"
 breadcrumbTitle: "Devoted Disciple Gargi"
-description: "Guru Shyama Khyapa and his long-time devoted disciple Gargi share testimonies of spiritual connection, divine protection, and the profound bond between a true Guru and an obedient student who has surrendered completely."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Guru disciple, devotion, spiritual protection, surrender"
+description: "Gargi-di describes her initiation, sensing Gurudev's presence far away, a question he answered on video, and the call that came after a night of tears."
+metaDescription: "Gargi-di describes her initiation, sensing Gurudev's presence far away, a question he answered on video, and the call that came after a night of tears."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Guru disciple, devotion, spiritual protection, surrender, Gargi"
 category: "Guru Stories and Devotee Lives"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-16 11:01:00

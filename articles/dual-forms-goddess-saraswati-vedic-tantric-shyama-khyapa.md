@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "The Dual Forms of Goddess Saraswati: Vedic Home Worship vs. Tantric Mahasaraswati"
+title: "Saraswati: Vedic Home Worship vs Tantric Mahasaraswati"
 breadcrumbTitle: "Forms of Goddess Saraswati"
-description: "Guru Shyama Khyapa explores the difference between the household worship of Goddess Saraswati and the esoteric Tantric form of Mahasaraswati, including the Anjali Mantra and its meanings."
+description: "Guru Shyama Khyapa contrasts the two-armed Saraswati worshipped at home with the Tantric Mahasaraswati or Bhadrakali of the 51 Shakti Peethas."
+metaDescription: "Guru Shyama Khyapa contrasts the two-armed Saraswati worshipped at home with the Tantric Mahasaraswati or Bhadrakali of the 51 Shakti Peethas."
 keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Goddess Saraswati, Mahasaraswati, Bhadrakali, Tantra, Vedic Tradition, Anjali Mantra, 51 Shakti Peethas, Hansa, Vishuddha Chakra, Veda, Brahma"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"

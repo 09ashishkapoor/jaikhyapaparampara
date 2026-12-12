@@ -1,15 +1,15 @@
 ---
 layout: article
-title: "Disaster Prediction by Guptasadhak Shyamakhyapa"
-breadcrumbTitle: "Disaster Prediction"
-description: "Guru Shyama Khyapa discusses his recent illness, recovery, and prophecies about upcoming disasters, climate change, and the end times, including the rise of Kalki and the sinking of the Himalayas."
+title: "Kalki, the Sinking Himalayas and the 2028-29 War"
+breadcrumbTitle: "Kalki and Pralaya Signs"
+description: "Back after a hospital stay, Guru Shyama Khyapa links illness to weather, reads Joshimath and Virupaksha as pralaya signs, and predicts Kalki and war."
 keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Disaster Prediction, Climate Change, Kalki Avatar, Himalayas Sinking, Third World War, Prophecies"
 category: "Prophecy and World Events"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-14 10:06:00
 readingTime: 15
 contentNotice: "health-disaster"
-metaDescription: "Guru Shyama Khyapa discusses illness, disaster prediction, climate change, Kalki Avatar, and end-times warnings."
+metaDescription: "Back after a hospital stay, Guru Shyama Khyapa links illness to weather, reads Joshimath and Virupaksha as pralaya signs, and predicts Kalki and war."
 inBrief: "This article records Guru Shyama Khyapa's reflections after illness and recovery, including disaster predictions, climate change, Kalki Avatar, and end-times warnings."
 keyPoints:
   - "Combines personal health context with prophecy and climate concerns."

@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Contemporary Spiritual Dilemmas: Tattoos, Predictions, and the Deep Devotion of Transgender Saints"
+title: "Tattoos, Predictions and the Devotion of Hijras"
 breadcrumbTitle: "Modern Spiritual Questions"
-description: "Guru Shyama Khyapa addresses modern concerns including the spiritual impact of tattoos, why negative predictions manifest quickly while good things take time, and celebrates the profound devotion of the transgender (Hijra/Brihannala) community seeking God."
+description: "Guru Shyama Khyapa on deity tattoos borrowed from abroad, why negative predictions come true faster than good, and the Gita-reading devotion of Hijras."
+metaDescription: "Guru Shyama Khyapa on deity tattoos borrowed from abroad, why negative predictions come true faster than good, and the Gita-reading devotion of Hijras."
 keywords: "Guru Deva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Tattoos, Predictions, Transgender, Hijra, Brihannala, Spiritual Ethics, Cremation Ground, Gyanganj, Six Enemies"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"

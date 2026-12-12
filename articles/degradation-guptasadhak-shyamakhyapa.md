@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "Degradation | What Did Guptasadhak Shyamakhyapa Say?"
-breadcrumbTitle: "Degradation"
-description: "A discussion at the cremation ground about fire rituals, the nature of fire in spirituality, the degradation of human health and morality, and upcoming challenges."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, cremation ground, fire ritual, degradation, health, family disputes"
+title: "Fire, Health and Moral Decline: Guru Shyama Khyapa"
+breadcrumbTitle: "Fire and Moral Decline"
+description: "At the cremation ground Guru Shyama Khyapa explains Jataveda and fire's nature, while a doctor and a scientist discuss back pain and family breakdown."
+metaDescription: "At the cremation ground Guru Shyama Khyapa explains Jataveda and fire's nature, while a doctor and a scientist discuss back pain and family breakdown."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, cremation ground, fire ritual, degradation, health, family disputes, Jataveda"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-15 10:23:00

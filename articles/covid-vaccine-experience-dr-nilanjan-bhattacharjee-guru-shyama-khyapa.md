@@ -1,9 +1,10 @@
 ---
 layout: article
-title: "Guru Shyama Khyapa and Dr. Nilanjan Bhattacharjee Discuss the COVID-19 Vaccine Experience"
-breadcrumbTitle: "COVID-19 Vaccine Experience with Doctor"
-description: "A conversation between Guru Shyama Khyapa and Dr. Nilanjan Bhattacharjee about the COVID-19 vaccine development, safety profiles, efficacy, and personal experience."
-keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Shyama Khyapa, COVID-19, Vaccine, Dr. Nilanjan Bhattacharjee, Health, Pandemic, Immunity, Khyapa Parampara"
+title: "COVID-19 Vaccine: Dr. Nilanjan Bhattacharjee on Safety"
+breadcrumbTitle: "COVID-19 Vaccine Safety"
+description: "Dr. Nilanjan Bhattacharjee explains COVID-19 vaccine trials, DCGI clearance, expected efficacy, his own first dose and mild side effects, with Gurudev."
+metaDescription: "Dr. Nilanjan Bhattacharjee explains COVID-19 vaccine trials, DCGI clearance, expected efficacy, his own first dose and mild side effects, with Gurudev."
+keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Shyama Khyapa, COVID-19, Vaccine, Dr. Nilanjan Bhattacharjee, Health, Pandemic, Immunity, Khyapa Parampara, herd immunity"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-15 10:26:00

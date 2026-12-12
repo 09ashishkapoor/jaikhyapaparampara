@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Devotees Coming from Siliguri | by Shyama Khyapa"
+title: "Siliguri Devotees: Initiation, Miracles and Rakesh Singh"
 breadcrumbTitle: "Devotees from Siliguri"
-description: "Devotees from Siliguri visit Gurudev, sharing their experiences of spiritual initiation and the miracles they've witnessed. Includes footballer Rakesh Singh's testimony."
+description: "Devotees from Siliguri describe how lockdown initiation changed their lives, footballer Rakesh Singh gives thanks, and a temple flood clears before they arrive."
+metaDescription: "Devotees from Siliguri describe how lockdown initiation changed their lives, footballer Rakesh Singh gives thanks, and a temple flood clears before they arrive."
 keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Siliguri, devotees, initiation, Rakesh Singh, Mohun Bagan, East Bengal"
 category: "Guru Stories and Devotee Lives"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"

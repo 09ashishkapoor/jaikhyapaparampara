@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Bijoya Dashami Wishes and the Stories of Kinaram Babu and Tulsidas"
-breadcrumbTitle: "Bijoya Dashami Wishes and Stories"
-description: "Gurudev offers Bijoya Dashami wishes and narrates stories about Kinaram Babu and Tulsidas, including Hanumanji’s darshan. The conversation reflects on devotion, miracles, and true events."
+title: "Tulsidas and Kinaram Babu: Bijoya Dashami Stories"
+breadcrumbTitle: "Tulsidas and Kinaram Babu"
+description: "On Bijoya Dashami, Guru Shyama Khyapa tells how Kinaram Babu struck away a woman's three childless lifetimes, and how Tulsidas caught Hanumanji."
+metaDescription: "On Bijoya Dashami, Guru Shyama Khyapa tells how Kinaram Babu struck away a woman's three childless lifetimes, and how Tulsidas caught Hanumanji."
 keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Bijoya Dashami, Kinaram Babu, Tulsidas, Hanumanji, Banaras, Kinaram Estate, Ramayana, Lahiri Mahasaya, Sitaramdas Omkarnath, darshan"
 category: "Guru Stories and Devotee Lives"
 author: "??? Gupta Sadhak Shyama Khyapa"
