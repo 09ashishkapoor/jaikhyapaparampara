@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Kalabhairava Name 86: KalaCakraPrabhedine - Meaning and Significance"
+title: "Kalabhairava Name 86: Breaker of the Wheel of Time"
 breadcrumbTitle: "KalaCakraPrabhedine"
-description: "English meaning and spiritual significance of KalaCakraPrabhedine, the 86th name of Lord Kalabhairava, who breaks the wheel of time and frees the seeker from repetitive bondage."
+description: "The 86th name breaks the wheel of time: Bhairava cuts repetitive cycles of birth, desire and loss, granting freedom from conditioned existence."
+metaDescription: "The 86th name breaks the wheel of time: Bhairava cuts repetitive cycles of birth, desire and loss, granting freedom from conditioned existence."
 keywords: "KalaCakraPrabhedine, Kalabhairava name 86, 108 names of Kalabhairava, Kalabhairava namavali meaning, KalaCakraPrabhedine meaning, Kalabhairava devotional, meaning in English, Kalabhairava in English"
 category: "Sacred Texts and Scriptures"
 author: "Kaliputra-Ashish and Kaliputra-Abhi"

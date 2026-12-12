@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Kalabhairava Name 102: GuhyaAstamiiPriyaya - Meaning and Significance"
+title: "Kalabhairava Name 102: GuhyaAstamiiPriyaya, Dark Ashtami"
 breadcrumbTitle: "GuhyaAstamiiPriyaya"
-description: "English meaning and spiritual significance of GuhyaAstamiiPriyaya, the 102nd name of Lord Kalabhairava, associated with the sacred dark-fortnight Ashtami especially dear to his worship."
+description: "The 102nd name means beloved of the dark-fortnight Ashtami: Bhairava is worshipped on that lunar day, when inward discipline and austerity ripen best."
+metaDescription: "The 102nd name means beloved of the dark-fortnight Ashtami: Bhairava is worshipped on that lunar day, when inward discipline and austerity ripen best."
 keywords: "GuhyaAstamiiPriyaya, Kalabhairava name 102, 108 names of Kalabhairava, Kalabhairava namavali meaning, GuhyaAstamiiPriyaya meaning, Kalabhairava devotional, meaning in English, Kalabhairava in English"
 category: "Sacred Texts and Scriptures"
 author: "Kaliputra-Ashish and Kaliputra-Abhi"

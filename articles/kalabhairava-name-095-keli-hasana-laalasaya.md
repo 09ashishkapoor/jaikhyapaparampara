@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Kalabhairava Name 95: KeliHasanaLaalasaya - Meaning and Significance"
+title: "Kalabhairava Name 95: KeliHasanaLaalasaya, Playful Laughter"
 breadcrumbTitle: "KeliHasanaLaalasaya"
-description: "English meaning and spiritual significance of KeliHasanaLaalasaya, the 95th name of Lord Kalabhairava, shining with the radiance of divine play and laughter."
+description: "The 95th name means radiant with playful laughter: behind Bhairava's fierce mask stand the bliss of divine play, deep freedom and inner mastery."
+metaDescription: "The 95th name means radiant with playful laughter: behind Bhairava's fierce mask stand the bliss of divine play, deep freedom and inner mastery."
 keywords: "KeliHasanaLaalasaya, Kalabhairava name 95, 108 names of Kalabhairava, Kalabhairava namavali meaning, KeliHasanaLaalasaya meaning, Kalabhairava devotional, meaning in English, Kalabhairava in English"
 category: "Sacred Texts and Scriptures"
 author: "Kaliputra-Ashish and Kaliputra-Abhi"

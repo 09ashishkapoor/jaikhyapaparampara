@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Kalabhairava Name 101: KulaCarataya - Meaning and Significance"
+title: "Kalabhairava Name 101: KulaCarataya, Keeper of Conduct"
 breadcrumbTitle: "KulaCarataya"
-description: "English meaning and spiritual significance of KulaCarataya, the 101st name of Lord Kalabhairava, who upholds the conduct and living traditions of the sacred lineage."
+description: "The 101st name upholds the living conduct of the lineage: Bhairava protects the disciplined acara through which the sacred current stays alive."
+metaDescription: "The 101st name upholds the living conduct of the lineage: Bhairava protects the disciplined acara through which the sacred current stays alive."
 keywords: "KulaCarataya, Kalabhairava name 101, 108 names of Kalabhairava, Kalabhairava namavali meaning, KulaCarataya meaning, Kalabhairava devotional, meaning in English, Kalabhairava in English"
 category: "Sacred Texts and Scriptures"
 author: "Kaliputra-Ashish and Kaliputra-Abhi"

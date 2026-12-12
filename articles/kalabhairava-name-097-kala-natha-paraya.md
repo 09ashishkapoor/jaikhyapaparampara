@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Kalabhairava Name 97: KalaNathaParaya - Meaning and Significance"
+title: "Kalabhairava Name 97: KalaNathaParaya, Time's Supreme Lord"
 breadcrumbTitle: "KalaNathaParaya"
-description: "English meaning and spiritual significance of KalaNathaParaya, the 97th name of Lord Kalabhairava, the supreme lord of time who also stands beyond it."
+description: "The 97th name means the supreme lord beyond time: Bhairava governs the cycles of change yet remains untouched by past, present and future alike."
+metaDescription: "The 97th name means the supreme lord beyond time: Bhairava governs the cycles of change yet remains untouched by past, present and future alike."
 keywords: "KalaNathaParaya, Kalabhairava name 97, 108 names of Kalabhairava, Kalabhairava namavali meaning, KalaNathaParaya meaning, Kalabhairava devotional, meaning in English, Kalabhairava in English"
 category: "Sacred Texts and Scriptures"
 author: "Kaliputra-Ashish and Kaliputra-Abhi"

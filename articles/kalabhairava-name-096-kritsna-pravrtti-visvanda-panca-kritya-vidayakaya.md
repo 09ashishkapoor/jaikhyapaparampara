@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Kalabhairava Name 96: KritsnaPravrttiVisvandaPancaKrityaVidayakaya - Meaning and Significance"
+title: "Kalabhairava Name 96: Granter of the Five Cosmic Acts"
 breadcrumbTitle: "KritsnaPravrttiVisvandaPancaKrityaVidayakaya"
-description: "English meaning and spiritual significance of KritsnaPravrttiVisvandaPancaKrityaVidayakaya, the 96th name of Lord Kalabhairava, who bestows and governs the five cosmic acts of creation, preservation, dissolution, concealment, and grace."
+description: "The 96th name makes Bhairava the granter of the five cosmic acts: creation, preservation, dissolution, concealment and grace all move in him."
+metaDescription: "The 96th name makes Bhairava the granter of the five cosmic acts: creation, preservation, dissolution, concealment and grace all move in him."
 keywords: "KritsnaPravrttiVisvandaPancaKrityaVidayakaya, Kalabhairava name 96, 108 names of Kalabhairava, Kalabhairava namavali meaning, KritsnaPravrttiVisvandaPancaKrityaVidayakaya meaning, Kalabhairava devotional, meaning in English, Kalabhairava in English"
 category: "Sacred Texts and Scriptures"
 author: "Kaliputra-Ashish and Kaliputra-Abhi"

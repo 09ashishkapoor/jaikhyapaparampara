@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Kalabhairava Name 94: KarmaKausalyaSantosine - Meaning and Significance"
+title: "Kalabhairava Name 94: Delight in Skillful Action"
 breadcrumbTitle: "KarmaKausalyaSantosine"
-description: "English meaning and spiritual significance of KarmaKausalyaSantosine, the 94th name of Lord Kalabhairava, revered as the one who delights in skillful action performed in freedom."
+description: "The 94th name means delight in skillful action: Bhairava is pleased by karma done with steadiness, clarity and detachment, so work becomes sadhana."
+metaDescription: "The 94th name means delight in skillful action: Bhairava is pleased by karma done with steadiness, clarity and detachment, so work becomes sadhana."
 keywords: "KarmaKausalyaSantosine, Kalabhairava name 94, 108 names of Kalabhairava, Kalabhairava namavali meaning, KarmaKausalyaSantosine meaning, Kalabhairava devotional, meaning in English, Kalabhairava in English"
 category: "Sacred Texts and Scriptures"
 author: "Kaliputra-Ashish and Kaliputra-Abhi"

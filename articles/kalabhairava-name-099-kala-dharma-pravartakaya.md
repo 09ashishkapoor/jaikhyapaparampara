@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Kalabhairava Name 99: KalaDharmaPravartakaya - Meaning and Significance"
+title: "Kalabhairava Name 99: KalaDharmaPravartakaya, Law of Time"
 breadcrumbTitle: "KalaDharmaPravartakaya"
-description: "English meaning and spiritual significance of KalaDharmaPravartakaya, the 99th name of Lord Kalabhairava, who sets the law of time and cosmic order in motion."
+description: "The 99th name means the one who sets the law of time in motion: Bhairava keeps karma, seasons and spiritual ripening within a living divine order."
+metaDescription: "The 99th name means the one who sets the law of time in motion: Bhairava keeps karma, seasons and spiritual ripening within a living divine order."
 keywords: "KalaDharmaPravartakaya, Kalabhairava name 99, 108 names of Kalabhairava, Kalabhairava namavali meaning, KalaDharmaPravartakaya meaning, Kalabhairava devotional, meaning in English, Kalabhairava in English"
 category: "Sacred Texts and Scriptures"
 author: "Kaliputra-Ashish and Kaliputra-Abhi"

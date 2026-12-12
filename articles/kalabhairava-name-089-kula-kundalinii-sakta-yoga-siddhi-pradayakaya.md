@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Kalabhairava Name 89: KulaKundaliniiSaktaYogaSiddhiPradayakaya - Meaning and Significance"
+title: "Kalabhairava Name 89: Bestower of Kula-Kundalini Siddhi"
 breadcrumbTitle: "KulaKundaliniiSaktaYogaSiddhiPradayakaya"
-description: "English meaning and spiritual significance of KulaKundaliniiSaktaYogaSiddhiPradayakaya, the 89th name of Lord Kalabhairava, who bestows yogic siddhi through awakened Kula-Kundalini Shakti."
+description: "The 89th name grants yogic siddhi through awakened Kula-Kundalini Shakti: inner attainment ripens through practice, lineage and the grace of Bhairava."
+metaDescription: "The 89th name grants yogic siddhi through awakened Kula-Kundalini Shakti: inner attainment ripens through practice, lineage and the grace of Bhairava."
 keywords: "KulaKundaliniiSaktaYogaSiddhiPradayakaya, Kalabhairava name 89, 108 names of Kalabhairava, Kalabhairava namavali meaning, KulaKundaliniiSaktaYogaSiddhiPradayakaya meaning, Kalabhairava devotional, meaning in English, Kalabhairava in English"
 category: "Sacred Texts and Scriptures"
 author: "Kaliputra-Ashish and Kaliputra-Abhi"

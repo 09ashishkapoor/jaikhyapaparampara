@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Kalabhairava Name 106: KalaRudraya - Meaning and Significance"
+title: "Kalabhairava Name 106: KalaRudraya, Fierce Rudra of Time"
 breadcrumbTitle: "KalaRudraya"
-description: "English meaning and spiritual significance of KalaRudraya, the 106th name of Lord Kalabhairava, the fierce Rudra who dissolves worn-out forms through the power of time."
+description: "The 106th name is Rudra moving through time itself: the fierce force that dissolves what has run its course and clears the way for renewal and order."
+metaDescription: "The 106th name is Rudra moving through time itself: the fierce force that dissolves what has run its course and clears the way for renewal and order."
 keywords: "KalaRudraya, Kalabhairava name 106, 108 names of Kalabhairava, Kalabhairava namavali meaning, KalaRudraya meaning, Kalabhairava devotional, meaning in English, Kalabhairava in English"
 category: "Sacred Texts and Scriptures"
 author: "Kaliputra-Ashish and Kaliputra-Abhi"

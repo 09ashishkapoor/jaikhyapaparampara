@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Kalabhairava Name 85: KalaAnurupaKarmangaMoksanaaBhrantiNasanaya - Meaning and Significance"
+title: "Kalabhairava Name 85: Dispeller of Time-Karma Illusion"
 breadcrumbTitle: "KalaAnurupaKarmangaMoksanaaBhrantiNasanaya"
-description: "English meaning and spiritual significance of KalaAnurupaKarmangaMoksanaaBhrantiNasanaya, the 85th name of Lord Kalabhairava, who removes confusion about the relation between time, karma, and liberation."
+description: "The 85th name destroys confusion about time, karma and liberation: Bhairava shows that moksha is not a timed reward but the falling away of ignorance."
+metaDescription: "The 85th name destroys confusion about time, karma and liberation: Bhairava shows that moksha is not a timed reward but the falling away of ignorance."
 keywords: "KalaAnurupaKarmangaMoksanaaBhrantiNasanaya, Kalabhairava name 85, 108 names of Kalabhairava, Kalabhairava namavali meaning, KalaAnurupaKarmangaMoksanaaBhrantiNasanaya meaning, Kalabhairava devotional, meaning in English, Kalabhairava in English"
 category: "Sacred Texts and Scriptures"
 author: "Kaliputra-Ashish and Kaliputra-Abhi"
