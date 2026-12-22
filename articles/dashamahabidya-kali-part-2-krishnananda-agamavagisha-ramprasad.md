@@ -1,9 +1,9 @@
 ---
 layout: article
-title: "Krishnananda Agamavagisha: Kali's Form and Ramprasad's Guru"
+title: "Krishnananda Agamavagisha: How He Gave Kali Her Tongue-Out Form"
 breadcrumbTitle: "Dashamahabidya Kali Part 2"
-description: "Guru Shyama Khyapa tells how Krishnananda Agamavagisha understood Kali's form through a woman at the Ganges, shaped her image, and later initiated Ramprasad."
-metaDescription: "Guru Shyama Khyapa tells how Krishnananda Agamavagisha understood Kali's form through a woman at the Ganges, shaped her image, and later initiated Ramprasad."
+description: "Guru Shyama Khyapa recounts how Krishnananda Agamavagisha, author of the Tantrasara, saw Kali in a woman at the Ganges, shaped her tongue-out image, and became Ramprasad's guru."
+metaDescription: "Guru Shyama Khyapa recounts how Krishnananda Agamavagisha, author of the Tantrasara, saw Kali in a woman at the Ganges, shaped her tongue-out image, and became Ramprasad's guru."
 keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Dashamahabidya, Kali, Krishnananda Agamavagisha, Ramprasad, Tantra, Agama, Nigama, Mahavidya"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"

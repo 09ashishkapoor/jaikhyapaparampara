@@ -1,9 +1,9 @@
 ---
 layout: article
-title: "Bamakhepa's Lineage: Durgaprasanna Paramhansa Dev's Story"
+title: "Bamakhepa's Lineage: Durgaprasanna and His Wife Bimala Devi"
 breadcrumbTitle: "Durgaprasanna Paramhansa Dev Sacred Lineage"
-description: "Guru Shyama Khyapa recounts the life of Durgaprasanna Paramhansa Dev, third in Bamakhepa's lineage, who lost his wife Bimala Devi and daughter to cholera."
-metaDescription: "Guru Shyama Khyapa recounts the life of Durgaprasanna Paramhansa Dev, third in Bamakhepa's lineage, who lost his wife Bimala Devi and daughter to cholera."
+description: "Guru Shyama Khyapa recounts the life of Durgaprasanna Paramhansa Dev, third in Bamakhepa's lineage after Nigamananda, and the cholera deaths of Durgaprasanna's wife Bimala Devi and daughter Kashi."
+metaDescription: "Guru Shyama Khyapa recounts the life of Durgaprasanna Paramhansa Dev, third in Bamakhepa's lineage after Nigamananda, and the cholera deaths of Durgaprasanna's wife Bimala Devi and daughter Kashi."
 keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Durgaprasanna Paramhansa Dev, Nigamananda, Bamakhepa, Naktala Ashram, Radhamadhav, Brahmachari, Tantra Vedic Yagna"
 category: "Guru Stories and Devotee Lives"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"

@@ -19,6 +19,9 @@ tags:
   - Aghori
   - Brahmacharya
   - Pran Pratistha
+  - Kali
+  - Shakti
+  - Kali Puja
 source: |
   <p><strong>Source:</strong> YouTube video | Bengali to English Translation</p>
   <p><a href="https://www.youtube.com/watch?v=Ug8qR55AT2U" target="_blank" rel="noopener" style="color:var(--accent-bright);">📺 Watch Original Bengali Video</a></p>

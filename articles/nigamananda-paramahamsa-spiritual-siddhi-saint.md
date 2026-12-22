@@ -1,9 +1,9 @@
 ---
 layout: article
-title: "Nigamananda Paramahansa: Master of Four Spiritual Paths"
+title: "Nigamananda Paramahansa: Grief, the Tara Mantra and Fourfold Siddhi"
 breadcrumbTitle: "Nigamananda Paramahansa"
-description: "Nigamananda Paramahansa was the Bengali saint who lost his wife, found his guru, and was said to attain siddhi in four spiritual paths before his 1935 death."
-metaDescription: "Nigamananda Paramahansa was the Bengali saint who lost his wife, found his guru, and was said to attain siddhi in four spiritual paths before his 1935 death."
+description: "Guru Shyama Khyapa recounts Swami Nigamananda Saraswati's life: the loss of his wife, his Tara Mantra initiation by Bamdev Baba, and the siddhi he was said to attain in four spiritual paths."
+metaDescription: "Guru Shyama Khyapa recounts Swami Nigamananda Saraswati's life: the loss of his wife, his Tara Mantra initiation by Bamdev Baba, and the siddhi he was said to attain in four spiritual paths."
 keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Nigamananda, Paramahamsa, Saint, Siddhi, Spiritual Master, Bengal, Paramahansa"
 category: "Guru Stories and Devotee Lives"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
