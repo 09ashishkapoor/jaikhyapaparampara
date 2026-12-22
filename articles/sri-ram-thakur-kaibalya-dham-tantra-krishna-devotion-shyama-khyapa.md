@@ -1,9 +1,9 @@
 ---
 layout: article
-title: "Sri Ram Thakur: Saint of Kaibalya Dham, Tantra and Krishna Bhakti"
+title: "Who Was Sri Ram Thakur? The Saint of Kaibalya Dham"
 breadcrumbTitle: "Sri Ram Thakur Kaibalya Dham Tantra Krishna"
-description: "Guru Shyama Khyapa narrates the life of Sri Ram Thakur, born Ramchandra Chakravarty in 1860: his Tantra training, Kaibalya Dham, and his calm-mind teaching."
-metaDescription: "Guru Shyama Khyapa narrates the life of Sri Ram Thakur, born Ramchandra Chakravarty in 1860: his Tantra training, Kaibalya Dham, and his calm-mind teaching."
+description: "Guru Shyama Khyapa recounts the life of Sri Ram Thakur (Ramchandra Chakravarty, 1860–1949): his Tantra training, Kaibalya Dham, and his teaching that a calm mind brings peace."
+metaDescription: "Guru Shyama Khyapa recounts the life of Sri Ram Thakur (Ramchandra Chakravarty, 1860–1949): his Tantra training, Kaibalya Dham, and his teaching that a calm mind brings peace."
 keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Ram Thakur, Kaibalya Dham, Tantra, Krishna Devotion, Kamakhya, Ashta Siddhi, Kaibalya Sadhana, Rabindranath Tagore"
 category: "Guru Stories and Devotee Lives"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
