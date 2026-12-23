@@ -4,14 +4,14 @@ title: "Kaal Bhairav and Mahakaal: Are They the Same or Different?"
 breadcrumbTitle: "Kala Bhairava and Mahakal"
 description: "No, they are not the same. Mahakaal is Shiva as latent Time without Shakti; Kala Bhairava is that same energy moving with Shakti, which is the whole difference."
 metaDescription: "No, they are not the same. Mahakaal is Shiva as latent Time without Shakti; Kala Bhairava is that same energy moving with Shakti, which is the whole difference."
-keywords: "Shri Praveen Radhakrishna, Bhairava, Khyapa Parampara, Khepa Tradition, Mahakal, Kala Bhairava, Shakti, Shiva, Dasa Mahavidyas, Kalika, Tara, Kaal Bhairav, Mahakaal"
+keywords: "Shri Praveen Radhakrishnan, Bhairava, Khyapa Parampara, Khepa Tradition, Mahakal, Kala Bhairava, Shakti, Shiva, Dasa Mahavidyas, Kalika, Tara, Kaal Bhairav, Mahakaal"
 category: "Spiritual Teachings and Philosophy"
-author: "🗣️ Shri Praveen Radhakrishna"
+author: "🗣️ Shri Praveen Radhakrishnan"
 date: 2026-03-18 00:01:00
 readingTime: 4
 tags:
   - articles
-  - Shri Praveen Radhakrishna
+  - Shri Praveen Radhakrishnan
   - Bhairava
   - Khyapa Parampara
   - Mahakal

@@ -2,15 +2,15 @@
 layout: article
 title: "Bhairava Sadhana: Dogs in Sadhana Before the Basics — Part 2"
 breadcrumbTitle: "Bhairava Sadhana: Dogs and Basics Part 2"
-description: "Shri Praveen Radhakrishna continues his series on Bhairava Sadhana, discussing the role of the Guru in Kali Yuga, how to begin with Batuka Bhairava, and the profound spiritual significance of dogs as the sacred Vahana of Bhairava."
-keywords: "Shri Praveen Radhakrishna, Bhairava, Khyapa Parampara, Khepa Tradition, Batuka Bhairava, Kala Bhairava, Guru Tattva, Vahana, Sadhana, Upasana, Moksha, dogs, karma"
+description: "Shri Praveen Radhakrishnan continues his series on Bhairava Sadhana, discussing the role of the Guru in Kali Yuga, how to begin with Batuka Bhairava, and the profound spiritual significance of dogs as the sacred Vahana of Bhairava."
+keywords: "Shri Praveen Radhakrishnan, Bhairava, Khyapa Parampara, Khepa Tradition, Batuka Bhairava, Kala Bhairava, Guru Tattva, Vahana, Sadhana, Upasana, Moksha, dogs, karma"
 category: "Spiritual Teachings and Philosophy"
-author: "🗣️ Shri Praveen Radhakrishna"
+author: "🗣️ Shri Praveen Radhakrishnan"
 date: 2026-03-18 00:03:00
 readingTime: 6
 tags:
   - articles
-  - Shri Praveen Radhakrishna
+  - Shri Praveen Radhakrishnan
   - Bhairava
   - Khyapa Parampara
   - Batuka Bhairava
@@ -24,7 +24,7 @@ source: |
   <p style="margin-top:0.5rem;"><em>Prepared by Kaliputra-Ashish</em></p>
 ---
 
-**Bhairava Sadhana** is often imagined as an esoteric practice locked behind Guru lineages and secret initiations. In this second installment of the "Before the Basics" series, Shri Praveen Radhakrishna dismantles these misconceptions and offers a clear, accessible entry point into Bhairava *Upasana* (worship). The core message is deceptively simple: go to him innocently, and he will come to you.
+**Bhairava Sadhana** is often imagined as an esoteric practice locked behind Guru lineages and secret initiations. In this second installment of the "Before the Basics" series, Shri Praveen Radhakrishnan dismantles these misconceptions and offers a clear, accessible entry point into Bhairava *Upasana* (worship). The core message is deceptively simple: go to him innocently, and he will come to you.
 
 ### Why "Before the Basics" Matters
 

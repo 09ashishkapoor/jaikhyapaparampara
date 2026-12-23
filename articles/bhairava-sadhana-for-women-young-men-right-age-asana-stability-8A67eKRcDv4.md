@@ -2,16 +2,16 @@
 layout: article
 title: "Bhairava Sadhana: Right Age, Asana and Stability"
 breadcrumbTitle: "Women and Young Men in Sadhana"
-description: "Shri Praveen Radhakrishna answers who may begin Bhairava Sadhana: the right age for Kala Bhairava, stability through Asana, and guidance for women."
-metaDescription: "Shri Praveen Radhakrishna answers who may begin Bhairava Sadhana: the right age for Kala Bhairava, stability through Asana, and guidance for women."
-keywords: "Shri Praveen Radhakrishna, Bhairava, Khyapa Parampara, Khepa Tradition, Kala Bhairava, Vatuka Swarnakarshana Bhairava, women in sadhana, Asana stability, Dharma, Arjuna, right age for sadhana, monthly cycles, Gandhari"
+description: "Shri Praveen Radhakrishnan answers who may begin Bhairava Sadhana: the right age for Kala Bhairava, stability through Asana, and guidance for women."
+metaDescription: "Shri Praveen Radhakrishnan answers who may begin Bhairava Sadhana: the right age for Kala Bhairava, stability through Asana, and guidance for women."
+keywords: "Shri Praveen Radhakrishnan, Bhairava, Khyapa Parampara, Khepa Tradition, Kala Bhairava, Vatuka Swarnakarshana Bhairava, women in sadhana, Asana stability, Dharma, Arjuna, right age for sadhana, monthly cycles, Gandhari"
 category: "Spiritual Teachings and Philosophy"
-author: "🗣️ Shri Praveen Radhakrishna"
+author: "🗣️ Shri Praveen Radhakrishnan"
 date: 2026-03-18 00:15:00
 readingTime: 8
 tags:
   - articles
-  - Shri Praveen Radhakrishna
+  - Shri Praveen Radhakrishnan
   - Bhairava
   - Khyapa Parampara
   - Kala Bhairava

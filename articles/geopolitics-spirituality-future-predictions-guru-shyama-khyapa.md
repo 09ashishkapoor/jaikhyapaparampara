@@ -5,7 +5,7 @@ breadcrumbTitle: "World War III and China's Fall"
 description: "Guru Shyama Khyapa says a Third World War will not happen, warns of a food and water crisis, and predicts China will fall through devastating earthquakes."
 metaDescription: "Guru Shyama Khyapa says a Third World War will not happen, warns of a food and water crisis, and predicts China will fall through devastating earthquakes."
 keywords: "Guru Deva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, geopolitics, third world war, food crisis, water crisis, China, earthquakes, Gyanganj, Netaji Subhash Chandra Bose, spiritual predictions, biological war, COVID-19"
-category: "Spiritual Teachings and Philosophy"
+category: "Prophecy and World Events"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-05
 readingTime: 10

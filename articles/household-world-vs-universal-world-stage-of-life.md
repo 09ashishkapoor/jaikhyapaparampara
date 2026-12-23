@@ -6,7 +6,7 @@ description: "Guru Shyama Khyapa contrasts the household world with the universa
 metaDescription: "Guru Shyama Khyapa contrasts the household world with the universal world he says Himalayan sadhaks in Gyanganj control, and cites the Twelve Suns warning."
 keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Shakespeare, universal world, household world, sadhak, Gyanganj, Rabindranath Tagore, Netaji Subhash Chandra Bose, Swami Vivekananda, Dwadash Surya, solar energy"
 category: "Spiritual Teachings and Philosophy"
-author: "??? Gupta Sadhak Shyama Khyapa"
+author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-16 00:01:00
 readingTime: 14
 tags:

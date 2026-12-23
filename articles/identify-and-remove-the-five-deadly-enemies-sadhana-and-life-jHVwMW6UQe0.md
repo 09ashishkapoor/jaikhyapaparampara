@@ -2,15 +2,15 @@
 layout: article
 title: "Identify and Remove the Five Deadly Enemies: Sadhana and Life"
 breadcrumbTitle: "The Five Deadly Enemies in Sadhana"
-description: "Shri Praveen Radhakrishna explains the five categories of deadly enemies as described by Sri Krishna — and how a Kali Sadhaka must identify and neutralize each through either organic action or spiritual surrender, while remaining completely detached from the result."
-keywords: "Shri Praveen Radhakrishna, Bhairava, Khyapa Parampara, Khepa Tradition, five enemies, Stambhan, Kali Sadhana, Simhasana, Bhairava Tattva, Shunyata, Dharma, Sri Krishna Arjuna, enemy removal sadhana"
+description: "Shri Praveen Radhakrishnan explains the five categories of deadly enemies as described by Sri Krishna — and how a Kali Sadhaka must identify and neutralize each through either organic action or spiritual surrender, while remaining completely detached from the result."
+keywords: "Shri Praveen Radhakrishnan, Bhairava, Khyapa Parampara, Khepa Tradition, five enemies, Stambhan, Kali Sadhana, Simhasana, Bhairava Tattva, Shunyata, Dharma, Sri Krishna Arjuna, enemy removal sadhana"
 category: "Spiritual Teachings and Philosophy"
-author: "🗣️ Shri Praveen Radhakrishna"
+author: "🗣️ Shri Praveen Radhakrishnan"
 date: 2026-03-18 01:23:00
 readingTime: 6
 tags:
   - articles
-  - Shri Praveen Radhakrishna
+  - Shri Praveen Radhakrishnan
   - Bhairava
   - Khyapa Parampara
   - Kali Sadhana
@@ -24,7 +24,7 @@ source: |
   <p style="margin-top:0.5rem;"><em>Prepared by Kaliputra-Ashish</em></p>
 ---
 
-In the path of **Kali**, the removal of enemies is not optional. It is a *Dharmic* duty — a test She places before the *Sadhaka* as soon as any measure of power or responsibility is given to them. Shri Praveen Radhakrishna draws from Sri Krishna's teachings in the *Arthashastra* and *Dharmashastra* to identify the five categories of deadly enemies that every *Sadhaka* will encounter, and provides a clear framework for handling them — either through direct, organic action or through complete surrender to the Deity.
+In the path of **Kali**, the removal of enemies is not optional. It is a *Dharmic* duty — a test She places before the *Sadhaka* as soon as any measure of power or responsibility is given to them. Shri Praveen Radhakrishnan draws from Sri Krishna's teachings in the *Arthashastra* and *Dharmashastra* to identify the five categories of deadly enemies that every *Sadhaka* will encounter, and provides a clear framework for handling them — either through direct, organic action or through complete surrender to the Deity.
 
 ### What Is Stambhan in This Context?
 

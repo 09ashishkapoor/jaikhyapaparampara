@@ -2,15 +2,15 @@
 layout: article
 title: "Death of Parents, Detachment from Family in Sadhana"
 breadcrumbTitle: "Death of Parents and Detachment in Sadhana"
-description: "Shri Praveen Radhakrishna addresses one of the most emotionally charged questions in Sadhana: how a Kali Sadhaka must understand and respond to the death of a parent or family member, the real meaning of detachment from the 'nest,' and how Maa Kali — Rudhirapriya, the lover of bloodlines — uses every death as an opportunity for the Sadhaka to rise into the Bhairava of their own lineage."
-keywords: "Shri Praveen Radhakrishna, Bhairava, Khyapa Parampara, Khepa Tradition, Kali Sadhana, Rudhirapriya, bloodline karma, death in Sadhana, detachment, Pashu Vira Divya, Devaki Yashoda, Sri Krishna, Raktabija, Kashi, Kala Bhairava, generational trauma"
+description: "Shri Praveen Radhakrishnan addresses one of the most emotionally charged questions in Sadhana: how a Kali Sadhaka must understand and respond to the death of a parent or family member, the real meaning of detachment from the 'nest,' and how Maa Kali — Rudhirapriya, the lover of bloodlines — uses every death as an opportunity for the Sadhaka to rise into the Bhairava of their own lineage."
+keywords: "Shri Praveen Radhakrishnan, Bhairava, Khyapa Parampara, Khepa Tradition, Kali Sadhana, Rudhirapriya, bloodline karma, death in Sadhana, detachment, Pashu Vira Divya, Devaki Yashoda, Sri Krishna, Raktabija, Kashi, Kala Bhairava, generational trauma"
 category: "Spiritual Teachings and Philosophy"
-author: "🗣️ Shri Praveen Radhakrishna"
+author: "🗣️ Shri Praveen Radhakrishnan"
 date: 2026-03-18 01:10:00
 readingTime: 9
 tags:
   - articles
-  - Shri Praveen Radhakrishna
+  - Shri Praveen Radhakrishnan
   - Bhairava
   - Khyapa Parampara
   - Kali Sadhana
@@ -25,7 +25,7 @@ source: |
   <p style="margin-top:0.5rem;"><em>Prepared by Kaliputra-Ashish</em></p>
 ---
 
-When a Sadhaka loses a parent — a father, a mother, a grandparent — there is often an unspoken confusion: *what does this mean on the path? Should I be detached? Have I been? What does Maa Kali intend by this?* Shri Praveen Radhakrishna received precisely this question from a student who had just lost his father, and uses it as the opening of a teaching that reaches far deeper than grief — into the entire architecture of what **Maa Kali** is when she is called *Rudhirapriya* (lover of the bloodline).
+When a Sadhaka loses a parent — a father, a mother, a grandparent — there is often an unspoken confusion: *what does this mean on the path? Should I be detached? Have I been? What does Maa Kali intend by this?* Shri Praveen Radhakrishnan received precisely this question from a student who had just lost his father, and uses it as the opening of a teaching that reaches far deeper than grief — into the entire architecture of what **Maa Kali** is when she is called *Rudhirapriya* (lover of the bloodline).
 
 ### Maa Kali as Rudhirapriya: The Bloodline Goddess
 

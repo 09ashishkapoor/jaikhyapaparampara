@@ -2,15 +2,15 @@
 layout: article
 title: "The Kaliputra Mission: Skanda Sena, Adya Sena — An Announcement"
 breadcrumbTitle: "The Kaliputra Mission Announced"
-description: "Shri Praveen Radhakrishna announces the Kaliputra Mission and Adya Sena — revealing the story of Sri Anand Thakur, the hidden Adya Kali Vigraham, the progression of Devi's forms, and the grand vision for Her temple that money alone can never enter."
-keywords: "Shri Praveen Radhakrishna, Bhairava, Khyapa Parampara, Khepa Tradition, Kaliputra Mission, Adya Sena, Adya Kali, Anand Thakur, Sri Ramakrishna, Kanda, Thaipusam, Vigraham, Ashta Dhatu, Temple"
+description: "Shri Praveen Radhakrishnan announces the Kaliputra Mission and Adya Sena — revealing the story of Sri Anand Thakur, the hidden Adya Kali Vigraham, the progression of Devi's forms, and the grand vision for Her temple that money alone can never enter."
+keywords: "Shri Praveen Radhakrishnan, Bhairava, Khyapa Parampara, Khepa Tradition, Kaliputra Mission, Adya Sena, Adya Kali, Anand Thakur, Sri Ramakrishna, Kanda, Thaipusam, Vigraham, Ashta Dhatu, Temple"
 category: "Discourses, Questions & Practical Life"
-author: "🗣️ Shri Praveen Radhakrishna"
+author: "🗣️ Shri Praveen Radhakrishnan"
 date: 2026-03-18 00:48:00
 readingTime: 9
 tags:
   - articles
-  - Shri Praveen Radhakrishna
+  - Shri Praveen Radhakrishnan
   - Bhairava
   - Khyapa Parampara
   - Kaliputra Mission
@@ -25,7 +25,7 @@ source: |
   <p style="margin-top:0.5rem;"><em>Prepared by Kaliputra-Ashish</em></p>
 ---
 
-On the auspicious day of **Thaipusam**, taking the command of **Deva Senadhipati Kanda** — the divine commander of celestial armies — Shri Praveen Radhakrishna officially declares the **Kaliputra Mission** and its active arm, the **Adya Sena**. This is not an announcement of a new spiritual group. It is the formal declaration of a civilizational mission: to bring **Ma Adya Kali** home, to spread Her name through every algorithm and every platform, and to ultimately seat Her in a temple where no one — regardless of wealth or status — can buy their way into Her *Garbhagriha* (sanctum sanctorum).
+On the auspicious day of **Thaipusam**, taking the command of **Deva Senadhipati Kanda** — the divine commander of celestial armies — Shri Praveen Radhakrishnan officially declares the **Kaliputra Mission** and its active arm, the **Adya Sena**. This is not an announcement of a new spiritual group. It is the formal declaration of a civilizational mission: to bring **Ma Adya Kali** home, to spread Her name through every algorithm and every platform, and to ultimately seat Her in a temple where no one — regardless of wealth or status — can buy their way into Her *Garbhagriha* (sanctum sanctorum).
 
 ### Sri Anand Thakur and the Hidden Vigraham
 

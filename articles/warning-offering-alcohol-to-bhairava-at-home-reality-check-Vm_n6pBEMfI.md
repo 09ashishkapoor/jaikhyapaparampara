@@ -2,15 +2,15 @@
 layout: article
 title: "Warning: Offering Alcohol to Bhairava at Home — Reality Check"
 breadcrumbTitle: "Offering Alcohol to Bhairava: The Truth"
-description: "Shri Praveen Radhakrishna delivers a direct teaching on the true meaning and sacred contract behind offering Karan (alcohol) or jaggery water to Kala Bhairava at home. He explains what is actually being surrendered, the vow that gets initiated the moment you begin, and the strict conditions required — including a strong warning for those not ready."
-keywords: "Shri Praveen Radhakrishna, Bhairava, Khyapa Parampara, Khepa Tradition, Kala Bhairava, Vatuka Bhairava, offering to Bhairava, Karan offering, Tamasic Guna, Shunyata, Bhairava Sadhana, Smashan Kali, Neelakantha, jaggery water, ritual offering"
+description: "Shri Praveen Radhakrishnan delivers a direct teaching on the true meaning and sacred contract behind offering Karan (alcohol) or jaggery water to Kala Bhairava at home. He explains what is actually being surrendered, the vow that gets initiated the moment you begin, and the strict conditions required — including a strong warning for those not ready."
+keywords: "Shri Praveen Radhakrishnan, Bhairava, Khyapa Parampara, Khepa Tradition, Kala Bhairava, Vatuka Bhairava, offering to Bhairava, Karan offering, Tamasic Guna, Shunyata, Bhairava Sadhana, Smashan Kali, Neelakantha, jaggery water, ritual offering"
 category: "Spiritual Teachings and Philosophy"
-author: "🗣️ Shri Praveen Radhakrishna"
+author: "🗣️ Shri Praveen Radhakrishnan"
 date: 2026-03-18 01:15:00
 readingTime: 8
 tags:
   - articles
-  - Shri Praveen Radhakrishna
+  - Shri Praveen Radhakrishnan
   - Bhairava
   - Khyapa Parampara
   - Kala Bhairava
@@ -25,7 +25,7 @@ source: |
   <p style="margin-top:0.5rem;"><em>Prepared by Kaliputra-Ashish</em></p>
 ---
 
-Many practitioners who encounter the image of **Kala Bhairava** in temples — flanked by skulls and dogs, with offerings of liquor at his feet — carry a question home: *can I offer Karan (alcohol) at my own altar?* The question is legitimate. The assumption behind it, however, is almost always incomplete. Shri Praveen Radhakrishna clears the ground — bluntly, directly, with warnings that must be read before a single drop is poured.
+Many practitioners who encounter the image of **Kala Bhairava** in temples — flanked by skulls and dogs, with offerings of liquor at his feet — carry a question home: *can I offer Karan (alcohol) at my own altar?* The question is legitimate. The assumption behind it, however, is almost always incomplete. Shri Praveen Radhakrishnan clears the ground — bluntly, directly, with warnings that must be read before a single drop is poured.
 
 ### First Principle: The Deity Must Come Home
 

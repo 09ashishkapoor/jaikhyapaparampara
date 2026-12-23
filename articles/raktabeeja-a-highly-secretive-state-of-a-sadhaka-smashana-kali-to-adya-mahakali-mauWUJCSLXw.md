@@ -2,15 +2,15 @@
 layout: article
 title: "Raktabija: A Highly Secretive State of a Sadhaka — From Smashana Kali to Adya Mahakali"
 breadcrumbTitle: "Raktabija: Smashana Kali to Adya Mahakali"
-description: "Shri Praveen Radhakrishna unveils the hidden spiritual meaning of Raktabija as the powerful Sadhaka state — explaining how Smashana Kali guides the aspirant from worldly achievement to cosmic purpose, with Karna's story as the supreme lesson of the Tiger Tattva."
-keywords: "Shri Praveen Radhakrishna, Bhairava, Khyapa Parampara, Khepa Tradition, Raktabija, Smashana Kali, Adya Mahakali, Ma Durga, Vriddha Mata, Karna, Mahabharata, Tiger Tattva, Lion Tattva, Simhasana, Khappar, Sadhana"
+description: "Shri Praveen Radhakrishnan unveils the hidden spiritual meaning of Raktabija as the powerful Sadhaka state — explaining how Smashana Kali guides the aspirant from worldly achievement to cosmic purpose, with Karna's story as the supreme lesson of the Tiger Tattva."
+keywords: "Shri Praveen Radhakrishnan, Bhairava, Khyapa Parampara, Khepa Tradition, Raktabija, Smashana Kali, Adya Mahakali, Ma Durga, Vriddha Mata, Karna, Mahabharata, Tiger Tattva, Lion Tattva, Simhasana, Khappar, Sadhana"
 category: "Spiritual Teachings and Philosophy"
-author: "🗣️ Shri Praveen Radhakrishna"
+author: "🗣️ Shri Praveen Radhakrishnan"
 date: 2026-03-18 01:04:00
 readingTime: 8
 tags:
   - articles
-  - Shri Praveen Radhakrishna
+  - Shri Praveen Radhakrishnan
   - Bhairava
   - Khyapa Parampara
   - Raktabija
@@ -26,7 +26,7 @@ source: |
   <p style="margin-top:0.5rem;"><em>Prepared by Kaliputra-Ashish</em></p>
 ---
 
-**Raktabija** is commonly understood as a demon from the *Devi Mahatmya* — one whom **Ma Durga** could not slay because every drop of his blood that hit the ground birthed a thousand more warriors. The popular narrative stops there. But for a *Sadhaka* of **Ma Adya Maha Kali**, the story of Raktabija is not the story of a villain being defeated. It is the story of the most powerful Sadhaka in creation being *redirected* — from the highest Rajasic achievement to the highest cosmic purpose. Shri Praveen Radhakrishna opens this teaching with a remarkable declaration: Raktabija is not dead. He is you.
+**Raktabija** is commonly understood as a demon from the *Devi Mahatmya* — one whom **Ma Durga** could not slay because every drop of his blood that hit the ground birthed a thousand more warriors. The popular narrative stops there. But for a *Sadhaka* of **Ma Adya Maha Kali**, the story of Raktabija is not the story of a villain being defeated. It is the story of the most powerful Sadhaka in creation being *redirected* — from the highest Rajasic achievement to the highest cosmic purpose. Shri Praveen Radhakrishnan opens this teaching with a remarkable declaration: Raktabija is not dead. He is you.
 
 ### The Raktabija Within Every Sadhaka
 

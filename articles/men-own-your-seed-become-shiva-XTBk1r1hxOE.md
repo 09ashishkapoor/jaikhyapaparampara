@@ -2,16 +2,16 @@
 layout: article
 title: "Mahakala Bhairava: Own the Seed and Become Shiva"
 breadcrumbTitle: "Own Your Seed: Become Shiva"
-description: "Shri Praveen Radhakrishna on Adhya Mahakali as the highest form of Shiva, Mahakala Bhairava, liberating the seed, and Smashan as Devi's welcome."
-metaDescription: "Shri Praveen Radhakrishna on Adhya Mahakali as the highest form of Shiva, Mahakala Bhairava, liberating the seed, and Smashan as Devi's welcome."
-keywords: "Shri Praveen Radhakrishna, Bhairava, Khyapa Parampara, Khepa Tradition, Mahakala, Kala Bhairava, Mahakala Bhairava, Adhya Mahakali, Adhya Kali Stava, Ardhanarishvara, Raktabija, Smashan Kali, seed liberation, Shunyata, Kashi, Moksha Dwar, Linga Rupini, bloodline"
+description: "Shri Praveen Radhakrishnan on Adhya Mahakali as the highest form of Shiva, Mahakala Bhairava, liberating the seed, and Smashan as Devi's welcome."
+metaDescription: "Shri Praveen Radhakrishnan on Adhya Mahakali as the highest form of Shiva, Mahakala Bhairava, liberating the seed, and Smashan as Devi's welcome."
+keywords: "Shri Praveen Radhakrishnan, Bhairava, Khyapa Parampara, Khepa Tradition, Mahakala, Kala Bhairava, Mahakala Bhairava, Adhya Mahakali, Adhya Kali Stava, Ardhanarishvara, Raktabija, Smashan Kali, seed liberation, Shunyata, Kashi, Moksha Dwar, Linga Rupini, bloodline"
 category: "Spiritual Teachings and Philosophy"
-author: "🗣️ Shri Praveen Radhakrishna"
+author: "🗣️ Shri Praveen Radhakrishnan"
 date: 2026-03-18 01:13:00
 readingTime: 11
 tags:
   - articles
-  - Shri Praveen Radhakrishna
+  - Shri Praveen Radhakrishnan
   - Bhairava
   - Khyapa Parampara
   - Mahakala
@@ -27,7 +27,7 @@ source: |
   <p style="margin-top:0.5rem;"><em>Prepared by Kaliputra-Ashish</em></p>
 ---
 
-**Adhya Mahakali** is not merely the highest form of the Goddess. She is the highest form of **Shiva** itself. This is the core revelation of this teaching — and everything that follows flows from understanding what stands beneath Her right foot: the Immovable Center of the Universe and the Unstoppable Force, two supreme expressions of Shiva, converging into absolute *Shunyata* (zero) to empower Her single step forward. Shri Praveen Radhakrishna moves from this theological pinnacle to a deeply practical teaching on owning the spiritual seed, liberating the bloodline, and understanding the *Smashan* (cremation ground) as Devi's invitation rather than Her punishment.
+**Adhya Mahakali** is not merely the highest form of the Goddess. She is the highest form of **Shiva** itself. This is the core revelation of this teaching — and everything that follows flows from understanding what stands beneath Her right foot: the Immovable Center of the Universe and the Unstoppable Force, two supreme expressions of Shiva, converging into absolute *Shunyata* (zero) to empower Her single step forward. Shri Praveen Radhakrishnan moves from this theological pinnacle to a deeply practical teaching on owning the spiritual seed, liberating the bloodline, and understanding the *Smashan* (cremation ground) as Devi's invitation rather than Her punishment.
 
 ### From Ma Bhuvaneshwari to Adhya: The Ascent Through the Mahavidyas
 

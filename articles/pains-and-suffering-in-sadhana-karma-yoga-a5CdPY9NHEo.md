@@ -2,15 +2,15 @@
 layout: article
 title: "Pains and Suffering in Sadhana: The True Meaning of Karma Yoga"
 breadcrumbTitle: "Suffering in Sadhana and Karma Yoga"
-description: "Shri Praveen Radhakrishna explains the depth of Karma Yoga through the stories of Murugan's sacrifice, Karna's unfulfilled purpose, and two real-life devotees — revealing that your suffering is a code you are meant to solve for thousands."
-keywords: "Shri Praveen Radhakrishna, Bhairava, Khyapa Parampara, Khepa Tradition, Karma Yoga, suffering in Sadhana, Murugan, Kartikeya, Karna, Gyana Phala, Adya Kali, Kaliputra, Sampradaya"
+description: "Shri Praveen Radhakrishnan explains the depth of Karma Yoga through the stories of Murugan's sacrifice, Karna's unfulfilled purpose, and two real-life devotees — revealing that your suffering is a code you are meant to solve for thousands."
+keywords: "Shri Praveen Radhakrishnan, Bhairava, Khyapa Parampara, Khepa Tradition, Karma Yoga, suffering in Sadhana, Murugan, Kartikeya, Karna, Gyana Phala, Adya Kali, Kaliputra, Sampradaya"
 category: "Spiritual Teachings and Philosophy"
-author: "🗣️ Shri Praveen Radhakrishna"
+author: "🗣️ Shri Praveen Radhakrishnan"
 date: 2026-03-18 00:56:00
 readingTime: 9
 tags:
   - articles
-  - Shri Praveen Radhakrishna
+  - Shri Praveen Radhakrishnan
   - Bhairava
   - Khyapa Parampara
   - Karma Yoga
@@ -25,7 +25,7 @@ source: |
   <p style="margin-top:0.5rem;"><em>Prepared by Kaliputra-Ashish</em></p>
 ---
 
-The subject of suffering in *Sadhana* — the question of why pain, disappointment, and seeming injustice persist even for those on the spiritual path — leads directly to the heart of *Karma Yoga*. Shri Praveen Radhakrishna opens this teaching through a single line from a beloved Tamil song about Lord Murugan: *"Kani kendra manam nondha Muruga"* — "Murugan, whose heart was saddened by the Fruit." Three meanings rest in this phrase, and the third is the teaching.
+The subject of suffering in *Sadhana* — the question of why pain, disappointment, and seeming injustice persist even for those on the spiritual path — leads directly to the heart of *Karma Yoga*. Shri Praveen Radhakrishnan opens this teaching through a single line from a beloved Tamil song about Lord Murugan: *"Kani kendra manam nondha Muruga"* — "Murugan, whose heart was saddened by the Fruit." Three meanings rest in this phrase, and the third is the teaching.
 
 ### Three Meanings of a Single Line
 

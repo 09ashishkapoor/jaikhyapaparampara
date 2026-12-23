@@ -2,16 +2,16 @@
 layout: article
 title: "Living Death: How Bhairava Detaches the Atma While Alive"
 breadcrumbTitle: "Bhairava and Living Death"
-description: "Shri Praveen Radhakrishna explains 'living death': how Bhairava takes control of the Atma while the body lives, and the radical, ruleless Khepa path to Devi."
-metaDescription: "Shri Praveen Radhakrishna explains 'living death': how Bhairava takes control of the Atma while the body lives, and the radical, ruleless Khepa path to Devi."
-keywords: "Shri Praveen Radhakrishna, Bhairava, Khyapa Parampara, Khepa Tradition, Living Death, Atma, Kali, Bama Khepa, Shama Khepa, Kshetrapala, Kundalini, Hyderabad Satsang, Bhog Mukti Moksha, Adya Kali, Trishna, cosmic surgeon"
+description: "Shri Praveen Radhakrishnan explains 'living death': how Bhairava takes control of the Atma while the body lives, and the radical, ruleless Khepa path to Devi."
+metaDescription: "Shri Praveen Radhakrishnan explains 'living death': how Bhairava takes control of the Atma while the body lives, and the radical, ruleless Khepa path to Devi."
+keywords: "Shri Praveen Radhakrishnan, Bhairava, Khyapa Parampara, Khepa Tradition, Living Death, Atma, Kali, Bama Khepa, Shama Khepa, Kshetrapala, Kundalini, Hyderabad Satsang, Bhog Mukti Moksha, Adya Kali, Trishna, cosmic surgeon"
 category: "Spiritual Teachings and Philosophy"
-author: "🗣️ Shri Praveen Radhakrishna"
+author: "🗣️ Shri Praveen Radhakrishnan"
 date: 2026-03-18 01:32:00
 readingTime: 11
 tags:
   - articles
-  - Shri Praveen Radhakrishna
+  - Shri Praveen Radhakrishnan
   - Bhairava
   - Khyapa Parampara
   - Kali
@@ -27,7 +27,7 @@ source: |
   <p style="margin-top:0.5rem;"><em>Prepared by Kaliputra-Ashish</em></p>
 ---
 
-**Bhairava** is not merely a fierce deity to be invoked for protection or boons. At the heart of Bhairava *Sadhana* (spiritual practice) lies a process far more radical — a "living death" in which Bhairava takes control of the seeker's *Atma* (soul) while the physical body is still fully alive, detaching it from the timeline of *Brahma*'s design and aligning it exclusively to the path of Devi. This understanding was the central teaching of the Hyderabad Satsang held on October 19th, 2025, where Shri Praveen Radhakrishna explored Bhairava's iconography, the nature of the *Khepa Parampara* (tradition of divine madness), and the foundational doctrine of *Bhog se Mukti se Moksha* — liberation through experience.
+**Bhairava** is not merely a fierce deity to be invoked for protection or boons. At the heart of Bhairava *Sadhana* (spiritual practice) lies a process far more radical — a "living death" in which Bhairava takes control of the seeker's *Atma* (soul) while the physical body is still fully alive, detaching it from the timeline of *Brahma*'s design and aligning it exclusively to the path of Devi. This understanding was the central teaching of the Hyderabad Satsang held on October 19th, 2025, where Shri Praveen Radhakrishnan explored Bhairava's iconography, the nature of the *Khepa Parampara* (tradition of divine madness), and the foundational doctrine of *Bhog se Mukti se Moksha* — liberation through experience.
 
 ### Who Is Bhairava? The Emotion Within the Deity
 

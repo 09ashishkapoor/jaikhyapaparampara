@@ -5,7 +5,7 @@ breadcrumbTitle: "Journey to Tarapith"
 description: "Gurubaba Shyama Khyapa travels to Tarapith with 20 devotees during COVID, calls the pandemic an act of God, and plans a Shanti Yagya at Tara Maa's temple."
 metaDescription: "Gurubaba Shyama Khyapa travels to Tarapith with 20 devotees during COVID, calls the pandemic an act of God, and plans a Shanti Yagya at Tara Maa's temple."
 keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Tarapith, Tara Maa, COVID-19, journey, rituals"
-category: "Spiritual Teachings and Philosophy"
+category: "Sacred Places and Pilgrimage"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-14 10:04:00
 readingTime: 3

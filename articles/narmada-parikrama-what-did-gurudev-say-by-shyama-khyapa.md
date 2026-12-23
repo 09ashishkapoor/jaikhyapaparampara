@@ -159,9 +159,7 @@ source: |
 <span class="speech-text" style="display:block;margin-top:0.5rem;">Salutations, my son.</span>
 </div>
 
-</div>
 
-</div>
 
 <p><strong>Chandan:</strong> Everyone has their own path. You do your work, they do theirs. No one disturbs anyone. If you make a mistake, they might guide you, but otherwise, you are free to worship your own deity. The main thing is to perform worship. In Hinduism, that is the most important thing.</p>
 

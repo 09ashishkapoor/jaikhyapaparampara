@@ -2,15 +2,15 @@
 layout: article
 title: "Clarifications on the Ranveer Incident — Skanda's Compassion, Surrender, and the Sacred Womb"
 breadcrumbTitle: "Skanda's Compassion and the Sacred Womb"
-description: "Shri Praveen Radhakrishna clarifies his previous video on the Ranveer Allahbadia controversy — exploring Skanda's deep compassion, the path of surrender, Sri Krishna as Maa Kali, and the urgent spiritual message about honouring every woman's womb."
-keywords: "Shri Praveen Radhakrishna, Bhairava, Khyapa Parampara, Khepa Tradition, Skanda, Ma Kali, Sharanagati, Ma Kamakhya, Panchali, Sri Krishna, Nimitta Shastra, Soorapadman, Arunagirinathar, Brihannala"
+description: "Shri Praveen Radhakrishnan clarifies his previous video on the Ranveer Allahbadia controversy — exploring Skanda's deep compassion, the path of surrender, Sri Krishna as Maa Kali, and the urgent spiritual message about honouring every woman's womb."
+keywords: "Shri Praveen Radhakrishnan, Bhairava, Khyapa Parampara, Khepa Tradition, Skanda, Ma Kali, Sharanagati, Ma Kamakhya, Panchali, Sri Krishna, Nimitta Shastra, Soorapadman, Arunagirinathar, Brihannala"
 category: "Discourses, Questions & Practical Life"
-author: "🗣️ Shri Praveen Radhakrishna"
+author: "🗣️ Shri Praveen Radhakrishnan"
 date: 2026-03-18 00:50:00
 readingTime: 9
 tags:
   - articles
-  - Shri Praveen Radhakrishna
+  - Shri Praveen Radhakrishnan
   - Bhairava
   - Khyapa Parampara
   - Skanda
@@ -25,7 +25,7 @@ source: |
   <p style="margin-top:0.5rem;"><em>Prepared by Kaliputra-Ashish</em></p>
 ---
 
-Following the previous video on the Ranveer Allahbadia controversy and the role of Deva Senapati **Skanda**, a significant question arose in the comments: *If Skanda has marked you, are you finished? Is there any escape?* This video from Shri Praveen Radhakrishna is his direct answer — and he uses it to go deeper into several layers the previous video could not accommodate: the true nature of Skanda's compassion, the path of *Sharanagati* (complete surrender), the real deity behind Ranveer's spiritual identity, and — most urgently — a powerful teaching on the divine sanctity of every woman's womb.
+Following the previous video on the Ranveer Allahbadia controversy and the role of Deva Senapati **Skanda**, a significant question arose in the comments: *If Skanda has marked you, are you finished? Is there any escape?* This video from Shri Praveen Radhakrishnan is his direct answer — and he uses it to go deeper into several layers the previous video could not accommodate: the true nature of Skanda's compassion, the path of *Sharanagati* (complete surrender), the real deity behind Ranveer's spiritual identity, and — most urgently — a powerful teaching on the divine sanctity of every woman's womb.
 
 ### Skanda's Compassion — The Lesson from the Soorapadman Episode
 

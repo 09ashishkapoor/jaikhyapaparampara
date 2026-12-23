@@ -2,16 +2,16 @@
 layout: article
 title: "Past Life Desires: Bloodline, Partner and Kids"
 breadcrumbTitle: "Past Life Desires and Bloodline"
-description: "Shri Praveen Radhakrishna shows how past-life and ancestral desires shape bloodlines, the choice of partner and children, and how Adya Maha Kali resolves them."
-metaDescription: "Shri Praveen Radhakrishna shows how past-life and ancestral desires shape bloodlines, the choice of partner and children, and how Adya Maha Kali resolves them."
-keywords: "Shri Praveen Radhakrishna, Bhairava, Khyapa Parampara, Khepa Tradition, past life desires, bloodline karma, ancestors, Karana Sharira, Adya Maha Kali, children sadhana, choosing a partner, Pitru Dosha, Yakshini Sadhana, Sadhana"
+description: "Shri Praveen Radhakrishnan shows how past-life and ancestral desires shape bloodlines, the choice of partner and children, and how Adya Maha Kali resolves them."
+metaDescription: "Shri Praveen Radhakrishnan shows how past-life and ancestral desires shape bloodlines, the choice of partner and children, and how Adya Maha Kali resolves them."
+keywords: "Shri Praveen Radhakrishnan, Bhairava, Khyapa Parampara, Khepa Tradition, past life desires, bloodline karma, ancestors, Karana Sharira, Adya Maha Kali, children sadhana, choosing a partner, Pitru Dosha, Yakshini Sadhana, Sadhana"
 category: "Spiritual Teachings and Philosophy"
-author: "🗣️ Shri Praveen Radhakrishna"
+author: "🗣️ Shri Praveen Radhakrishnan"
 date: 2026-03-18 01:06:00
 readingTime: 9
 tags:
   - articles
-  - Shri Praveen Radhakrishna
+  - Shri Praveen Radhakrishnan
   - Bhairava
   - Khyapa Parampara
   - past life
@@ -26,7 +26,7 @@ source: |
   <p style="margin-top:0.5rem;"><em>Prepared by Kaliputra-Ashish</em></p>
 ---
 
-Within every human being, there are voices that do not belong to this lifetime. They push the seeker toward careers, identities, and forms of recognition that make no rational sense — yet refuse to go quiet. These whispers are the unfinished business of ancestors and past-life selves, operating through what the tradition calls the *Karana Sharira* (the causal body). **Ma Adya Maha Kali**, as the master of bloodlines and the Mother of Creation, holds every answer about why these voices emerge and what the spiritually awake Sadhaka must do to resolve them. In this teaching, Shri Praveen Radhakrishna opens his own life as the instruction.
+Within every human being, there are voices that do not belong to this lifetime. They push the seeker toward careers, identities, and forms of recognition that make no rational sense — yet refuse to go quiet. These whispers are the unfinished business of ancestors and past-life selves, operating through what the tradition calls the *Karana Sharira* (the causal body). **Ma Adya Maha Kali**, as the master of bloodlines and the Mother of Creation, holds every answer about why these voices emerge and what the spiritually awake Sadhaka must do to resolve them. In this teaching, Shri Praveen Radhakrishnan opens his own life as the instruction.
 
 ### The Childhood Desire for the Uniform
 

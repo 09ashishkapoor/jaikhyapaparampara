@@ -2,16 +2,16 @@
 layout: article
 title: "Adya Kalika Part 2: Daksha Prajapati's Daughters and Maya"
 breadcrumbTitle: "Adya Kalika (Part 2)"
-description: "Shri Praveen Radhakrishna explores Adya as the architect of the Shakti Pithas and maps Daksha Prajapati's daughters as inner stages for cutting maya."
-metaDescription: "Shri Praveen Radhakrishna explores Adya as the architect of the Shakti Pithas and maps Daksha Prajapati's daughters as inner stages for cutting maya."
-keywords: "Shri Praveen Radhakrishna, Bhairava, Khyapa Parampara, Khepa Tradition, Adya Kalika, Adya Kali, Swarnakarshana Bhairava, Shakti Pithas, Param Porul, Guru Bhairava, Prana Pratishtha, Vigraha, Vama Marga, Vamachara, Dakshinachara, Daksha Prajapati, Daughters of Daksha, Maya, Yantra, Swaha, Agni, Homa, Kamakhya, Tara, tree-Guru, grand architect"
+description: "Shri Praveen Radhakrishnan explores Adya as the architect of the Shakti Pithas and maps Daksha Prajapati's daughters as inner stages for cutting maya."
+metaDescription: "Shri Praveen Radhakrishnan explores Adya as the architect of the Shakti Pithas and maps Daksha Prajapati's daughters as inner stages for cutting maya."
+keywords: "Shri Praveen Radhakrishnan, Bhairava, Khyapa Parampara, Khepa Tradition, Adya Kalika, Adya Kali, Swarnakarshana Bhairava, Shakti Pithas, Param Porul, Guru Bhairava, Prana Pratishtha, Vigraha, Vama Marga, Vamachara, Dakshinachara, Daksha Prajapati, Daughters of Daksha, Maya, Yantra, Swaha, Agni, Homa, Kamakhya, Tara, tree-Guru, grand architect"
 category: "Spiritual Teachings and Philosophy"
-author: "??? Shri Praveen Radhakrishna"
+author: "🗣️ Shri Praveen Radhakrishnan"
 date: 2026-03-18 00:29:00
 readingTime: 9
 tags:
   - articles
-  - Shri Praveen Radhakrishna
+  - Shri Praveen Radhakrishnan
   - Bhairava
   - Khyapa Parampara
   - Kali

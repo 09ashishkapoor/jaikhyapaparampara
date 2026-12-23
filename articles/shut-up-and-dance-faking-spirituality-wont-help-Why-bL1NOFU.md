@@ -2,16 +2,16 @@
 layout: article
 title: "Girish Ghosh: Sri Ramakrishna's 12th Ochre Robe"
 breadcrumbTitle: "Girish Ghosh and Ramakrishna"
-description: "Shri Praveen Radhakrishna reads the life of Girish Ghosh, the playwright Sri Ramakrishna gave the 12th ochre robe, as proof that surrender beats performance."
-metaDescription: "Shri Praveen Radhakrishna reads the life of Girish Ghosh, the playwright Sri Ramakrishna gave the 12th ochre robe, as proof that surrender beats performance."
-keywords: "Shri Praveen Radhakrishna, Bhairava, Khyapa Parampara, Khepa Tradition, Girish Ghosh, Sri Ramakrishna Paramahansa, Bhairava Tattva, Sakama, Nishkama, Nati Binodini, Power of Attorney, ochre robe, Guru surrender, Kali Sadhana, identity crisis"
+description: "Shri Praveen Radhakrishnan reads the life of Girish Ghosh, the playwright Sri Ramakrishna gave the 12th ochre robe, as proof that surrender beats performance."
+metaDescription: "Shri Praveen Radhakrishnan reads the life of Girish Ghosh, the playwright Sri Ramakrishna gave the 12th ochre robe, as proof that surrender beats performance."
+keywords: "Shri Praveen Radhakrishnan, Bhairava, Khyapa Parampara, Khepa Tradition, Girish Ghosh, Sri Ramakrishna Paramahansa, Bhairava Tattva, Sakama, Nishkama, Nati Binodini, Power of Attorney, ochre robe, Guru surrender, Kali Sadhana, identity crisis"
 category: "Spiritual Teachings and Philosophy"
-author: "🗣️ Shri Praveen Radhakrishna"
+author: "🗣️ Shri Praveen Radhakrishnan"
 date: 2026-03-18 01:14:00
 readingTime: 8
 tags:
   - articles
-  - Shri Praveen Radhakrishna
+  - Shri Praveen Radhakrishnan
   - Bhairava
   - Khyapa Parampara
   - Girish Ghosh
@@ -25,7 +25,7 @@ source: |
   <p style="margin-top:0.5rem;"><em>Prepared by Kaliputra-Ashish</em></p>
 ---
 
-About 200 years ago, a boisterous, rum-drinking, theater-obsessed Bengali playwright and his eccentric relationship with **Sri Ramakrishna Paramahansa** were set down as a time capsule — specifically for us, in 2025, in the middle of our collective identity crisis. Shri Praveen Radhakrishna opens this capsule and reads its contents: *spirituality is box-less, surrender is the fastest path, and the ochre robe may find someone who never once sat in formal meditation.*
+About 200 years ago, a boisterous, rum-drinking, theater-obsessed Bengali playwright and his eccentric relationship with **Sri Ramakrishna Paramahansa** were set down as a time capsule — specifically for us, in 2025, in the middle of our collective identity crisis. Shri Praveen Radhakrishnan opens this capsule and reads its contents: *spirituality is box-less, surrender is the fastest path, and the ochre robe may find someone who never once sat in formal meditation.*
 
 ### Who Was Sri Girish Ghosh?
 

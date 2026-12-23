@@ -4,14 +4,14 @@ title: "Shama Khepa: Saptarishi and Smashan Bhairav of Tarapith"
 breadcrumbTitle: "Shama Khepa: Smashan Bhairav"
 description: "The life of Gupt Sadhak Shama Khepa: a law-firm owner who walked out of Pashupatinath, meditated on Tarapith's pyres and was initiated by Bama Khepa."
 metaDescription: "The life of Gupt Sadhak Shama Khepa: a law-firm owner who walked out of Pashupatinath, meditated on Tarapith's pyres and was initiated by Bama Khepa."
-keywords: "Shri Praveen Radhakrishna, Bhairava, Khyapa Parampara, Khepa Tradition, Shama Khepa, Bama Khepa, Gupt Sadhak, Smashan Sadhana, Tarapith, Ugra Tara, Adya Kali, Guru Parampara, Saptarishi, Smashan Bhairav"
+keywords: "Shri Praveen Radhakrishnan, Bhairava, Khyapa Parampara, Khepa Tradition, Shama Khepa, Bama Khepa, Gupt Sadhak, Smashan Sadhana, Tarapith, Ugra Tara, Adya Kali, Guru Parampara, Saptarishi, Smashan Bhairav"
 category: "Guru Stories and Devotee Lives"
-author: "🗣️ Shri Praveen Radhakrishna"
+author: "🗣️ Shri Praveen Radhakrishnan"
 date: 2026-03-18 01:31:00
 readingTime: 8
 tags:
   - articles
-  - Shri Praveen Radhakrishna
+  - Shri Praveen Radhakrishnan
   - Bhairava
   - Khyapa Parampara
   - Shama Khepa
@@ -25,7 +25,7 @@ source: |
   <p style="margin-top:0.5rem;"><em>Prepared by Kaliputra-Ashish</em></p>
 ---
 
-Every great *Parampara* (lineage) carries within it stories that are not merely biographical — they are maps. The life of Shri Praveen Radhakrishna's Guru, known as **Gupt Sadhak Shama Khepa**, is such a map: a life that moved from extraordinary worldly success to the burning grounds of Tarapith, and culminated in a direct initiation by **Sri Bama Khepa** himself. This is that story, as told by Shri Praveen.
+Every great *Parampara* (lineage) carries within it stories that are not merely biographical — they are maps. The life of Shri Praveen Radhakrishnan's Guru, known as **Gupt Sadhak Shama Khepa**, is such a map: a life that moved from extraordinary worldly success to the burning grounds of Tarapith, and culminated in a direct initiation by **Sri Bama Khepa** himself. This is that story, as told by Shri Praveen.
 
 ### The Businessman at Pashupatinath
 

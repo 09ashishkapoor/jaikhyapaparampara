@@ -2,15 +2,15 @@
 layout: article
 title: "Narasimha in Kali Sadhana: Without Bhairava?"
 breadcrumbTitle: "Narasimha in Kali Sadhana"
-description: "Shri Praveen Radhakrishna explores the deep cosmic connection between Swami Narasimha and Maa Kali through the lens of Nimitta Kali, the Kali Sahasranama, and the story of Prahlada — revealing that Narasimha devotees need not abandon their path to find Devi."
-keywords: "Shri Praveen Radhakrishna, Bhairava, Khyapa Parampara, Khepa Tradition, Narasimha, Kali Sadhana, Nimitta Kali, Prahlada, Kayadu, Pratyangira, Kakara Varna Sarvangi, Narasimhi, Sarabha, Hiranyakashipu, Kali Sahasranama"
+description: "Shri Praveen Radhakrishnan explores the deep cosmic connection between Swami Narasimha and Maa Kali through the lens of Nimitta Kali, the Kali Sahasranama, and the story of Prahlada — revealing that Narasimha devotees need not abandon their path to find Devi."
+keywords: "Shri Praveen Radhakrishnan, Bhairava, Khyapa Parampara, Khepa Tradition, Narasimha, Kali Sadhana, Nimitta Kali, Prahlada, Kayadu, Pratyangira, Kakara Varna Sarvangi, Narasimhi, Sarabha, Hiranyakashipu, Kali Sahasranama"
 category: "Spiritual Teachings and Philosophy"
-author: "🗣️ Shri Praveen Radhakrishna"
+author: "🗣️ Shri Praveen Radhakrishnan"
 date: 2026-03-18 01:19:00
 readingTime: 6
 tags:
   - articles
-  - Shri Praveen Radhakrishna
+  - Shri Praveen Radhakrishnan
   - Bhairava
   - Khyapa Parampara
   - Narasimha
@@ -24,7 +24,7 @@ source: |
   <p style="margin-top:0.5rem;"><em>Prepared by Kaliputra-Ashish</em></p>
 ---
 
-Among the *Sadhakas* who have reached out to Shri Praveen Radhakrishna are many from the **Narasimha Kula** — devotees of **Swami Narasimhadeva**, the fierce Lion-Man Avatar of **Maha Vishnu**. Their questions are sincere: Must they take up Bhairava Sadhana to progress toward **Maa Kali**? And what is the true cosmic relationship between Narasimha and Kali? This teaching answers both questions through the doctrine of **Nimitta Kali** and a deep reading of the Kali *Sahasranama* (thousand names).
+Among the *Sadhakas* who have reached out to Shri Praveen Radhakrishnan are many from the **Narasimha Kula** — devotees of **Swami Narasimhadeva**, the fierce Lion-Man Avatar of **Maha Vishnu**. Their questions are sincere: Must they take up Bhairava Sadhana to progress toward **Maa Kali**? And what is the true cosmic relationship between Narasimha and Kali? This teaching answers both questions through the doctrine of **Nimitta Kali** and a deep reading of the Kali *Sahasranama* (thousand names).
 
 ### Follow the Madman of One Form
 

@@ -170,7 +170,6 @@ source: |
 <span class="speech-text" style="display:block;margin-top:0.5rem;">You were listening to the words of Sri Sri Syamakhapa. Please let us know how you liked it. To hear more, subscribe, like, and share. To contact Gurudev, please WhatsApp your name, location, and phone number between 10 AM and 6 PM at 8080539595. Gurudev will call you back as soon as possible. Pranam to Gurudev, and wishing you all his blessings. Stay well. Namaskar.</span>
 </div>
 <span class="speech-text" style="display:block;margin-top:0.5rem;">Salutations to the venerable Sri Sri Gupta Sadhak Syamakhapa. Greetings from Shanti Kunj. Let us begin our program by listening to the invaluable words of our Guru.</span>
-</div>
 
 <div class="speaker-block" style="margin-bottom:2rem;border-left:3px solid var(--accent-color);padding-left:1.5rem;">
 <span class="speaker-name" style="font-weight:700;color:var(--accent-bright);margin-right:0.5rem;text-transform:uppercase;letter-spacing:1px;font-size:1rem;">Disciple:</span>

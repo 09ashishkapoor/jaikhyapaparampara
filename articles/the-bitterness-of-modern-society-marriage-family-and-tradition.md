@@ -5,7 +5,7 @@ breadcrumbTitle: "Modern Marriage Crisis"
 description: "Gurubaba Shyama Khyapa says 70 to 80 of every 100 marriage cases brought to him end in divorce, blaming lost horoscope matching, Gotra checks and sacred ritual."
 metaDescription: "Gurubaba Shyama Khyapa says 70 to 80 of every 100 marriage cases brought to him end in divorce, blaming lost horoscope matching, Gotra checks and sacred ritual."
 keywords: "Guru Deva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, marriage crisis, divorce epidemic, family breakdown, tradition, modern society decay, horoscope matching"
-category: "Spiritual Teachings and Philosophy"
+category: "Discourses, Questions & Practical Life"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-05
 readingTime: 32

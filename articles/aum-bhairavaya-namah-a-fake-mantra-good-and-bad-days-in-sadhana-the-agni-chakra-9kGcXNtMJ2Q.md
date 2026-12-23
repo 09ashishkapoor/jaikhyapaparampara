@@ -2,16 +2,16 @@
 layout: article
 title: "Om Bhairavaya Namaha: A Valid Nama Japa, Not Fake"
 breadcrumbTitle: "Om Bhairavaya Namaha"
-description: "Shri Praveen Radhakrishna settles the Om Bhairavaya Namaha debate, why visualization matters, and how the inner Agni Chakra burns karma instead of venting it."
-metaDescription: "Shri Praveen Radhakrishna settles the Om Bhairavaya Namaha debate, why visualization matters, and how the inner Agni Chakra burns karma instead of venting it."
-keywords: "Shri Praveen Radhakrishna, Bhairava, Khyapa Parampara, Khepa Tradition, Om Bhairavaya Namaha, Aum Bhairavaya Namah, Nama Japa, visualization, mantra, Procedural Collapse, Fifth Head, Brahma, Shiva, Sri Krishna, Swarna Akarshana Bhairava, Kala Bhairava, Batuka Bhairava, Samsara, karma, Agni Chakra, Homa Chakra, Samudra Manthan, Sankalpa, Garbhagriha, Maa Adhya, Maa Kali, Vana Durga, Krim"
+description: "Shri Praveen Radhakrishnan settles the Om Bhairavaya Namaha debate, why visualization matters, and how the inner Agni Chakra burns karma instead of venting it."
+metaDescription: "Shri Praveen Radhakrishnan settles the Om Bhairavaya Namaha debate, why visualization matters, and how the inner Agni Chakra burns karma instead of venting it."
+keywords: "Shri Praveen Radhakrishnan, Bhairava, Khyapa Parampara, Khepa Tradition, Om Bhairavaya Namaha, Aum Bhairavaya Namah, Nama Japa, visualization, mantra, Procedural Collapse, Fifth Head, Brahma, Shiva, Sri Krishna, Swarna Akarshana Bhairava, Kala Bhairava, Batuka Bhairava, Samsara, karma, Agni Chakra, Homa Chakra, Samudra Manthan, Sankalpa, Garbhagriha, Maa Adhya, Maa Kali, Vana Durga, Krim"
 category: "Discourses, Questions & Practical Life"
-author: "??? Shri Praveen Radhakrishna"
+author: "🗣️ Shri Praveen Radhakrishnan"
 date: 2026-03-18 00:32:00
 readingTime: 8
 tags:
   - articles
-  - Shri Praveen Radhakrishna
+  - Shri Praveen Radhakrishnan
   - Bhairava
   - Khyapa Parampara
   - Nama Japa
@@ -29,7 +29,7 @@ source: |
   <p style="margin-top:0.5rem;"><em>Prepared by Kaliputra-Ashish</em></p>
 ---
 
-In this discourse, Shri Praveen Radhakrishna addresses a controversy around the chant *Om Bhairavaya Namaha*, then uses it as a doorway into deeper instruction: why *Nama Japa* (name-chanting) works, why “form” and visualization stabilize a mantra, and why real progress demands that karma be burned inside the seeker’s own inner *Homa* rather than spilled outward as endless complaint.
+In this discourse, Shri Praveen Radhakrishnan addresses a controversy around the chant *Om Bhairavaya Namaha*, then uses it as a doorway into deeper instruction: why *Nama Japa* (name-chanting) works, why “form” and visualization stabilize a mantra, and why real progress demands that karma be burned inside the seeker’s own inner *Homa* rather than spilled outward as endless complaint.
 
 ### Om Bhairavaya Namaha and the Power of *Nama Japa*
 

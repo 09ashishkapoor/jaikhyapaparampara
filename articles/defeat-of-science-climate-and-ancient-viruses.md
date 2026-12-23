@@ -171,7 +171,6 @@ source: |
 <span class="speaker-name" style="font-weight:700;color:var(--accent-bright);margin-right:0.5rem;text-transform:uppercase;letter-spacing:1px;font-size:1rem;">Guru Shyama Khyapa:</span>
 <span class="speech-text" style="display:block;margin-top:0.5rem;">Alright, then.</span>
 </div>
-</div>
 
 <h2>The Scientific Perspective: Climate in Crisis</h2>
 

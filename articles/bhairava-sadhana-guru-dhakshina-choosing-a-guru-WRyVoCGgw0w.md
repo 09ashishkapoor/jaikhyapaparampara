@@ -2,15 +2,15 @@
 layout: article
 title: "Bhairava Sadhana: Guru Dakshina and Choosing a Guru"
 breadcrumbTitle: "Guru Dakshina & Guru"
-description: "Shri Praveen Radhakrishna explains why *Guru Dakshina* is a karmic exchange for any *Upadesha*, why he directs it into *Gau Seva* rather than personal gain, and how a seeker must choose a Guru with stability-protecting aura and *Asana* and avoiding \"spiritual shopping.\""
-keywords: "Shri Praveen Radhakrishna, Bhairava, Khyapa Parampara, Khepa Tradition, Guru Dakshina, Upadesha, karma exchange, Prakriti, Smashana Devatas, Mrityu Loka, Smashana, Shiva, Ma Kali, Ma Adhya, Gau Seva, cow, bull, Kamakshi, Karuppan, Nandishvara, Devaloka, Garbhagriha, Asana, aura, Guru Sthana, Narasimha, Kuladeva, Ashtami, Mandala"
+description: "Shri Praveen Radhakrishnan explains why *Guru Dakshina* is a karmic exchange for any *Upadesha*, why he directs it into *Gau Seva* rather than personal gain, and how a seeker must choose a Guru with stability-protecting aura and *Asana* and avoiding \"spiritual shopping.\""
+keywords: "Shri Praveen Radhakrishnan, Bhairava, Khyapa Parampara, Khepa Tradition, Guru Dakshina, Upadesha, karma exchange, Prakriti, Smashana Devatas, Mrityu Loka, Smashana, Shiva, Ma Kali, Ma Adhya, Gau Seva, cow, bull, Kamakshi, Karuppan, Nandishvara, Devaloka, Garbhagriha, Asana, aura, Guru Sthana, Narasimha, Kuladeva, Ashtami, Mandala"
 category: "Spiritual Teachings and Philosophy"
-author: "??? Shri Praveen Radhakrishna"
+author: "🗣️ Shri Praveen Radhakrishnan"
 date: 2026-03-18 00:33:00
 readingTime: 6
 tags:
   - articles
-  - Shri Praveen Radhakrishna
+  - Shri Praveen Radhakrishnan
   - Bhairava
   - Khyapa Parampara
   - Guru Dakshina
@@ -25,7 +25,7 @@ source: |
   <p style="margin-top:0.5rem;"><em>Prepared by Kaliputra-Ashish</em></p>
 ---
 
-This discourse links two issues that seekers often separate: *Guru Dakshina* (offering to the teacher) and “how to choose a Guru.” Shri Praveen Radhakrishna frames both as questions of karmic flow: every *Upadesha* (spiritual instruction) moves karma, so the channel must be closed properly—and once a Guru is chosen, the seeker must become stable like a rock rather than endlessly shopping for opinions.
+This discourse links two issues that seekers often separate: *Guru Dakshina* (offering to the teacher) and “how to choose a Guru.” Shri Praveen Radhakrishnan frames both as questions of karmic flow: every *Upadesha* (spiritual instruction) moves karma, so the channel must be closed properly—and once a Guru is chosen, the seeker must become stable like a rock rather than endlessly shopping for opinions.
 
 ### Guru Dakshina as a Karmic Exchange
 

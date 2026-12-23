@@ -2,16 +2,16 @@
 layout: article
 title: "Kanda Bhairava: Deva Senapati and the Temple-Saving Verse"
 breadcrumbTitle: "Kamakhya & Kanda"
-description: "Shri Praveen Radhakrishna explains Kanda Bhairava as the Deva Senapati who upholds the Agamas, and how a Tiruppugazh verse protected a temple."
-metaDescription: "Shri Praveen Radhakrishna explains Kanda Bhairava as the Deva Senapati who upholds the Agamas, and how a Tiruppugazh verse protected a temple."
-keywords: "Shri Praveen Radhakrishna, Bhairava, Khyapa Parampara, Khepa Tradition, Kanda Bhairava, Skanda, Kartikeya, Muruga, Shanmukha, Saravana, Deva Senapati, Ma Kamakhya, Shakti Peetha, Sati, Mathura, Mahmud of Ghazni, libraries burned, karma, Kala Chakra, Sri Krishna, Gita, Kali Yuga, Arunagirinathar, Tiruppugazh, Chidambaram, Thillai Nataraja Temple, Dikshitars, British rule, hatred, Agni Chakra, Sanatana Dharma, Agamas"
+description: "Shri Praveen Radhakrishnan explains Kanda Bhairava as the Deva Senapati who upholds the Agamas, and how a Tiruppugazh verse protected a temple."
+metaDescription: "Shri Praveen Radhakrishnan explains Kanda Bhairava as the Deva Senapati who upholds the Agamas, and how a Tiruppugazh verse protected a temple."
+keywords: "Shri Praveen Radhakrishnan, Bhairava, Khyapa Parampara, Khepa Tradition, Kanda Bhairava, Skanda, Kartikeya, Muruga, Shanmukha, Saravana, Deva Senapati, Ma Kamakhya, Shakti Peetha, Sati, Mathura, Mahmud of Ghazni, libraries burned, karma, Kala Chakra, Sri Krishna, Gita, Kali Yuga, Arunagirinathar, Tiruppugazh, Chidambaram, Thillai Nataraja Temple, Dikshitars, British rule, hatred, Agni Chakra, Sanatana Dharma, Agamas"
 category: "Guru Stories and Devotee Lives"
-author: "??? Shri Praveen Radhakrishna"
+author: "🗣️ Shri Praveen Radhakrishnan"
 date: 2026-03-18 00:40:00
 readingTime: 9
 tags:
   - articles
-  - Shri Praveen Radhakrishna
+  - Shri Praveen Radhakrishnan
   - Bhairava
   - Khyapa Parampara
   - Kanda Bhairava
@@ -24,7 +24,7 @@ source: |
   <p style="margin-top:0.5rem;"><em>Prepared by Kaliputra-Ashish</em></p>
 ---
 
-Shri Praveen Radhakrishna returns again to the fierce current of **Kanda Bhairava**—Skanda, Kartikeya, Murugar, Shanmukha, Saravana—explaining why this deity-form rises to the foreground with force when an age demands correction.
+Shri Praveen Radhakrishnan returns again to the fierce current of **Kanda Bhairava**—Skanda, Kartikeya, Murugar, Shanmukha, Saravana—explaining why this deity-form rises to the foreground with force when an age demands correction.
 
 In this discourse, Kanda is described as the **Niyama** (rule) of Devaloka: the upholder of the *Devakula*, the guardian of the *Agamas*, and the commander of divine forces. But Shri Praveen insists this is not a fairy-tale badge handed out randomly. It is tied to karmic design, historical cycles, and to a hidden link with **Ma Kamakhya** herself.
 

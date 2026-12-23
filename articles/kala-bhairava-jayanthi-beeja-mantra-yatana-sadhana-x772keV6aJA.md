@@ -2,15 +2,15 @@
 layout: article
 title: "Kala Bhairava Jayanthi: Bhairavi Yatana and Who Is Ready for Kala Bhairava Sadhana"
 breadcrumbTitle: "Kala Bhairava Jayanthi: Yatana Sadhana"
-description: "On Kala Bhairava Jayanthi, Shri Praveen Radhakrishna explains the profound concept of Bhairavi Yatana — the living death of conscious karma processing — and lays out a clear set of conditions for those who are genuinely ready to begin Kala Bhairava Sadhana."
-keywords: "Shri Praveen Radhakrishna, Kala Bhairava, Bhairava, Khyapa Parampara, Khepa Tradition, Bhairavi Yatana, Kala Bhairava Jayanthi, Beeja Mantra, Vatuka Bhairava, Swarna Akarshana Bhairava, Kashi, Moksha, Atma, Sadhana"
+description: "On Kala Bhairava Jayanthi, Shri Praveen Radhakrishnan explains the profound concept of Bhairavi Yatana — the living death of conscious karma processing — and lays out a clear set of conditions for those who are genuinely ready to begin Kala Bhairava Sadhana."
+keywords: "Shri Praveen Radhakrishnan, Kala Bhairava, Bhairava, Khyapa Parampara, Khepa Tradition, Bhairavi Yatana, Kala Bhairava Jayanthi, Beeja Mantra, Vatuka Bhairava, Swarna Akarshana Bhairava, Kashi, Moksha, Atma, Sadhana"
 category: "Spiritual Teachings and Philosophy"
-author: "🗣️ Shri Praveen Radhakrishna"
+author: "🗣️ Shri Praveen Radhakrishnan"
 date: 2026-03-18 01:34:00
 readingTime: 10
 tags:
   - articles
-  - Shri Praveen Radhakrishna
+  - Shri Praveen Radhakrishnan
   - Bhairava
   - Khyapa Parampara
   - Kala Bhairava
@@ -26,7 +26,7 @@ source: |
   <p style="margin-top:0.5rem;"><em>Prepared by Kaliputra-Ashish</em></p>
 ---
 
-On **Kala Bhairava Jayanthi**, Shri Praveen Radhakrishna announced the forthcoming release of the *Beeja Mantra* and *Sadhana Vidhi* of **Kala Bhairava** — not to the general public, but specifically to those who satisfy the conditions for genuine eligibility. This video and the teaching within it serve as the prerequisite. Before the mantra, one must understand the central concept: *Bhairavi Yatana* — the living, conscious experience of one's own karmic death, administered not by Yama after the body stops, but by **Kala Bhairava** while the body is still breathing.
+On **Kala Bhairava Jayanthi**, Shri Praveen Radhakrishnan announced the forthcoming release of the *Beeja Mantra* and *Sadhana Vidhi* of **Kala Bhairava** — not to the general public, but specifically to those who satisfy the conditions for genuine eligibility. This video and the teaching within it serve as the prerequisite. Before the mantra, one must understand the central concept: *Bhairavi Yatana* — the living, conscious experience of one's own karmic death, administered not by Yama after the body stops, but by **Kala Bhairava** while the body is still breathing.
 
 ### From Vatuka to Kala Bhairava: The Cosmic Progression
 

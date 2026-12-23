@@ -5,7 +5,7 @@ breadcrumbTitle: "Navami and Dashami Rituals"
 description: "Guru Shyama Khyapa walks through the Nabami and Dashami rituals, from Ushmodak and Maha Snan to the 64 Joginis, Batuk and Homa, and why early immersion matters."
 metaDescription: "Guru Shyama Khyapa walks through the Nabami and Dashami rituals, from Ushmodak and Maha Snan to the 64 Joginis, Batuk and Homa, and why early immersion matters."
 keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Shyama Khyapa, Durga Puja, Navami, Dashami, Ashta Shakti, Balidan, Khyapa Parampara, Ushmodak"
-category: "Spiritual Teachings and Philosophy"
+category: "Rituals, Worship and Festivals"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-15 11:32:00
 readingTime: 7

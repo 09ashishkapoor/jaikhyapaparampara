@@ -148,8 +148,7 @@ source: |
 
 Nothing good happens in this month. According to some beliefs, girls born in the month of Bhadra are considered "Kulata" (inauspicious for the lineage). Men born in this month—luckily, some greats like Vidyasagar were born in Bhadra. Even a former President, perhaps Abdul Kalam, was born in this month. However, in many cases, especially for women, it is seen as an inauspicious time according to the scriptures. Even men born now often struggle to achieve great heights. This month is considered quite unfavorable.
 
-That is why I tell people: coming from far away right now won't yield results. The only benefit is that I might listen to your problems, but I cannot perform any rituals or offer solutions with my hands during Bhadra. We have followed this rule for a long time.</span>
-</div>
+That is why I tell people: coming from far away right now won't yield results. The only benefit is that I might listen to your problems, but I cannot perform any rituals or offer solutions with my hands during Bhadra. We have followed this rule for a long time.
 
 Interviewer: We have mentioned this in previous episodes as well.
 

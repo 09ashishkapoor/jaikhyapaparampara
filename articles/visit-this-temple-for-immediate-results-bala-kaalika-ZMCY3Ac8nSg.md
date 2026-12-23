@@ -2,16 +2,16 @@
 layout: article
 title: "Temple Hopping vs Home Asana: The Bala Kalika Sadhana"
 breadcrumbTitle: "Temple Hopping and Bala Kalika"
-description: "Shri Praveen Radhakrishna explains why Sadhakas should skip temple hopping, how the sadhaka empowers the idol, and the 11-month Bala Kalika consecration."
-metaDescription: "Shri Praveen Radhakrishna explains why Sadhakas should skip temple hopping, how the sadhaka empowers the idol, and the 11-month Bala Kalika consecration."
-keywords: "Shri Praveen Radhakrishna, Bhairava, Khyapa Parampara, Khepa Tradition, temple hopping, Sadhaka and temple, Bala Kalika, Adya Kali, consecration, Deva Tattva, Kshetra, Upasana, Asana, Smashana Kali"
+description: "Shri Praveen Radhakrishnan explains why Sadhakas should skip temple hopping, how the sadhaka empowers the idol, and the 11-month Bala Kalika consecration."
+metaDescription: "Shri Praveen Radhakrishnan explains why Sadhakas should skip temple hopping, how the sadhaka empowers the idol, and the 11-month Bala Kalika consecration."
+keywords: "Shri Praveen Radhakrishnan, Bhairava, Khyapa Parampara, Khepa Tradition, temple hopping, Sadhaka and temple, Bala Kalika, Adya Kali, consecration, Deva Tattva, Kshetra, Upasana, Asana, Smashana Kali"
 category: "Spiritual Teachings and Philosophy"
-author: "🗣️ Shri Praveen Radhakrishna"
+author: "🗣️ Shri Praveen Radhakrishnan"
 date: 2026-03-18 00:59:00
 readingTime: 7
 tags:
   - articles
-  - Shri Praveen Radhakrishna
+  - Shri Praveen Radhakrishnan
   - Bhairava
   - Khyapa Parampara
   - Bala Kalika

@@ -24,7 +24,7 @@ Below is the complete hymn with English transliteration and a verse-by-verse mea
 <h3 style="margin-bottom: 1.5rem; text-align: center;">Sing Along with This Powerful Rendition</h3>
 
 <div class="video-container" style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 800px; margin: 0 auto; border-radius: 8px; border: 2px solid var(--accent-color); box-shadow: 0 10px 30px rgba(0,0,0,0.5);">
-  <iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="" src="https://www.youtube.com/embed/lXVs-yiFiDI" title="Kanda Sasti Kavacam" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;">
+  <iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="" src="https://www.youtube-nocookie.com/embed/lXVs-yiFiDI" title="Kanda Sasti Kavacam" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;">
   </iframe>
 </div>
 </div>

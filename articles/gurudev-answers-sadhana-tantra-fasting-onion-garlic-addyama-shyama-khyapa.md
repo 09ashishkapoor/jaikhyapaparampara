@@ -5,7 +5,7 @@ breadcrumbTitle: "Sadhana, Fasting, Addya Ma"
 description: "Guru Shyama Khyapa answers questions on home sadhana, Vidya and Avidya Tantra, fasting and Prana, onion and garlic, and the Addya Ma temple near Dakshineswar."
 metaDescription: "Guru Shyama Khyapa answers questions on home sadhana, Vidya and Avidya Tantra, fasting and Prana, onion and garlic, and the Addya Ma temple near Dakshineswar."
 keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Sadhana, Tantra Vidya, Avidya Tantra, fasting, onion garlic, Mantra, Addya Ma temple, Dakshineswar, spiritual practice"
-category: "Spiritual Teachings and Philosophy"
+category: "Sadhana, Tantra and Mantra"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-17 06:50:00
 readingTime: 7

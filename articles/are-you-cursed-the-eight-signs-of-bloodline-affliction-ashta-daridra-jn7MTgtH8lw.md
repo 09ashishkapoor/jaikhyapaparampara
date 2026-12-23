@@ -2,15 +2,15 @@
 layout: article
 title: "Are You Cursed? The Eight Signs of Bloodline Affliction (Ashta Daridra)"
 breadcrumbTitle: "Are You Cursed? Eight Signs of Ashta Daridra"
-description: "Shri Praveen Radhakrishna explains the Ashta Daridra — the eight forms of poverty and bloodline affliction — providing practical signs to identify which curse is active in your lineage, and a clear path to removal through Sadhana and Annadanam during Pitru Paksha."
-keywords: "Shri Praveen Radhakrishna, Bhairava, Khyapa Parampara, Khepa Tradition, Ashta Daridra, Pitru Paksha, bloodline curse, Pitru Dosha, Ayu, Arogya, Dhana Dhanya, Kali Sadhana, Annadanam, Mahalaya Amavasya, Adya Kali"
+description: "Shri Praveen Radhakrishnan explains the Ashta Daridra — the eight forms of poverty and bloodline affliction — providing practical signs to identify which curse is active in your lineage, and a clear path to removal through Sadhana and Annadanam during Pitru Paksha."
+keywords: "Shri Praveen Radhakrishnan, Bhairava, Khyapa Parampara, Khepa Tradition, Ashta Daridra, Pitru Paksha, bloodline curse, Pitru Dosha, Ayu, Arogya, Dhana Dhanya, Kali Sadhana, Annadanam, Mahalaya Amavasya, Adya Kali"
 category: "Spiritual Teachings and Philosophy"
-author: "🗣️ Shri Praveen Radhakrishna"
+author: "🗣️ Shri Praveen Radhakrishnan"
 date: 2026-03-18 01:24:00
 readingTime: 6
 tags:
   - articles
-  - Shri Praveen Radhakrishna
+  - Shri Praveen Radhakrishnan
   - Bhairava
   - Khyapa Parampara
   - Ashta Daridra
@@ -24,7 +24,7 @@ source: |
   <p style="margin-top:0.5rem;"><em>Prepared by Kaliputra-Ashish</em></p>
 ---
 
-Every one of us carries the accumulated karma of our bloodline — not just from this life, but from every previous birth within the same lineage. According to the *Shastras* (scriptures), these accumulated deficiencies manifest in very specific, recognizable ways, collectively called the **Ashta Daridra** (Eight Forms of Poverty). During the sacred period of **Pitru Paksha** — when the *Pitrus* (ancestors) are accessible — Shri Praveen Radhakrishna walks through each of these eight afflictions and explains how to identify which curse or *Pitru Dosha* is active in your lineage.
+Every one of us carries the accumulated karma of our bloodline — not just from this life, but from every previous birth within the same lineage. According to the *Shastras* (scriptures), these accumulated deficiencies manifest in very specific, recognizable ways, collectively called the **Ashta Daridra** (Eight Forms of Poverty). During the sacred period of **Pitru Paksha** — when the *Pitrus* (ancestors) are accessible — Shri Praveen Radhakrishnan walks through each of these eight afflictions and explains how to identify which curse or *Pitru Dosha* is active in your lineage.
 
 ### What Is the Ashta Daridra?
 

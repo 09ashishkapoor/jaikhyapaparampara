@@ -2,15 +2,15 @@
 layout: article
 title: "Sadhana and Daily Life: Boss, Career, Devi, and Physical Living"
 breadcrumbTitle: "Sadhana, Career, and Physical Living"
-description: "Shri Praveen Radhakrishna explains the fundamental divide between the physical being and the spiritual being — and how this distinction governs detachment from parents, handling a difficult boss, and navigating daily life on the Sadhana path."
-keywords: "Shri Praveen Radhakrishna, Bhairava, Khyapa Parampara, Khepa Tradition, Ma Sati, Ma Devaki, Ma Yashoda, Vairagya, Karma Yoga, Sadhana, Physical Being, Spiritual Being, Dakshineshwar, Kali Yuga"
+description: "Shri Praveen Radhakrishnan explains the fundamental divide between the physical being and the spiritual being — and how this distinction governs detachment from parents, handling a difficult boss, and navigating daily life on the Sadhana path."
+keywords: "Shri Praveen Radhakrishnan, Bhairava, Khyapa Parampara, Khepa Tradition, Ma Sati, Ma Devaki, Ma Yashoda, Vairagya, Karma Yoga, Sadhana, Physical Being, Spiritual Being, Dakshineshwar, Kali Yuga"
 category: "Spiritual Teachings and Philosophy"
-author: "🗣️ Shri Praveen Radhakrishna"
+author: "🗣️ Shri Praveen Radhakrishnan"
 date: 2026-03-18 00:44:00
 readingTime: 12
 tags:
   - articles
-  - Shri Praveen Radhakrishna
+  - Shri Praveen Radhakrishnan
   - Bhairava
   - Khyapa Parampara
   - Ma Sati
@@ -27,7 +27,7 @@ source: |
   <p style="margin-top:0.5rem;"><em>Prepared by Kaliputra-Ashish</em></p>
 ---
 
-Speaking from a state of deep *Tamas* — voluntary stillness — and drawing on encounters from his recent Dakshineshwar trip, a gathering at Eco Park, and observations during the return flight, Shri Praveen Radhakrishna reveals the fundamental distinction that governs all progress in Sadhana: the difference between the **physical being** and the **spiritual being**. Every question about detachment from parents, handling a difficult boss, or navigating a career under pressure answers itself once this distinction is understood.
+Speaking from a state of deep *Tamas* — voluntary stillness — and drawing on encounters from his recent Dakshineshwar trip, a gathering at Eco Park, and observations during the return flight, Shri Praveen Radhakrishnan reveals the fundamental distinction that governs all progress in Sadhana: the difference between the **physical being** and the **spiritual being**. Every question about detachment from parents, handling a difficult boss, or navigating a career under pressure answers itself once this distinction is understood.
 
 ### The Physical Being and the Spiritual Being
 

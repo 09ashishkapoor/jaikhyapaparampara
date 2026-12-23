@@ -2,15 +2,15 @@
 layout: article
 title: "Why Satsang? Understanding the Spiritual Purpose of Sadhu Sang"
 breadcrumbTitle: "Why Satsang? The Purpose of Sadhu Sang"
-description: "Shri Praveen Radhakrishna explains the true purpose of Satsang — not as a curriculum-driven workshop but as the sacred company of seekers that advances a Sadhaka from Shraddha all the way to Prema, the deepest state of union with the deity."
-keywords: "Shri Praveen Radhakrishna, Bhairava, Khyapa Parampara, Khepa Tradition, Satsang, Sadhu Sang, Shraddha, Bhakti, Prema, Anartha Nivritti, Nishtha, Ruchi, Ashakti, Bhava"
+description: "Shri Praveen Radhakrishnan explains the true purpose of Satsang — not as a curriculum-driven workshop but as the sacred company of seekers that advances a Sadhaka from Shraddha all the way to Prema, the deepest state of union with the deity."
+keywords: "Shri Praveen Radhakrishnan, Bhairava, Khyapa Parampara, Khepa Tradition, Satsang, Sadhu Sang, Shraddha, Bhakti, Prema, Anartha Nivritti, Nishtha, Ruchi, Ashakti, Bhava"
 category: "Spiritual Teachings and Philosophy"
-author: "🗣️ Shri Praveen Radhakrishna"
+author: "🗣️ Shri Praveen Radhakrishnan"
 date: 2026-03-18 01:26:00
 readingTime: 7
 tags:
   - articles
-  - Shri Praveen Radhakrishna
+  - Shri Praveen Radhakrishnan
   - Bhairava
   - Khyapa Parampara
   - Satsang

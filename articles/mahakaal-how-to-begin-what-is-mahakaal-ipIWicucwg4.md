@@ -4,14 +4,14 @@ title: "Mahakaal: Three Kali Names That Reveal Time Itself"
 breadcrumbTitle: "Mahakaal and Kali's Three Names"
 description: "Three Kali names from the Adya Kali Kakara Sahasra Namavali reveal Mahakal as the perceiver, nourisher and intoxicant of Time, all held within Kali."
 metaDescription: "Three Kali names from the Adya Kali Kakara Sahasra Namavali reveal Mahakal as the perceiver, nourisher and intoxicant of Time, all held within Kali."
-keywords: "Shri Praveen Radhakrishna, Bhairava, Khyapa Parampara, Khepa Tradition, Mahakaal, Mahakal, Kali, Kala Drishta, Kala Pushta, Kala Masta Kaladhara, Adya Kali, Kakara Sahasra Namavali, Time, Sri Rama, Parashurama, Sita, Radha, Krishna, Kali Yuga, Tantra, Guhya Vidya"
+keywords: "Shri Praveen Radhakrishnan, Bhairava, Khyapa Parampara, Khepa Tradition, Mahakaal, Mahakal, Kali, Kala Drishta, Kala Pushta, Kala Masta Kaladhara, Adya Kali, Kakara Sahasra Namavali, Time, Sri Rama, Parashurama, Sita, Radha, Krishna, Kali Yuga, Tantra, Guhya Vidya"
 category: "Spiritual Teachings and Philosophy"
-author: "🗣️ Shri Praveen Radhakrishna"
+author: "🗣️ Shri Praveen Radhakrishnan"
 date: 2026-03-18 01:38:00
 readingTime: 7
 tags:
   - articles
-  - Shri Praveen Radhakrishna
+  - Shri Praveen Radhakrishnan
   - Bhairava
   - Khyapa Parampara
   - Mahakaal

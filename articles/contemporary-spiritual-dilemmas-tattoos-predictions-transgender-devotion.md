@@ -156,6 +156,7 @@ source: |
 <span class="speaker-name" style="font-weight:700;color:var(--accent-bright);margin-right:0.5rem;text-transform:uppercase;letter-spacing:1px;font-size:1rem;">Guru Shyama Khyapa:</span>
 <span class="speech-text" style="display:block;margin-top:0.5rem;">Pronam, my son. Pronam, pronam, pronam.</span>
 </div>
+<div class="speaker-block" style="margin-bottom:2rem;border-left:3px solid var(--accent-color);padding-left:1.5rem;">
 <span class="speaker-name" style="font-weight:700;color:var(--accent-bright);margin-right:0.5rem;text-transform:uppercase;letter-spacing:1px;font-size:1rem;">Devotee:</span>
 <span class="speech-text" style="display:block;margin-top:0.5rem;">Gurudev, many youths today get tattoos of Lord Shiva’s Trishul, 'Om', or other deities. To what extent is this auspicious or logical?</span>
 </div>

@@ -5,7 +5,7 @@ breadcrumbTitle: "Maha Navami Dashami Rituals"
 description: "Guru Shyama Khyapa explains Maha Navami and Dashami rituals, from Ashta Bhairav and Ashta Shakti worship to Bisarjan, Aparajita Puja and Kon-kanchuli."
 metaDescription: "Guru Shyama Khyapa explains Maha Navami and Dashami rituals, from Ashta Bhairav and Ashta Shakti worship to Bisarjan, Aparajita Puja and Kon-kanchuli."
 keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Shyama Khyapa, Maha Navami, Dashami, Durga Puja, Bisarjan, Ashta Bhairav, Ashta Shakti, Aparajita Puja, Kon-kanchuli, Anjali, 64 Yoginis, Dakshina"
-category: "Spiritual Teachings and Philosophy"
+category: "Rituals, Worship and Festivals"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-16 21:36:00
 readingTime: 10

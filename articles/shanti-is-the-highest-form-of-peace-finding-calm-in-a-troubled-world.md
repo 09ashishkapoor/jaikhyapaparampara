@@ -5,7 +5,7 @@ breadcrumbTitle: "Shanti is the Highest Peace"
 description: "Guru Shyama Khyapa says peace has left a world where money buys everything, describes families breaking apart and questions the age of science."
 metaDescription: "Guru Shyama Khyapa says peace has left a world where money buys everything, describes families breaking apart and questions the age of science."
 keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Peace, Shanti, Society, Science, COVID-19, Spiritual Healing"
-category: "Spiritual Teachings and Philosophy"
+category: "Discourses, Questions & Practical Life"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-16 23:59:01
 readingTime: 6

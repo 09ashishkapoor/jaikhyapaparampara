@@ -6,7 +6,7 @@ description: "Back at Shantikunj after three months, Guru Shyama Khyapa welcomes
 metaDescription: "Back at Shantikunj after three months, Guru Shyama Khyapa welcomes restored order, reaffirms that no money is accepted and thanks all who helped him recover."
 keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Shantikunj, temple discipline, offerings, bhog, prasad, money, Kalu-da, Gurudev illness, doctor, recovery"
 category: "Guru Stories and Devotee Lives"
-author: "??? Gupta Sadhak Shyama Khyapa"
+author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-16 03:23:10
 readingTime: 3
 tags:

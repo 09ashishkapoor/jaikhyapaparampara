@@ -6,7 +6,7 @@ description: "Gurudev explains why the Ganga and Godavari are Amritbahini rivers
 metaDescription: "Gurudev explains why the Ganga and Godavari are Amritbahini rivers that never dry up, retells Bhagirath's penance, and asks devotees to keep them pure."
 keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Ganges, Godavari, Bhagirath, Trikut Kumbhak, Gangasagar, Spiritual Purity, Khyapa Parampara, Amritbahini, Rajpur"
 category: "Spiritual Teachings and Philosophy"
-author: "??? Gupta Sadhak Shyama Khyapa"
+author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-16 20:41:10
 readingTime: 7
 tags:

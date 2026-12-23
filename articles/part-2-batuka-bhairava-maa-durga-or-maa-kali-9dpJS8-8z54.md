@@ -2,15 +2,15 @@
 layout: article
 title: "Batuka Bhairava with Maa Durga or Maa Kali: Part 2 — Prana, Raktabija, and the Path to Moksha"
 breadcrumbTitle: "Batuka Bhairava: Durga or Kali — Part 2"
-description: "In Part 2, Shri Praveen Radhakrishna reveals why the Sadhaka himself can become Raktabija when Maa Durga's powers are abused, how Maa Kali inevitably emerges from within Durga to reclaim the Sadhaka's Prana, and why the Adya Kali Stotra must be practised even when Maa Durga is the primary Ishta."
-keywords: "Shri Praveen Radhakrishna, Bhairava, Khyapa Parampara, Khepa Tradition, Batuka Bhairava, Maa Durga, Kala Bhairava, Maa Kali, Raktabija, Prana, Vairagya, Sadhana, Adya Kali Stotra, Krodha Bhairava, Guhyapati"
+description: "In Part 2, Shri Praveen Radhakrishnan reveals why the Sadhaka himself can become Raktabija when Maa Durga's powers are abused, how Maa Kali inevitably emerges from within Durga to reclaim the Sadhaka's Prana, and why the Adya Kali Stotra must be practised even when Maa Durga is the primary Ishta."
+keywords: "Shri Praveen Radhakrishnan, Bhairava, Khyapa Parampara, Khepa Tradition, Batuka Bhairava, Maa Durga, Kala Bhairava, Maa Kali, Raktabija, Prana, Vairagya, Sadhana, Adya Kali Stotra, Krodha Bhairava, Guhyapati"
 category: "Spiritual Teachings and Philosophy"
-author: "🗣️ Shri Praveen Radhakrishna"
+author: "🗣️ Shri Praveen Radhakrishnan"
 date: 2026-03-17 10:07:00
 readingTime: 9
 tags:
   - articles
-  - Shri Praveen Radhakrishna
+  - Shri Praveen Radhakrishnan
   - Bhairava
   - Khyapa Parampara
   - Batuka Bhairava
@@ -28,7 +28,7 @@ source: |
   <p style="margin-top:0.5rem;"><em>Prepared by Kaliputra-Ashish</em></p>
 ---
 
-In the second part of this discourse on **Batuka Bhairava**, Maa Durga, and Maa Kali, Shri Praveen Radhakrishna deepens the analysis considerably. Where the first video established which combination suits which stage of life, this discourse explains the *mechanism* — how Maa Durga herself inevitably invokes the Kali within when a Sadhaka's material ambitions run beyond karmic limits, and why *Prana* (life force) is the central currency in this entire dynamic.
+In the second part of this discourse on **Batuka Bhairava**, Maa Durga, and Maa Kali, Shri Praveen Radhakrishnan deepens the analysis considerably. Where the first video established which combination suits which stage of life, this discourse explains the *mechanism* — how Maa Durga herself inevitably invokes the Kali within when a Sadhaka's material ambitions run beyond karmic limits, and why *Prana* (life force) is the central currency in this entire dynamic.
 
 ### Batuka Bhairava Is for Anyone — At Any Stage
 

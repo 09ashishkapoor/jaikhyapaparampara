@@ -2,16 +2,16 @@
 layout: article
 title: "Lust, Love Affairs and Marriage: The Rasalila Teaching"
 breadcrumbTitle: "Rasalila and Relationships"
-description: "Shri Praveen Radhakrishna explains the Rasalila's teaching on lust, love affairs and marriage: how Devi fills inner lack, and how Vairagya frees karma."
-metaDescription: "Shri Praveen Radhakrishna explains the Rasalila's teaching on lust, love affairs and marriage: how Devi fills inner lack, and how Vairagya frees karma."
-keywords: "Shri Praveen Radhakrishna, Bhairava, Khyapa Parampara, Khepa Tradition, Rasalila, Krishna Radha, lust and Sadhana, Sthula Sukshma Karana, Vairagya, Rinanubandhana, marriage and Sadhana, love affairs karma, Adya Kali, Gopis, Garbhagriha"
+description: "Shri Praveen Radhakrishnan explains the Rasalila's teaching on lust, love affairs and marriage: how Devi fills inner lack, and how Vairagya frees karma."
+metaDescription: "Shri Praveen Radhakrishnan explains the Rasalila's teaching on lust, love affairs and marriage: how Devi fills inner lack, and how Vairagya frees karma."
+keywords: "Shri Praveen Radhakrishnan, Bhairava, Khyapa Parampara, Khepa Tradition, Rasalila, Krishna Radha, lust and Sadhana, Sthula Sukshma Karana, Vairagya, Rinanubandhana, marriage and Sadhana, love affairs karma, Adya Kali, Gopis, Garbhagriha"
 category: "Spiritual Teachings and Philosophy"
-author: "🗣️ Shri Praveen Radhakrishna"
+author: "🗣️ Shri Praveen Radhakrishnan"
 date: 2026-03-18 00:58:00
 readingTime: 10
 tags:
   - articles
-  - Shri Praveen Radhakrishna
+  - Shri Praveen Radhakrishnan
   - Bhairava
   - Khyapa Parampara
   - Rasalila

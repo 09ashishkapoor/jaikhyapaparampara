@@ -5,7 +5,7 @@ breadcrumbTitle: "The First Durga Puja"
 description: "Guru Shyama Khyapa recounts how King Suratha and the merchant Samadhi worshipped clay images of Durga at Sage Medha ashram in Chittagong, the first Durga Puja."
 metaDescription: "Guru Shyama Khyapa recounts how King Suratha and the merchant Samadhi worshipped clay images of Durga at Sage Medha ashram in Chittagong, the first Durga Puja."
 keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Shyama Khyapa, Chandi, Durga, Markandeya Purana, Sage Medha, Khyapa Parampara, King Suratha, Samadhi, Durga Puja"
-category: "Spiritual Teachings and Philosophy"
+category: "Rituals, Worship and Festivals"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-17 00:01:00
 readingTime: 13

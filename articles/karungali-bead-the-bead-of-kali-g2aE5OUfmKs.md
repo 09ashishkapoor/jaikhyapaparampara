@@ -2,15 +2,15 @@
 layout: article
 title: "Karungali Bead: The Bead of Kali — How to Use It Safely"
 breadcrumbTitle: "Karungali: The Bead of Kali"
-description: "Shri Praveen Radhakrishna explains the profound spiritual properties of the Karungali Mala — an absorber of all energy, consecrated with Ma Kali's presence. He delivers direct warnings against wearing it without proper consecration and teaches the precise 'on and off' technique for safe and beneficial use."
-keywords: "Shri Praveen Radhakrishna, Bhairava, Khyapa Parampara, Khepa Tradition, Karungali Mala, Kali Sadhana, Ma Adya Maha Kali, Yantra, Prana Pratishta, Prayoga, Kavach, Amavasya, Rudraksha"
+description: "Shri Praveen Radhakrishnan explains the profound spiritual properties of the Karungali Mala — an absorber of all energy, consecrated with Ma Kali's presence. He delivers direct warnings against wearing it without proper consecration and teaches the precise 'on and off' technique for safe and beneficial use."
+keywords: "Shri Praveen Radhakrishnan, Bhairava, Khyapa Parampara, Khepa Tradition, Karungali Mala, Kali Sadhana, Ma Adya Maha Kali, Yantra, Prana Pratishta, Prayoga, Kavach, Amavasya, Rudraksha"
 category: "Spiritual Teachings and Philosophy"
-author: "🗣️ Shri Praveen Radhakrishna"
+author: "🗣️ Shri Praveen Radhakrishnan"
 date: 2026-03-18 01:09:00
 readingTime: 6
 tags:
   - articles
-  - Shri Praveen Radhakrishna
+  - Shri Praveen Radhakrishnan
   - Bhairava
   - Khyapa Parampara
   - Karungali Mala
@@ -24,7 +24,7 @@ source: |
   <p style="margin-top:0.5rem;"><em>Prepared by Kaliputra-Ashish</em></p>
 ---
 
-The **Karungali Mala** is one of the most powerful and least understood sacred materials in Kali Sadhana — equal in significance to the Rudraksha but far more dangerous when misused. Shri Praveen Radhakrishna opens this teaching with a direct warning: *do not simply buy and wear it.* What follows is a precise transmission of what Karungali is, why it demands respect, and the exact method by which it must be used to become a genuine shield rather than a source of harm.
+The **Karungali Mala** is one of the most powerful and least understood sacred materials in Kali Sadhana — equal in significance to the Rudraksha but far more dangerous when misused. Shri Praveen Radhakrishnan opens this teaching with a direct warning: *do not simply buy and wear it.* What follows is a precise transmission of what Karungali is, why it demands respect, and the exact method by which it must be used to become a genuine shield rather than a source of harm.
 
 ### What Is Karungali? The Black Kali Wood
 

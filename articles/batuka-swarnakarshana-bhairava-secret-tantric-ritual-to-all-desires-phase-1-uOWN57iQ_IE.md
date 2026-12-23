@@ -2,16 +2,16 @@
 layout: article
 title: "Swarnakarshana Bhairava Phase 1: Desire, Guru and Diksha"
 breadcrumbTitle: "Swarnakarshana Bhairava Phase 1"
-description: "Shri Praveen Radhakrishna opens Phase 1 of Swarnakarshana Bhairava: why the path cannot be rushed, guru and diksha cautions, and desire met honestly."
-metaDescription: "Shri Praveen Radhakrishna opens Phase 1 of Swarnakarshana Bhairava: why the path cannot be rushed, guru and diksha cautions, and desire met honestly."
-keywords: "Shri Praveen Radhakrishna, Bhairava, Khyapa Parampara, Khepa Tradition, Batuka Bhairava, Swarnakarshana Bhairava, Tantra, Diksha, Guru, Sampradaya, Grihastha, Niyama, Desires, Samudra Manthan, Asuric, Epigenetics, Pitru Dosha, Upadesha, Nama Japa, Maha Ganapati, Manasik Guru, White Dog, Vahana"
+description: "Shri Praveen Radhakrishnan opens Phase 1 of Swarnakarshana Bhairava: why the path cannot be rushed, guru and diksha cautions, and desire met honestly."
+metaDescription: "Shri Praveen Radhakrishnan opens Phase 1 of Swarnakarshana Bhairava: why the path cannot be rushed, guru and diksha cautions, and desire met honestly."
+keywords: "Shri Praveen Radhakrishnan, Bhairava, Khyapa Parampara, Khepa Tradition, Batuka Bhairava, Swarnakarshana Bhairava, Tantra, Diksha, Guru, Sampradaya, Grihastha, Niyama, Desires, Samudra Manthan, Asuric, Epigenetics, Pitru Dosha, Upadesha, Nama Japa, Maha Ganapati, Manasik Guru, White Dog, Vahana"
 category: "Discourses, Questions & Practical Life"
-author: "??? Shri Praveen Radhakrishna"
+author: "🗣️ Shri Praveen Radhakrishnan"
 date: 2026-03-18 00:25:00
 readingTime: 8
 tags:
   - articles
-  - Shri Praveen Radhakrishna
+  - Shri Praveen Radhakrishnan
   - Bhairava
   - Khyapa Parampara
   - Batuka Bhairava

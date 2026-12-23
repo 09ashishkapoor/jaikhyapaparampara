@@ -2,15 +2,15 @@
 layout: article
 title: "Bhairava Sadhana: With and Without a Guru"
 breadcrumbTitle: "Bhairava Sadhana: With and Without a Guru"
-description: "Shri Praveen Radhakrishna explains why Bhairava Sadhana must precede Mahakali Sadhana, what happens when you practice with or without a Guru, and why becoming 'a stone' is the most profound instruction for any serious practitioner."
-keywords: "Shri Praveen Radhakrishna, Bhairava, Khyapa Parampara, Khepa Tradition, Mahakali, Guru, Upadesha, Sadhana, Anusthan, Nama Mantra, Kala Bhairava, Mahakala, Guru Tattva"
+description: "Shri Praveen Radhakrishnan explains why Bhairava Sadhana must precede Mahakali Sadhana, what happens when you practice with or without a Guru, and why becoming 'a stone' is the most profound instruction for any serious practitioner."
+keywords: "Shri Praveen Radhakrishnan, Bhairava, Khyapa Parampara, Khepa Tradition, Mahakali, Guru, Upadesha, Sadhana, Anusthan, Nama Mantra, Kala Bhairava, Mahakala, Guru Tattva"
 category: "Spiritual Teachings and Philosophy"
-author: "🗣️ Shri Praveen Radhakrishna"
+author: "🗣️ Shri Praveen Radhakrishnan"
 date: 2026-03-18 00:05:00
 readingTime: 8
 tags:
   - articles
-  - Shri Praveen Radhakrishna
+  - Shri Praveen Radhakrishnan
   - Bhairava
   - Khyapa Parampara
   - Mahakali
@@ -24,7 +24,7 @@ source: |
   <p style="margin-top:0.5rem;"><em>Prepared by Kaliputra-Ashish</em></p>
 ---
 
-Why does one begin with **Bhairava** and not with **Mahakali**? And what is the real difference between pursuing this path with a Guru versus without one? Shri Praveen Radhakrishna addresses both questions in this teaching — one rooted in the cosmology of the deity forms themselves, the other grounded in the practical and karmic realities of initiation in the Kali Yuga.
+Why does one begin with **Bhairava** and not with **Mahakali**? And what is the real difference between pursuing this path with a Guru versus without one? Shri Praveen Radhakrishnan addresses both questions in this teaching — one rooted in the cosmology of the deity forms themselves, the other grounded in the practical and karmic realities of initiation in the Kali Yuga.
 
 ### Bhairava: The Pedestal for Mahakali
 

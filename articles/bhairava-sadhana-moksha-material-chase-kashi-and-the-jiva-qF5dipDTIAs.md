@@ -2,15 +2,15 @@
 layout: article
 title: "Bhairava Sadhana: Moksha, Material Chase, Kashi and the Jiva"
 breadcrumbTitle: "Moksha, Kashi and the Jiva in Sadhana"
-description: "Shri Praveen Radhakrishna redefines Moksha not as death but as living Oneness with Kalabhairava. He explains what Kashi truly is, why eyes open late in life, the dangers of vicious thoughts during Sadhana, and the profound teaching of Digambara — coming before the Deity with zero pretentiousness."
-keywords: "Shri Praveen Radhakrishna, Bhairava, Khyapa Parampara, Khepa Tradition, Moksha, Kashi, Kalabhairava, Digambara, Jiva, Karma, Sadhana, Bhoota Gana, material desires, Kali Yuga"
+description: "Shri Praveen Radhakrishnan redefines Moksha not as death but as living Oneness with Kalabhairava. He explains what Kashi truly is, why eyes open late in life, the dangers of vicious thoughts during Sadhana, and the profound teaching of Digambara — coming before the Deity with zero pretentiousness."
+keywords: "Shri Praveen Radhakrishnan, Bhairava, Khyapa Parampara, Khepa Tradition, Moksha, Kashi, Kalabhairava, Digambara, Jiva, Karma, Sadhana, Bhoota Gana, material desires, Kali Yuga"
 category: "Spiritual Teachings and Philosophy"
-author: "🗣️ Shri Praveen Radhakrishna"
+author: "🗣️ Shri Praveen Radhakrishnan"
 date: 2026-03-18 00:07:00
 readingTime: 11
 tags:
   - articles
-  - Shri Praveen Radhakrishna
+  - Shri Praveen Radhakrishnan
   - Bhairava
   - Khyapa Parampara
   - Moksha
@@ -25,7 +25,7 @@ source: |
   <p style="margin-top:0.5rem;"><em>Prepared by Kaliputra-Ashish</em></p>
 ---
 
-What is *Moksha*? Does entering the path of **Bhairava Sadhana** mean preparing for death — sitting in a corner, withdrawing from life, waiting for the end? And what is **Kashi** — only a city on the banks of the Ganga, or something far more personal and immediate? Shri Praveen Radhakrishna addresses these questions directly, reframes both concepts entirely, and adds two critical practical teachings: the warning about vicious thoughts during Sadhana, and the principle of *Digambara* — appearing before Bhairava with absolute, zero-pretension rawness.
+What is *Moksha*? Does entering the path of **Bhairava Sadhana** mean preparing for death — sitting in a corner, withdrawing from life, waiting for the end? And what is **Kashi** — only a city on the banks of the Ganga, or something far more personal and immediate? Shri Praveen Radhakrishnan addresses these questions directly, reframes both concepts entirely, and adds two critical practical teachings: the warning about vicious thoughts during Sadhana, and the principle of *Digambara* — appearing before Bhairava with absolute, zero-pretension rawness.
 
 ### What Is Moksha? Oneness While Living
 

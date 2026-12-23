@@ -2,16 +2,16 @@
 layout: article
 title: "Parashurama and Sri Rama: The Secret of Dakshineshwar"
 breadcrumbTitle: "The Dakshineshwar Secret"
-description: "Shri Praveen Radhakrishna traces Mahavishnu from Parashurama to Sri Rama, and why Devi's Dakshineshwar lesson means Dharma needs the feminine."
-metaDescription: "Shri Praveen Radhakrishna traces Mahavishnu from Parashurama to Sri Rama, and why Devi's Dakshineshwar lesson means Dharma needs the feminine."
-keywords: "Shri Praveen Radhakrishna, Bhairava, Khyapa Parampara, Khepa Tradition, Parashurama, Sri Rama, Ma Sita, Mahavishnu, Dharma, Dakshineshwar, Brihannala, Arjuna, Panchali, Kali Yuga, Bow and Arrow"
+description: "Shri Praveen Radhakrishnan traces Mahavishnu from Parashurama to Sri Rama, and why Devi's Dakshineshwar lesson means Dharma needs the feminine."
+metaDescription: "Shri Praveen Radhakrishnan traces Mahavishnu from Parashurama to Sri Rama, and why Devi's Dakshineshwar lesson means Dharma needs the feminine."
+keywords: "Shri Praveen Radhakrishnan, Bhairava, Khyapa Parampara, Khepa Tradition, Parashurama, Sri Rama, Ma Sita, Mahavishnu, Dharma, Dakshineshwar, Brihannala, Arjuna, Panchali, Kali Yuga, Bow and Arrow"
 category: "Spiritual Teachings and Philosophy"
-author: "🗣️ Shri Praveen Radhakrishna"
+author: "🗣️ Shri Praveen Radhakrishnan"
 date: 2026-03-18 00:46:00
 readingTime: 12
 tags:
   - articles
-  - Shri Praveen Radhakrishna
+  - Shri Praveen Radhakrishnan
   - Bhairava
   - Khyapa Parampara
   - Parashurama

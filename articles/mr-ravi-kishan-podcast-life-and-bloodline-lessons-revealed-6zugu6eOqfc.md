@@ -2,15 +2,15 @@
 layout: article
 title: "Mr. Ravi Kishan Podcast: Life and Bloodline Lessons Revealed"
 breadcrumbTitle: "Ravi Kishan: Liberating the Bloodline"
-description: "Using the life story of actor and politician Shri Ravi Kishan as a living scripture, Shri Praveen Radhakrishna delivers a complete teaching on what it means to liberate one's bloodline — how the seed chosen by Devi breaks the karma of generations, earns the tears of the father, and activates the full power of the ancestral lineage."
-keywords: "Shri Praveen Radhakrishna, Bhairava, Khyapa Parampara, Khepa Tradition, bloodline liberation, Pitru moksha, Ravi Kishan, Kali Sadhana, Shakta, Brihannala, Bhairava of the bloodline, generational karma, Sthula Sharira, femininity, Shakti"
+description: "Using the life story of actor and politician Shri Ravi Kishan as a living scripture, Shri Praveen Radhakrishnan delivers a complete teaching on what it means to liberate one's bloodline — how the seed chosen by Devi breaks the karma of generations, earns the tears of the father, and activates the full power of the ancestral lineage."
+keywords: "Shri Praveen Radhakrishnan, Bhairava, Khyapa Parampara, Khepa Tradition, bloodline liberation, Pitru moksha, Ravi Kishan, Kali Sadhana, Shakta, Brihannala, Bhairava of the bloodline, generational karma, Sthula Sharira, femininity, Shakti"
 category: "Spiritual Teachings and Philosophy"
-author: "🗣️ Shri Praveen Radhakrishna"
+author: "🗣️ Shri Praveen Radhakrishnan"
 date: 2026-03-18 01:12:00
 readingTime: 9
 tags:
   - articles
-  - Shri Praveen Radhakrishna
+  - Shri Praveen Radhakrishnan
   - Bhairava
   - Khyapa Parampara
   - bloodline liberation
@@ -24,7 +24,7 @@ source: |
   <p style="margin-top:0.5rem;"><em>Prepared by Kaliputra-Ashish</em></p>
 ---
 
-A podcast playing in the background of a car journey. An actor's life story. And Devi pointing her finger: *listen to this — it is a teaching.* This is how Shri Praveen Radhakrishna works — recognizing the living scripture in the most ordinary circumstances. Using the publicly known life story of actor and Member of Parliament **Shri Ravi Kishan** as his text, he delivers one of the clearest teachings on bloodline liberation available: how exactly one soul, chosen by Devi, breaks the accumulated karma of an entire lineage — and what that process looks and feels like from both sides.
+A podcast playing in the background of a car journey. An actor's life story. And Devi pointing her finger: *listen to this — it is a teaching.* This is how Shri Praveen Radhakrishnan works — recognizing the living scripture in the most ordinary circumstances. Using the publicly known life story of actor and Member of Parliament **Shri Ravi Kishan** as his text, he delivers one of the clearest teachings on bloodline liberation available: how exactly one soul, chosen by Devi, breaks the accumulated karma of an entire lineage — and what that process looks and feels like from both sides.
 
 ### First Principle: Devi Is Not Only the Photo in Your Puja Room
 

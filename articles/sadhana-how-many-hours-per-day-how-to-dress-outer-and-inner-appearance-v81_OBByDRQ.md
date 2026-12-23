@@ -2,15 +2,15 @@
 layout: article
 title: "Sadhana: How Many Hours Per Day? How to Dress (Outer and Inner Appearance)"
 breadcrumbTitle: "Hours, Bhakti, Appearance"
-description: "Shri Praveen Radhakrishna explains why Bhakti matters more than counting hours, how Upasana matures into Tapasya over lifetimes, and why outer appearance should match your worldly role while inner remembrance stays fixed on Bhairava and Ma Adya."
-keywords: "Shri Praveen Radhakrishna, Bhairava, Khyapa Parampara, Khepa Tradition, Sadhana, Upasana, Tapasya, Virabhava, Bhakti Marga, Gyana Marga, Kali Yuga, procedural collapse, Kula, Vidhi, Prayoga, Adhara, Kshetrapala, Fifth Head, Brahma, Kala Bhairava, Batuka Bhairava, Ma Adya, Adya Kali, Kalika, Sri Krishna, Mahadeva, Bhima, Arjuna, appearance, dress, Samsara"
+description: "Shri Praveen Radhakrishnan explains why Bhakti matters more than counting hours, how Upasana matures into Tapasya over lifetimes, and why outer appearance should match your worldly role while inner remembrance stays fixed on Bhairava and Ma Adya."
+keywords: "Shri Praveen Radhakrishnan, Bhairava, Khyapa Parampara, Khepa Tradition, Sadhana, Upasana, Tapasya, Virabhava, Bhakti Marga, Gyana Marga, Kali Yuga, procedural collapse, Kula, Vidhi, Prayoga, Adhara, Kshetrapala, Fifth Head, Brahma, Kala Bhairava, Batuka Bhairava, Ma Adya, Adya Kali, Kalika, Sri Krishna, Mahadeva, Bhima, Arjuna, appearance, dress, Samsara"
 category: "Discourses, Questions & Practical Life"
-author: "??? Shri Praveen Radhakrishna"
+author: "🗣️ Shri Praveen Radhakrishnan"
 date: 2026-03-18 00:35:00
 readingTime: 9
 tags:
   - articles
-  - Shri Praveen Radhakrishna
+  - Shri Praveen Radhakrishnan
   - Bhairava
   - Khyapa Parampara
   - Sadhana
@@ -25,7 +25,7 @@ source: |
 
 Many sincere seekers quietly suffer from the same anxiety: *Am I doing enough?* How many hours should I sit? How perfect must my procedure be? And if I do not look outwardly spiritual, does it mean I am failing inside?
 
-Shri Praveen Radhakrishna answers these questions by placing them inside a larger map of growth: **Upasana → Sadhana → Tapasya → Virabhava → Oneness with the Deity**. This is not a ladder that must be climbed in one lifetime. It is more like a long river that carries the *Jeeva* (soul) across many births, sometimes through devotion, sometimes through doubt, sometimes even through detours where the same soul is born into other belief systems to learn what it must learn.
+Shri Praveen Radhakrishnan answers these questions by placing them inside a larger map of growth: **Upasana → Sadhana → Tapasya → Virabhava → Oneness with the Deity**. This is not a ladder that must be climbed in one lifetime. It is more like a long river that carries the *Jeeva* (soul) across many births, sometimes through devotion, sometimes through doubt, sometimes even through detours where the same soul is born into other belief systems to learn what it must learn.
 
 ### A Long Path Across Lifetimes
 
