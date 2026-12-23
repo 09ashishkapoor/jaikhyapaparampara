@@ -16,24 +16,17 @@ Also read `SEO-UNPLUG/README.md`, `SEO-UNPLUG/NEXT-STEPS.md`, `ACTION-PLAN.md`, 
 
 | Bucket | Pages |
 |---|---:|
-| Indexed | **946** |
-| Not indexed | **2,649** |
-| ├ Excluded by `noindex` | 1,352 |
-| ├ Crawled — currently not indexed | 710 |
-| ├ Discovered — currently not indexed | 507 |
-| ├ Alternate page with proper canonical | 70 |
-| ├ Not found (404) | 6 |
-| └ Page with redirect | 4 |
-| **Total known** | **3,595** |
+| Indexed | removed |
+| Not indexed | removed |
+| ├ Excluded by `noindex` | removed |
+| ├ Crawled — currently not indexed | removed |
+| ├ Discovered — currently not indexed | removed |
+| ├ Alternate page with proper canonical | removed |
+| ├ Not found (404) | removed |
+| └ Page with redirect | removed |
+| **Total known** | removed |
 
-Impressions from `Chart.csv`:
-
-| Window | Average/day |
-|---|---:|
-| Last 7 days | 1,226 |
-| Last 14 days | 1,282 |
-| Last 28 days | 1,115 |
-| First 7 recorded days | 817 |
+Impressions from `Chart.csv` were recorded here (figures removed from this public copy).
 
 Site shape at baseline:
 
@@ -51,9 +44,9 @@ Site shape at baseline:
 
 Known context for interpreting the CSV:
 
-- The 1,352 `noindex` pages are **stale** from the pre-2026-09-27 policy that noindexed tags with fewer than 8 articles. Live tag pages now return `index, follow`.
+- The `noindex` pages are **stale** from the pre-2026-09-27 policy that noindexed tags with fewer than 8 articles. Live tag pages now return `index, follow`.
 - The 2,248 tag URLs are 64% of the sitemap and dominate the “not indexed” buckets.
-- 946 indexed is **not** “946 of several thousand articles.” It is at most 946 of ~1,205 articles plus some tag pages. Get the real article number from GSC’s URL-prefix filter.
+- The indexed count mixes articles with some tag pages. Get the real article number from GSC’s URL-prefix filter.
 
 ## What shipped before this baseline
 
@@ -109,15 +102,15 @@ Read all four. Use the last row of `Chart.csv` as the new snapshot.
 
 | Bucket | Baseline | New | Delta | Meaning |
 |---|---:|---:|---:|---|
-| Indexed | 946 | | | |
-| Not indexed | 2,649 | | | |
-| `noindex` | 1,352 | | | Should fall sharply; if still ~1,352, investigate recrawl |
-| Crawled — not indexed | 710 | | | May rise as old noindex pages are reclassified |
-| Discovered — not indexed | 507 | | | Crawl demand |
-| Alternate canonical | 70 | | | Should stay flat |
-| 404 | 6 | | | Flat is fine |
-| Redirect | 4 | | | Flat is fine |
-| Total known | 3,595 | | | Should be ~sitemap size |
+| Indexed | removed | | | |
+| Not indexed | removed | | | |
+| `noindex` | removed | | | Should fall sharply; if still high, investigate recrawl |
+| Crawled — not indexed | removed | | | May rise as old noindex pages are reclassified |
+| Discovered — not indexed | removed | | | Crawl demand |
+| Alternate canonical | removed | | | Should stay flat |
+| 404 | removed | | | Flat is fine |
+| Redirect | removed | | | Flat is fine |
+| Total known | removed | | | Should be ~sitemap size |
 
 ### 3. Measure articles separately (primary metric)
 
@@ -175,7 +168,7 @@ Use these rules:
 | Article indexation ≥ 90% and crawled-not-indexed < 200 | Stop sitemap work. Move to internal linking, authority, and content quality. |
 | Article indexation 75–90% and crawled-not-indexed > 300 | Continue reader context on high-value articles; consider consolidating single-use tags. |
 | Article indexation < 75%, or indexed total dropped | Inspect noindex/canonical/robots on 10 unindexed articles; check the latest deploy; sample URL Inspection. |
-| `noindex` still > 1,000 after 6 weeks | Verify live `robots` meta on 10 random thin tag pages; check Cloudflare deploy; do not add more noindex. |
+| `noindex` still > 1,000 after 6 weeks | Verify live `robots` meta on removed random thin tag pages; check Cloudflare deploy; do not add more noindex. |
 | Impressions down > 20% | Check for accidental noindex, changed titles, or a broken deploy before changing policy. |
 | Sitemap URL count changed unexpectedly | Check `.eleventy.js` tag collections, `sitemap.liquid`, and the build log. |
 

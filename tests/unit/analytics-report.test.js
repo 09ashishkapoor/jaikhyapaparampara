@@ -302,6 +302,100 @@ test("follow-up measures merged actions, waits out the window, and flags stale o
 	assert.match(result.markdown, /\| improved \|/);
 });
 
+function followedAction(now, extra = {}) {
+	return {
+		id: "serp-followed",
+		type: "serp",
+		url: "/articles/art-a/",
+		query: QUERY,
+		probe: { kind: "query", key: QUERY },
+		baseline: { kind: "query", key: QUERY, ctr: 0.005, impressions: 100 },
+		opened: now,
+		status: "open",
+		...extra,
+	};
+}
+
+test("settled and stale follow-ups keep their result and expire after 56 days", () => {
+	const start = "2026-11-16";
+	let previous = {
+		actions: [
+			followedAction(start, { id: "settled", merged: dates.addDays(start, -30) }),
+			followedAction(start, { id: "stale", opened: dates.addDays(start, -30) }),
+		],
+		followup: [],
+	};
+	const seen = { settled: [], stale: [] };
+	for (let week = 0; week < 12; week += 1) {
+		const result = build({ now: dates.addDays(start, week * 7), previous });
+		for (const id of Object.keys(seen)) {
+			const entry = result.followup.find((item) => item.id === id);
+			if (entry) seen[id].push(`${entry.status} ${entry.settledAt}`);
+		}
+		previous = { actions: [], followup: result.followup };
+	}
+	assert.deepEqual(seen.settled, Array(9).fill(`improved ${start}`));
+	assert.deepEqual(seen.stale, Array(9).fill(`stale ${start}`));
+});
+
+test("a stale action that is merged later is measured again", () => {
+	const now = "2026-11-16";
+	const previous = {
+		actions: [],
+		followup: [followedAction(now, { status: "stale", settledAt: dates.addDays(now, -7), merged: dates.addDays(now, -3) })],
+	};
+	assert.equal(build({ now, previous }).followup[0].status, "measuring");
+});
+
+test("a merged action is judged only on the days after the change", () => {
+	const now = "2026-11-16";
+	const merged = dates.addDays(now, -20);
+	// 100 impressions a day before the change, 10 a day after it.
+	const rows = dates.dateRange(dates.addDays(now, -58), dates.addDays(now, -2)).map((date) => ({
+		source: "gsc",
+		dataset: "query",
+		date,
+		query: QUERY,
+		clicks: 0,
+		impressions: date < merged ? 100 : 10,
+		ctr: 0,
+		position: 8,
+	}));
+	const result = report.buildReport({
+		rows,
+		articles: makeArticles({ now }),
+		now,
+		previous: {
+			actions: [followedAction(now, { merged, baseline: { kind: "query", key: QUERY, ctr: 0, impressions: 2800 } })],
+		},
+	});
+	const [entry] = result.followup;
+	assert.deepEqual(entry.measured, { start: dates.addDays(merged, 2), end: dates.addDays(now, -2), days: 17 });
+	assert.equal(entry.delta.impressions, 170);
+	assert.equal(entry.status, "regressed");
+});
+
+test("an open action found again is queued once and keeps its opening date", () => {
+	const first = "2026-11-16";
+	const second = dates.addDays(first, 7);
+	const previous = build({ now: first });
+	const result = build({ now: second, previous });
+	const keys = result.actions.map((action) => action.source_file || action.url || action.query);
+	assert.equal(new Set(keys).size, keys.length);
+	const repeated = result.actions.filter((action) => previous.actions.some((old) => old.id === action.id));
+	assert.ok(repeated.length > 0);
+	assert.ok(repeated.every((action) => action.opened === first));
+});
+
+test("an article that is still being measured gets no new action", () => {
+	const now = "2026-11-16";
+	const [target] = build({ now }).actions;
+	const previous = { actions: [{ ...target, merged: dates.addDays(now, -5) }] };
+	const result = build({ now, previous });
+	assert.equal(result.followup[0].status, "measuring");
+	assert.ok(result.actions.every((action) => action.source_file !== target.source_file));
+});
+
 test("one internal-linking action survives a queue full of SERP work", () => {
 	const now = "2026-11-16";
 	const end = dates.addDays(now, -2);

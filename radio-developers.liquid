@@ -103,7 +103,7 @@ ogImageAlt: "Shri Praveen Radhakrishnan before the shrine of Ma Kali"
       player does more (current talk, progress, history) by polling the
       now-playing endpoint every 15 seconds.
     </p>
-    <pre class="dev-code"><code>&lt;audio controls preload="none"
+    <pre class="dev-code" tabindex="0"><code>&lt;audio controls preload="none"
   src="https://radio.jaikhyapaparampara.com/listen/guru_vani_radio/radio.mp3"&gt;
 &lt;/audio&gt;</code></pre>
     <p>
@@ -111,7 +111,7 @@ ogImageAlt: "Shri Praveen Radhakrishnan before the shrine of Ma Kali"
       can be framed &mdash; it sends no <code>X-Frame-Options</code> and no
       <code>frame-ancestors</code> policy:
     </p>
-    <pre class="dev-code"><code>&lt;iframe
+    <pre class="dev-code" tabindex="0"><code>&lt;iframe
   src="https://radio.jaikhyapaparampara.com/public/guru_vani_radio"
   title="Guru Vani Radio"
   width="100%" height="520" style="border:0"
@@ -133,7 +133,7 @@ ogImageAlt: "Shri Praveen Radhakrishnan before the shrine of Ma Kali"
       it asks for <code>Icy-MetaData: 1</code>, strips the interleaved metadata,
       and merges the current talk title into <code>player.mediaMetadata</code>.
     </p>
-    <pre class="dev-code"><code>// Gradle: media3-exoplayer and media3-session
+    <pre class="dev-code" tabindex="0"><code>// Gradle: media3-exoplayer and media3-session
 // Manifest: INTERNET, FOREGROUND_SERVICE, FOREGROUND_SERVICE_MEDIA_PLAYBACK
 private const val STREAM = "https://radio.jaikhyapaparampara.com/listen/guru_vani_radio/radio.mp3"
 
@@ -206,7 +206,7 @@ class PlaybackService : MediaSessionService() {
       reconnect logic. AVPlayer also does not expose ICY metadata, so poll the
       now-playing JSON for the current talk.
     </p>
-    <pre class="dev-code"><code>// Info.plist: UIBackgroundModes = ["audio"]
+    <pre class="dev-code" tabindex="0"><code>// Info.plist: UIBackgroundModes = ["audio"]
 import AVFoundation
 import MediaPlayer
 
@@ -291,7 +291,7 @@ final class RadioPlayer {
       <li>Use the same tap-first design; it is the only behaviour you can rely on across browsers and WebViews.</li>
     </ul>
     <h3>The pattern that works</h3>
-    <pre class="dev-code"><code>const audio = document.querySelector('#radio-audio');
+    <pre class="dev-code" tabindex="0"><code>const audio = document.querySelector('#radio-audio');
 document.querySelector('#radio-toggle').addEventListener('click', () =&gt; {
   audio.play().catch((error) =&gt; {
     if (error.name === 'NotAllowedError') {

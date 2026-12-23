@@ -9,9 +9,12 @@ else
   exit 127
 fi
 
-"$npm_cmd" run sync-readme-count
-
-if [ -f README.md ]; then
-  git add README.md || true
+# Stage the synced article count only when README.md had no unstaged edits, so a
+# commit never picks up unrelated work in progress.
+if git diff --quiet -- README.md; then
+  "$npm_cmd" run sync-readme-count
+  git add README.md
+else
+  echo "pre-commit: README.md has unstaged edits; skipping the article count sync"
 fi
 

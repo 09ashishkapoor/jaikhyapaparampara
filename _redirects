@@ -3,13 +3,6 @@
 # gallery.html clean URL redirect
 /gallery.html /gallery/ 301
 
-# Handle articles pagination
-/articles/2 /articles/2/index.html 200
-/articles/3 /articles/3/index.html 200
-
-# Ensure trailing slashes work
-/articles /articles/index.html 200
-
 # Duplicate article redirects (old URL → canonical URL)
 /articles/batuka-swarnakarshana-bhairava-the-hero-nayaka-king-kubera-guru-79a005bKk54/ /articles/batuka-swarnakarshana-bhairava-the-hero-the-nayaka-the-king-kuberas-guru-79a005bKk54/ 301
 /articles/om-bhairavaya-namaha-valid-mantra-good-bad-days-agni-chakra-sadhana-9kGcXNtMJ2Q/ /articles/aum-bhairavaya-namah-a-fake-mantra-good-and-bad-days-in-sadhana-the-agni-chakra-9kGcXNtMJ2Q/ 301
@@ -35,6 +28,7 @@
 /tags/dream-initiation/ /tags/dream-vision/ 301
 /tags/self-reflection/ /articles/ 301
 /tags/khanjanmas-jivans/ /tags/khanjanmas/ 301
+/tags/shri-praveen-radhakrishna/ /tags/shri-praveen-radhakrishnan/ 301
 
 # Preserve tag URLs changed by the Eleventy 3 slugify upgrade
 /tags/god-s-absence/ /tags/gods-absence/ 301

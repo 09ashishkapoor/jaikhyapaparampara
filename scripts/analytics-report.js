@@ -5,7 +5,7 @@
 //
 //   npm run analytics:report                          # R2 -> a local report dir
 //   npm run analytics:report -- --reports-dir DIR     # write into a reports checkout
-//   npm run analytics:report -- --fixtures --store-dir .analytics/fixture-store
+//   npm run analytics:report -- --store-dir .analytics/fixture-store
 //
 // The report is two files: a one-screen Markdown digest and a machine-readable
 // action queue. They are committed to a private repository, never to this one

@@ -37,7 +37,7 @@ ogImageAlt: "Shri Praveen Radhakrishnan before the shrine of Ma Kali"
 .radio-toggle{display:inline-flex;align-items:center;justify-content:center;width:56px;height:56px;min-width:56px;border-radius:50%;border:0;cursor:pointer;background:var(--gold-gradient);color:#2a1010;box-shadow:0 6px 18px rgba(232,196,104,.25);transition:transform .18s ease,filter .18s ease}
 .radio-toggle:hover{transform:translateY(-2px)}
 .radio-toggle:focus-visible{outline:2px solid var(--accent-bright);outline-offset:3px}
-.radio-toggle[disabled]{opacity:.5;cursor:not-allowed;transform:none}
+.radio-toggle[aria-busy="true"]{opacity:.6}
 .radio-toggle svg{width:24px;height:24px;fill:currentColor}
 .radio-toggle svg.radio-icon-pause{display:none}
 .radio-toggle.is-playing svg.radio-icon-play{display:none}
@@ -381,6 +381,9 @@ ogImageAlt: "Shri Praveen Radhakrishnan before the shrine of Ma Kali"
   var state = {
     playing: false,
     loading: false,
+    paused: false,
+    needsReload: false,
+    attempt: 0,
     online: null,
     anchor: null,
     lastSongId: null
@@ -429,11 +432,14 @@ ogImageAlt: "Shri Praveen Radhakrishnan before the shrine of Ma Kali"
     toggle.classList.toggle('is-playing', isPlaying);
     toggle.setAttribute('aria-label', isPlaying ? 'Pause Guru Vani Radio' : 'Play Guru Vani Radio');
     toggle.setAttribute('aria-pressed', isPlaying ? 'true' : 'false');
+    if (isPlaying) state.paused = false;
   }
 
   function setLoading(isLoading) {
     state.loading = isLoading;
-    toggle.disabled = isLoading;
+    toggle.setAttribute('aria-busy', isLoading ? 'true' : 'false');
+    if (isLoading) toggle.setAttribute('aria-label', 'Stop connecting to Guru Vani Radio');
+    else if (!state.playing) toggle.setAttribute('aria-label', 'Play Guru Vani Radio');
   }
 
   function renderProgress() {
@@ -562,18 +568,25 @@ ogImageAlt: "Shri Praveen Radhakrishnan before the shrine of Ma Kali"
 
   function play() {
     pauseAmbience();
+    state.paused = false;
     setLoading(true);
     setStatus('live', 'Tuning in\u2026');
 
-    if (!audio.currentSrc && !audio.getAttribute('src')) {
+    // Setting src again opens a new connection. Without it, resuming after a
+    // pause would continue from old buffered audio instead of the broadcast.
+    if (state.needsReload || (!audio.currentSrc && !audio.getAttribute('src'))) {
+      state.needsReload = false;
       audio.setAttribute('src', STREAM_URL);
     }
 
+    var id = ++state.attempt;
     var attempt = audio.play();
     if (attempt && typeof attempt.then === 'function') {
       attempt.then(function () {
-        setLoading(false);
+        if (id === state.attempt) setLoading(false);
       }).catch(function (error) {
+        if (id !== state.attempt) return;
+        state.needsReload = true;
         setLoading(false);
         setPlaying(false);
         setStatus('error', playFailureMessage(error));
@@ -581,8 +594,13 @@ ogImageAlt: "Shri Praveen Radhakrishnan before the shrine of Ma Kali"
     }
   }
 
+  // Also cancels a connection that is still being made.
   function pause() {
+    state.attempt++;
+    state.paused = true;
+    state.needsReload = true;
     audio.pause();
+    setLoading(false);
     setStatus('live', 'Paused');
   }
 
@@ -598,15 +616,20 @@ ogImageAlt: "Shri Praveen Radhakrishnan before the shrine of Ma Kali"
   });
 
   audio.addEventListener('waiting', function () {
-    if (!audio.paused) setStatus('live', 'Reconnecting\u2026');
+    if (state.playing && !audio.paused) setStatus('live', 'Reconnecting\u2026');
   });
 
+  // Fires for our own pause() and when the system pauses us (a call, a headset).
   audio.addEventListener('pause', function () {
+    state.paused = true;
+    state.needsReload = true;
     setPlaying(false);
     if (state.online) setStatus('live', 'Paused');
   });
 
   audio.addEventListener('error', function () {
+    state.attempt++;
+    state.needsReload = true;
     setLoading(false);
     setPlaying(false);
     setStatus('offline', 'The stream is unreachable right now.');
@@ -659,13 +682,13 @@ ogImageAlt: "Shri Praveen Radhakrishnan before the shrine of Ma Kali"
         renderTrack(data);
         renderRecent(data.song_history);
 
-        if (!state.playing) {
+        if (!state.playing && !state.loading && !(state.paused && state.online)) {
           setStatus(state.online ? 'live' : 'offline', state.online ? 'Live now' : 'Station offline');
         }
       })
       .catch(function () {
         state.online = false;
-        if (!state.playing) {
+        if (!state.playing && !state.loading) {
           setStatus('error', 'Cannot reach the station right now.');
         }
       });

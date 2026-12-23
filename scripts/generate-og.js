@@ -6,7 +6,8 @@
 //   npm run og -- --check   exit 1 if any card is missing or stale
 //   npm run og -- --only <slug> [--limit N]
 //
-// Cards are keyed by article file slug (the same slug as the page URL). The
+// Cards are keyed by article file slug (the same slug as the page URL). Pages
+// that are not articles are listed in lib/pageCards.js. The
 // cache lives in _data/cache/og-cache.json and is committed so a fresh clone
 // does not re-render 1,205 unchanged cards.
 //
@@ -21,6 +22,7 @@ const sharp = require("sharp");
 const satori = require("satori").default;
 const { Resvg } = require("@resvg/resvg-js");
 const { categoryLabel } = require("../lib/taxonomy.js");
+const { pages } = require("../lib/pageCards.js");
 
 const ROOT = path.join(__dirname, "..");
 const ARTICLE_DIR = path.join(ROOT, "articles");
@@ -239,6 +241,10 @@ function buildCard(title, category) {
 	);
 }
 
+function readPages() {
+	return pages.map(({ slug, title, label }) => ({ slug, title, category: label }));
+}
+
 function readArticles() {
 	return fs
 		.readdirSync(ARTICLE_DIR)
@@ -360,12 +366,12 @@ async function main() {
 	fs.mkdirSync(CARD_DIR, { recursive: true });
 	fs.mkdirSync(TMP_DIR, { recursive: true });
 
-	const allArticles = readArticles();
+	const allArticles = [...readArticles(), ...readPages()];
 	let articles = allArticles;
 	if (args.only) articles = articles.filter((a) => a.slug === args.only);
 	if (args.limit > 0) articles = articles.slice(0, args.limit);
 	if (args.only && articles.length === 0) {
-		throw new Error(`No article with slug "${args.only}"`);
+		throw new Error(`No article or page card with slug "${args.only}"`);
 	}
 
 	const cache = loadCache();
@@ -395,7 +401,7 @@ async function main() {
 		for (const slug of orphans) console.log(`orphan  ${slug}`);
 		const total = stale.length + orphans.length;
 		console.log(
-			`${allArticles.length} articles, ${total} card(s) need attention${total ? "" : " — all current"}`,
+			`${allArticles.length} cards, ${total} card(s) need attention${total ? "" : " — all current"}`,
 		);
 		process.exit(total ? 1 : 0);
 	}

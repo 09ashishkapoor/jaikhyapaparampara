@@ -120,13 +120,13 @@ Side effect to know about: six articles moved hubs because hub membership is a s
 
 | Bucket | Pages |
 |---|---|
-| Indexed | 946 |
-| Excluded by `noindex` | 1,352 |
-| Crawled — currently not indexed | 710 |
-| Discovered — currently not indexed | 507 |
-| Alternate page with proper canonical | 70 |
-| 404 | 6 |
-| Page with redirect | 4 |
-| **Total known** | **~3,595** |
+| Indexed | removed |
+| Excluded by `noindex` | removed |
+| Crawled — currently not indexed | removed |
+| Discovered — currently not indexed | removed |
+| Alternate page with proper canonical | removed |
+| 404 | removed |
+| Page with redirect | removed |
+| **Total known** | removed |
 
 The fix is structural: cut the tag URLs back to curated hubs and concentrate crawl budget on articles. Phase 4 improved the articles themselves; Phase 1 fixed whether Google spends time on them.

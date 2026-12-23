@@ -18,4 +18,4 @@ Pi discovers this project skill at `.agents/skills/transcript-context/SKILL.md`.
 
 ## Batch drafting
 
-The per-article rules above remain the quality standard. For the repeatable queue, use `scripts/transcript_context.py` as documented in `SEO-UNPLUG/PHASE-4-BATCH.md`. It prepares 5 articles by default, drafts summaries in one model call, validates them, inserts the paragraphs, and runs this guard before and after every edit. The reviewed loop keeps a human in the loop; `auto` applies without review, so the applier's validation and this guard are the only gates.
+The per-article rules above remain the quality standard. For the repeatable queue, use `scripts/transcript_context.py` as documented in `archive/SEO-UNPLUG/PHASE-4-BATCH.md`. It prepares 5 articles by default, drafts summaries in one model call, validates them, inserts the paragraphs, and runs this guard before and after every edit. A person reviews every draft before `apply` inserts it. The former `auto` command, which applied and committed drafts without review, has been removed.

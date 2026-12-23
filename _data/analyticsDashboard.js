@@ -1,9 +1,9 @@
 // Build-time view of the analytics dashboard.
 //
-// The nightly job writes analytics/dashboard.json to R2; `npm run analytics:fetch`
-// copies it to .analytics/dashboard.json before Eleventy runs. The file is
-// gitignored, and its absence is a supported state: /stats/ renders setup
-// instructions instead of failing the build.
+// For local preview only. `npm run analytics:fetch` or `npm run analytics:fixtures`
+// writes the gitignored .analytics/dashboard.json; the build commands never fetch
+// it, because /stats/ is public. Without the file /stats/ renders setup
+// instructions.
 const fs = require("fs");
 const path = require("path");
 
@@ -21,4 +21,5 @@ function loadDashboard() {
 	}
 }
 
-module.exports = loadDashboard();
+// Export the function, not its result: `eleventy --serve` crashes on a null export.
+module.exports = loadDashboard;

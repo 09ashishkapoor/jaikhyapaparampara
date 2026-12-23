@@ -1,13 +1,18 @@
 /*
   X-Content-Type-Options: nosniff
   X-Frame-Options: DENY
-  X-XSS-Protection: 1; mode=block
   Referrer-Policy: strict-origin-when-cross-origin
-  Content-Security-Policy: script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com https://cdnjs.cloudflare.com; connect-src 'self' https://radio.jaikhyapaparampara.com; media-src 'self' https://radio.jaikhyapaparampara.com; style-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com; img-src 'self' data: https:; font-src 'self' https://cdnjs.cloudflare.com; default-src 'self' https:;
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
+  Strict-Transport-Security: max-age=86400
+  Content-Security-Policy: default-src 'self' https:; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com; connect-src 'self' https://radio.jaikhyapaparampara.com; media-src 'self' https://radio.jaikhyapaparampara.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self'; object-src 'none'; base-uri 'self'; frame-ancestors 'none'
 
-# /stats/ is a private analytics dashboard. Cloudflare Access is the real access
-# control; noindex and no-store are defence in depth so a leaked path never
-# ends up in a search index or a shared cache.
+# Strict-Transport-Security starts at one day on purpose. Raise it once the live
+# site has run with it, and add includeSubDomains only after every subdomain
+# (radio, calendar, mantrini, names) is confirmed to be HTTPS only.
+
+# /stats/ is publicly reachable and has no access control, so it must never hold
+# traffic data. Production builds do not fetch any (AGENTS.md rule 9); noindex and
+# no-store only keep the empty page out of search indexes and shared caches.
 /stats/
   X-Robots-Tag: noindex, nofollow
   Cache-Control: private, no-store

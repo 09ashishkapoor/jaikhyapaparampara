@@ -197,7 +197,7 @@ mark {
     <header class="search-header">
         <span class="search-eyebrow">✦ Search the Library</span>
         <h1 class="search-title">Search All Articles</h1>
-        <p class="search-description">Search 1200+ sacred teachings by title, topic, tag, summary, or full article text.</p>
+        <p class="search-description">Search {{ collections.articles | size | commafy }} sacred teachings by title, topic, tag, summary, or full article text.</p>
 
         <div class="search-bar-wrap">
             <input
@@ -253,6 +253,28 @@ mark {
     var debounceTimer = null;
     var lastQuery = '';
 
+    // Latin letters with diacritics compare as their base letter, so "kālī" and
+    // "kali" find the same articles. The result always has the same length as its
+    // NFC input, which lets highlight() map matches back onto the original text.
+    // Other scripts are left alone: Devanagari vowel signs are not decoration.
+    function fold(value) {
+        return String(value || '').normalize('NFC').replace(/[\u00C0-\u024F\u1E00-\u1EFF]/g, function(letter) {
+            var base = letter.normalize('NFD').replace(/[\u0300-\u036F]/g, '');
+            return base.length === 1 ? base : letter;
+        });
+    }
+
+    function withFoldedFields(entry) {
+        entry.folded = {
+            title: fold(entry.title),
+            tags: fold((entry.tags || []).join(' ')),
+            categoryLabel: fold(entry.categoryLabel),
+            category: fold(entry.category),
+            description: fold(entry.description)
+        };
+        return entry;
+    }
+
     function getArticles() {
         if (articles) return Promise.resolve(articles);
         if (!articlesPromise) {
@@ -261,7 +283,7 @@ mark {
                     if (!r.ok) throw new Error('Search index request failed');
                     return r.json();
                 })
-                .then(function(d) { articles = d; return d; })
+                .then(function(d) { articles = d.map(withFoldedFields); return articles; })
                 .catch(function(error) {
                     articlesPromise = null;
                     throw error;
@@ -285,7 +307,10 @@ mark {
                 var map = Object.create(null);
                 for (var i = 0; i < entries.length; i++) {
                     var entry = entries[i];
-                    if (entry && entry.url) map[entry.url] = entry.content || '';
+                    if (entry && entry.url) map[entry.url] = {
+                        text: String(entry.content || '').normalize('NFC'),
+                        folded: fold(entry.content)
+                    };
                 }
                 bodyByUrl = map;
                 bodyState = 'ready';
@@ -306,15 +331,23 @@ mark {
             .replace(/"/g, '&quot;');
     }
 
-    function highlight(text, terms) {
-        if (!terms.length) return escHTML(text);
-        var escaped = escHTML(text);
-        terms.forEach(function(term) {
-            if (!term) return;
-            var re = new RegExp('(' + term.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')', 'gi');
-            escaped = escaped.replace(re, '<mark>$1</mark>');
-        });
-        return escaped;
+    // One pass over the unescaped text with every term in a single pattern. Adding
+    // <mark> one term at a time let a later term match inside earlier markup.
+    function highlight(text, pattern) {
+        var source = String(text || '').normalize('NFC');
+        if (!pattern) return escHTML(source);
+        var folded = fold(source);
+        var html = '';
+        var cursor = 0;
+        var match;
+        pattern.lastIndex = 0;
+        while ((match = pattern.exec(folded))) {
+            var start = match.index + match[1].length;
+            var end = start + match[2].length;
+            html += escHTML(source.slice(cursor, start)) + '<mark>' + escHTML(source.slice(start, end)) + '</mark>';
+            cursor = end;
+        }
+        return html + escHTML(source.slice(cursor));
     }
 
     // Rank hits by the strongest field a term appears in: metadata first, then
@@ -328,26 +361,33 @@ mark {
         return new RegExp('(^|[^a-z0-9])' + escapeRegExp(term), 'i');
     }
 
-    function fieldWeight(entry, pattern, bodyText) {
-        if (pattern.test(entry.title || '')) return 8;
-        if (pattern.test((entry.tags || []).join(' '))) return 6;
-        if (pattern.test(entry.categoryLabel || '')) return 4;
-        if (pattern.test(entry.category || '')) return 3;
-        if (pattern.test(entry.description || '')) return 2;
-        if (bodyText && pattern.test(bodyText)) return 1;
+    // Longest first, so "kalika" is marked whole when "kali" is also searched.
+    function highlightPattern(terms) {
+        if (!terms.length) return null;
+        var alternatives = terms.slice().sort(function(a, b) { return b.length - a.length; }).map(escapeRegExp);
+        return new RegExp('(^|[^a-z0-9])(' + alternatives.join('|') + ')', 'gi');
+    }
+
+    function fieldWeight(entry, pattern, body) {
+        if (pattern.test(entry.folded.title)) return 8;
+        if (pattern.test(entry.folded.tags)) return 6;
+        if (pattern.test(entry.folded.categoryLabel)) return 4;
+        if (pattern.test(entry.folded.category)) return 3;
+        if (pattern.test(entry.folded.description)) return 2;
+        if (body && pattern.test(body.folded)) return 1;
         return 0;
     }
 
-    function scoreEntry(entry, patterns, phrase, bodyText) {
+    function scoreEntry(entry, patterns, phrase, body) {
         var matched = 0;
         var score = 0;
         for (var i = 0; i < patterns.length; i++) {
-            var weight = fieldWeight(entry, patterns[i], bodyText);
+            var weight = fieldWeight(entry, patterns[i], body);
             if (!weight) continue;
             matched++;
             score += weight;
         }
-        if (phrase && (entry.title || '').toLowerCase().indexOf(phrase) !== -1) {
+        if (phrase && entry.folded.title.toLowerCase().indexOf(phrase) !== -1) {
             score += 10;
         }
         return { matched: matched, score: score };
@@ -359,10 +399,11 @@ mark {
         return bt - at;
     }
 
-    function bodySnippet(content, patterns, maxLen) {
+    function bodySnippet(body, patterns, maxLen) {
+        var content = body.text;
         var pos = -1;
         for (var i = 0; i < patterns.length; i++) {
-            var match = patterns[i].exec(content);
+            var match = patterns[i].exec(body.folded);
             if (match) { pos = match.index; break; }
         }
         if (pos === -1) return '';
@@ -374,9 +415,9 @@ mark {
         return snippet;
     }
 
-    function excerptFor(article, bodyText, patterns) {
-        if (bodyText) {
-            var snippet = bodySnippet(bodyText, patterns, 200);
+    function excerptFor(article, body, patterns) {
+        if (body) {
+            var snippet = bodySnippet(body, patterns, 200);
             if (snippet) return snippet;
         }
         return article.description || (article.tags || []).join(', ');
@@ -385,9 +426,9 @@ mark {
     function render(data, terms, patterns, phrase) {
         var bodyPending = bodyState === 'loading';
         var scored = data.map(function(entry) {
-            var bodyText = bodyByUrl && bodyByUrl[entry.url];
-            var result = scoreEntry(entry, patterns, phrase, bodyText);
-            return { article: entry, matched: result.matched, score: result.score, bodyText: bodyText };
+            var body = bodyByUrl && bodyByUrl[entry.url];
+            var result = scoreEntry(entry, patterns, phrase, body);
+            return { article: entry, matched: result.matched, score: result.score, body: body };
         });
 
         var hits = scored.filter(function(hit) { return hit.matched === terms.length; });
@@ -425,21 +466,22 @@ mark {
         }
 
         var shown = hits.slice(0, MAX_RESULTS);
+        var marker = highlightPattern(terms);
         resultsCount.textContent = hits.length + ' article' + (hits.length !== 1 ? 's' : '') + ' found';
         headerBar.style.display = 'flex';
         noResults.style.display = 'none';
 
         resultsList.innerHTML = shown.map(function(hit) {
             var a = hit.article;
-            var excerpt = excerptFor(a, hit.bodyText, patterns);
+            var excerpt = excerptFor(a, hit.body, patterns);
             return '<li class="result-item">' +
                 '<a href="' + escHTML(a.url) + '" class="result-link">' +
                     '<div class="result-header">' +
                         '<span class="result-category">' + escHTML(a.categoryLabel || a.category) + '</span>' +
                         (a.readingTime ? '<span class="result-meta">⏱ ' + escHTML(String(a.readingTime)) + ' min read</span>' : '') +
                     '</div>' +
-                    '<h2 class="result-title">' + highlight(a.title, terms) + '</h2>' +
-                    '<p class="result-excerpt">' + highlight(excerpt, terms) + '</p>' +
+                    '<h2 class="result-title">' + highlight(a.title, marker) + '</h2>' +
+                    '<p class="result-excerpt">' + highlight(excerpt, marker) + '</p>' +
                 '</a>' +
                 '</li>';
         }).join('');
@@ -473,7 +515,7 @@ mark {
 
         getArticles().then(function(data) {
             if (input.value.trim() !== q) return;
-            var terms = q.toLowerCase().split(/\s+/).filter(Boolean);
+            var terms = fold(q).toLowerCase().split(/\s+/).filter(Boolean);
             var patterns = terms.map(termPattern);
             var phrase = terms.join(' ');
             if (q.length >= TEXT_INDEX_MIN_QUERY) loadBodyIndex();

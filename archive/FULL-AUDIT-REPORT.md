@@ -12,7 +12,7 @@ Checked 22 October 2026 (UTC). Business type: noncommercial spiritual knowledge 
 
 1. **High — taxonomy index bloat risk:** 2,248 tag URLs make up 64% of the sitemap. In a random sample, 12/21 tags list just one article; 11/21 tag pages had fewer than 150 visible words (navigation included). Example: `/tags/ganapati/` has one article and ~140 words; Google's URL Inspection returned **“URL is unknown to Google”** for that particular URL. This does not prove that all tag pages are unindexed or harmful. Review actual indexed/low-value tag counts in GSC before pruning or applying `noindex`.
 2. **Medium — repetitive archive descriptions:** Sampled `/articles/2/` through `/articles/6/` share one description; `/articles/a-z/2/` through `/articles/a-z/6/` share another. Titles and canonicals differ. Give page-specific summaries if these pages earn search impressions; otherwise this is a lower-priority snippet issue.
-3. **Medium — content quick wins:** GSC query/page rows identify `bhadrakali` (854 impressions, 4 clicks, position 9.5), `krishnananda agamavagisha` (539, 5, position 8.2), and `batuka bhairava brahma kavacham` (347, 27, position 7.2). Verify query intent and strengthen the relevant articles' answers, titles, introductory text, and contextual internal links; don't stuff terms.
+3. **Medium — content quick wins:** GSC query/page rows identify three queries worth improving (queries and figures removed from this public copy). Verify query intent and strengthen the relevant articles' answers, titles, introductory text, and contextual internal links; don't stuff terms.
 4. **Low — gallery semantics:** `/gallery/` has two H1s (site name and gallery heading) and one image lacking nonempty alt text (source attribute empty in rendered HTML). Check whether that image is decorative; if so, `alt=""` is appropriate. Make the site-name heading non-H1 if the gallery title is the page's primary heading.
 
 ## Technical and indexation
@@ -26,7 +26,7 @@ Checked 22 October 2026 (UTC). Business type: noncommercial spiritual knowledge 
 
 - Sampled article pages contain at least ~724 visible words; this is not an originality, accuracy, E-E-A-T or full duplicate-content evaluation. Sampled tag pages are often brief. Articles, archive and tags contain internal links; this check did not validate every destination.
 - Titles and descriptions were present on all 60 pages; H1 was singular except gallery. Five sampled newest-first archive pages and five A–Z archive pages each reused their group's description.
-- GSC query/page output had 1,062 rows, totaling **402 clicks and 9,854 impressions across returned rows** for 24 September–19 October 2026. These are returned query/page rows, not necessarily the property's total search traffic. Search Console data lags a few days.
+- GSC query/page output was read for 24 September–19 October 2026 (figures removed from this public copy). These are returned query/page rows, not necessarily the property's total search traffic. Search Console data lags a few days.
 
 ## Structured data, images and AI readiness
 

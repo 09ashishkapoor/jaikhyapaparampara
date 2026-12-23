@@ -6,8 +6,8 @@
     "prepare": "husky",
     "clean": "node -e \"require('fs').rmSync('_site', { recursive: true, force: true, maxRetries: 10, retryDelay: 200 })\"",
     "sync-readme-count": "node scripts/update_readme_article_count.js || python scripts/update_readme_article_count.py || python3 scripts/update_readme_article_count.py",
-    "build": "npm run clean && npm run sync-readme-count && npm run analytics:fetch && eleventy && node scripts/update_build.js _site/index.html",
-    "build:test": "npm run clean && npm run analytics:fetch && eleventy",
+    "build": "npm run clean && npm run sync-readme-count && eleventy && node scripts/update_build.js _site/index.html",
+    "build:test": "npm run clean && eleventy",
     "serve": "npm run clean && npm run sync-readme-count && eleventy --serve",
     "start": "npm run clean && npm run sync-readme-count && eleventy --serve",
     "update-build": "node scripts/update_build.js",
@@ -15,8 +15,8 @@
     "context:prepare": "python scripts/transcript_context.py prepare",
     "context:run": "python scripts/transcript_context.py run",
     "context:apply": "python scripts/transcript_context.py apply",
-    "context:auto": "python scripts/transcript_context.py auto",
     "validate": "playwright test",
+    "check:content": "node scripts/check-content.js",
     "check:archive": "node scripts/check_article_archive.js _site",
     "validate:update-snapshots": "playwright test tests/visual --update-snapshots",
     "sitemap:dates": "node scripts/build_lastmod.js",
@@ -32,7 +32,7 @@
     "analytics:report": "node scripts/analytics-report.js",
     "analytics:querymap": "node scripts/analytics-querymap.js",
     "test:analytics": "node --test tests/unit/analytics.test.js tests/unit/analytics-report.test.js tests/unit/analytics-querymap.test.js",
-    "test:unit": "node --test tests/unit/analytics.test.js tests/unit/analytics-report.test.js tests/unit/analytics-querymap.test.js tests/unit/image-attributes.test.js tests/unit/article-navigation.test.js"
+    "test:unit": "node --test tests/unit/analytics.test.js tests/unit/analytics-report.test.js tests/unit/analytics-querymap.test.js tests/unit/image-attributes.test.js tests/unit/article-navigation.test.js tests/unit/article-index.test.js tests/unit/check-content.test.js"
   },
   "keywords": [
     "spiritual",
@@ -41,6 +41,9 @@
   ],
   "author": "KaliPutra-Ashish",
   "license": "ISC",
+  "overrides": {
+    "fflate": "0.7.5"
+  },
   "devDependencies": {
     "@11ty/eleventy": "^3.1.7",
     "@axe-core/playwright": "^4.11.1",

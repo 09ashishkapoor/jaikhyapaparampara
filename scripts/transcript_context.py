@@ -5,6 +5,7 @@ The single-article skill stays the source of truth for what a context
 paragraph must be. This script only automates the repetitive parts:
 finding eligible articles, preparing one batch file, and inserting
 reviewed paragraphs without touching frontmatter or transcript text.
+Nothing is applied or committed without a person reviewing the draft first.
 
 Usage:
     python scripts/transcript_context.py status
@@ -275,8 +276,6 @@ def run(args):
     review_path = write_review(batch_path, out_path)
     print(out_path)
     print(review_path)
-    if args.apply:
-        return apply_summaries(out_path, dry_run=False)
     print("Review the summaries, then run: python scripts/transcript_context.py apply " + str(out_path))
     return 0
 
@@ -392,61 +391,6 @@ def apply_command(args):
     return apply_summaries(args.batch, dry_run=args.dry_run)
 
 
-def build_site():
-    npm = shutil.which("npm")
-    if not npm:
-        print("npm not found; skipping build check.", file=sys.stderr)
-        return 0
-    return subprocess.run([npm, "run", "build:test"], cwd=ROOT).returncode
-
-
-def commit_applied():
-    changed = subprocess.run(
-        ["git", "diff", "--name-only", "--", "articles"],
-        cwd=ROOT,
-        capture_output=True,
-        text=True,
-    ).stdout.split()
-    if not changed:
-        return 0
-    add = subprocess.run(["git", "add", "--", *changed], cwd=ROOT)
-    commit = subprocess.run(
-        ["git", "commit", "-m", f"Add transcript context to {len(changed)} articles"],
-        cwd=ROOT,
-    )
-    if add.returncode or commit.returncode:
-        return 1
-    print(f"Committed {len(changed)} article(s).")
-    return 0
-
-
-def auto(args):
-    args.fixed = True
-    args.apply = True
-    if not args.no_build and build_site() != 0:
-        print("Baseline build failed; stopping.", file=sys.stderr)
-        return 1
-    previous = None
-    rounds = 0
-    while True:
-        remaining = sum(1 for row in candidates() if not row["has_context"])
-        if remaining == 0:
-            print("All articles have context.")
-            break
-        if args.max_batches and rounds >= args.max_batches:
-            print(f"Stopping after {rounds} batch(es).")
-            break
-        if remaining == previous:
-            print("No progress in the last batch; stopping so it can be inspected.", file=sys.stderr)
-            return 1
-        previous = remaining
-        rounds += 1
-        print(f"{remaining} article(s) left (batch {rounds}).")
-        if run(args) != 0 or commit_applied() != 0:
-            return 1
-    return 0 if args.no_build else build_site()
-
-
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     sub = parser.add_subparsers(dest="command", required=True)
@@ -463,20 +407,12 @@ def main():
     run_parser.add_argument("--limit", type=int, default=5)
     run_parser.add_argument("--offset", type=int, default=0)
     run_parser.add_argument("--fixed", action="store_true", help="Use next-batch.* names for the click workflow")
-    run_parser.add_argument("--apply", action="store_true", help="Apply immediately instead of waiting for review")
     run_parser.set_defaults(func=run)
 
     apply_parser = sub.add_parser("apply", help="Insert reviewed summaries")
     apply_parser.add_argument("batch")
     apply_parser.add_argument("--dry-run", action="store_true")
     apply_parser.set_defaults(func=apply_command)
-
-    auto_parser = sub.add_parser("auto", help="Draft, apply, commit, and repeat until every article has context")
-    auto_parser.add_argument("--limit", type=int, default=5)
-    auto_parser.add_argument("--offset", type=int, default=0)
-    auto_parser.add_argument("--no-build", action="store_true", help="Skip the npm build check")
-    auto_parser.add_argument("--max-batches", type=int, default=0, help="Stop after N batches (0 = run to the end)")
-    auto_parser.set_defaults(func=auto)
 
     args = parser.parse_args()
     return args.func(args)

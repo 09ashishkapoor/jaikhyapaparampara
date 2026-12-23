@@ -4,15 +4,19 @@
     {% assign pageTitle = metaTitle | default: title %}
     {% assign pageDescription = metaDescription | default: description | default: 'Jai Khyapa Parampara - Spiritual wisdom, articles, and sacred teachings' %}
     {% assign pageRobots = robotsMeta | default: 'index, follow' %}
-    {% if tag %}
-        {% assign taglist = collections.all[tag] %}
-        {% assign articleCount = taglist | size %}
+    {% if tagPage %}
+        {% assign tag = tagPage.tag %}
+        {% assign articleCount = tagPage.count %}
         {% if articleCount > 1 %}
             {% assign pageTitle = tag | append: ' Articles (' | append: articleCount | append: ')' %}
             {% assign pageDescription = 'Browse ' | append: articleCount | append: ' articles tagged ' | append: tag | append: ' on Jai Khyapa Parampara.' %}
         {% else %}
             {% assign pageTitle = tag | append: ' Article' %}
             {% assign pageDescription = 'Browse the article tagged ' | append: tag | append: ' on Jai Khyapa Parampara.' %}
+        {% endif %}
+        {% if tagPage.number > 1 %}
+            {% assign pageTitle = pageTitle | append: ' - Page ' | append: tagPage.number %}
+            {% assign pageDescription = 'Page ' | append: tagPage.number | append: ' of ' | append: tagPage.totalPages | append: ': articles tagged ' | append: tag | append: ' on Jai Khyapa Parampara.' %}
         {% endif %}
     {% endif %}
     {% unless metaDescription %}
@@ -67,13 +71,5 @@
     </main>
 
     {% include "site-footer.liquid" %}
-    <script>
-    (function(){
-        var year = new Date().getFullYear();
-        document.querySelectorAll('[data-current-year]').forEach(function(node){
-            node.textContent = year;
-        });
-    })();
-    </script>
 </body>
 </html>

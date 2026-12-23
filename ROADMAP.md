@@ -7,8 +7,7 @@ is a report in a private repository, not a dashboard. Items 1–8 and 10 are
 implemented; Item 9 is parked as not needed. P5 and P6 are cancelled; P7, the GA4
 retirement, remains.)
 **Status:** Items 1, 2, 3, 4, 5, 6, 7, 8, and 10 done. P1–P4 are done and verified
-against real data (155 clicks / 5,191 impressions / 7 page loads, matching between a
-local pull and the first CI run). The analytics presentation layer is the weekly
+against real data (a local pull and the first CI run agree). The analytics presentation layer is the weekly
 report described in [ANALYTICS-DASHBOARD.md](ANALYTICS-DASHBOARD.md). P7 (GA4
 retirement) remains — see
 [13. Pending owner actions](#13-pending-owner-actions).
@@ -55,8 +54,8 @@ article bodies as immutable unless the task says otherwise.
   Web Analytics: `scripts/analytics-pull.js` (over `lib/analytics/`) writes
   daily raw JSONL and an aggregate `dashboard.json` to R2,
   `.github/workflows/analytics.yml` runs it nightly, `npm run analytics:fetch`
-  copies the dashboard into `.analytics/`, and `stats.liquid` renders `/stats/`
-  with `noindex`, no sitemap entry, and `X-Robots-Tag` headers. Covered by
+  copies the dashboard into `.analytics/` for a local preview, and `stats.liquid`
+  renders `/stats/` with `noindex`, no sitemap entry, and `X-Robots-Tag` headers. Covered by
   `tests/unit/analytics.test.js` and `tests/smoke/analytics.spec.js`. Live data
   waits on the [pending owner actions](#13-pending-owner-actions) — with
   every code item now done, they are the only work left.
@@ -135,222 +134,8 @@ article bodies as immutable unless the task says otherwise.
 - `node_modules/` installed locally and `_site/` built to verify the changes.
   Both are gitignored build artifacts.
 
-**Verification for the shipped items (2026-11-16):**
-
-- `npm run build:test` succeeds; `_site/images/og/` contains 1,205 JPEGs.
-- All 1,205 article pages emit an absolute `og:image` at
-  `https://jaikhyapaparampara.com/images/og/<slug>.jpg` that exists on disk and
-  is 1200×630; `twitter:image` matches.
-- All nine feeds parse as Atom 1.0, contain no unescaped `&`, use absolute
-  canonical entry IDs, and topic feeds contain only their topic's articles.
-- `_site/AGENTS` and `_site/ROADMAP` do not exist; feeds are not in the sitemap.
-- No Google Analytics anywhere: all 3,523 built HTML files contain no
-  `googletagmanager`, `google-analytics`, `G-KCVSN3F2DL`, or `gtag(` reference.
-  The CSP lists neither host and does list the Cloudflare Web Analytics beacon
-  host (`static.cloudflareinsights.com`).
-- `/stats/` builds with `noindex, nofollow`, is absent from `sitemap.xml`, is
-  disallowed in `robots.txt`, is linked from no public page, and carries the
-  `X-Robots-Tag` / `Cache-Control: private` header block.
-- `npm run test:analytics` passes 11 tests, including the AWS SigV4
-  `get-vanilla` conformance vector, the live-sitemap fallback, and a full
-  fixture pull. A second fixture run writes zero raw objects (idempotent upsert).
-- Both the empty `/stats/` state (no `.analytics/dashboard.json`) and the demo
-  state (`npm run analytics:fixtures`, 469 page loads / 21 clicks / one orphan)
-  build and render.
-- 18 targeted Playwright tests pass: the analytics smoke tests, indexing, feeds,
-  and the three no-analytics-tag performance cases.
-- `/article-index.json` is 736,116 bytes (0.70 MB; ~152 KB gzip, ~119 KB
-  brotli), contains no `content` key, and is served to the homepage,
-  `/articles/`, and the first search render.
-- `/search-index.json` is 9,444,464 bytes (9.01 MB; ~3.24 MB gzip, ~2.33 MB
-  brotli) with 1,205 `{url, content}` entries. It is fetched only after the
-  metadata results render: with a 3-second artificial delay on that request, the
-  panel shows `aria-busy="true"` and "searching article text…" with 60 results
-  already visible, then settles to `aria-busy="false"` and a final count.
-- Full-text queries work again, including body-only terms: "amnesia" 2,
-  "gurubhyo namah" 124, "hunter unknowingly worshipped" 2; "zzzz" none. Body
-  matches show an excerpt around the matched term.
-- The homepage and `/articles/` fetch only `/article-index.json`; `/search/`
-  fetches both. The search copy again promises full article text, and the
-  original search-panel visual baselines were restored unchanged (no snapshot
-  churn).
-- 19 targeted Playwright tests pass: search accessibility, indexing, the search
-  and gallery smoke flows, and all three visual surfaces.
-
-**Verification for the analytics report (2026-11-16):**
-
-- `npm run test:analytics` passes **20 tests**, nine of them report cases:
-  thresholds, action ranking, exact query→page mapping, follow-up states,
-  orphan rotation, and the reserved internal-linking slot.
-- `npm run build:test` succeeds; no report artifact is published
-  (`_site/reports`, `_site/.analytics` and `_site/ANALYTICS-DASHBOARD` are all
-  absent) and `/stats/` still builds `noindex`.
-- `analytics-report.yml` run `43848808672` is green in 23 s: tests, a live pull
-  (including the new `querypage` dataset), clone of the private repository,
-  report, commit and push.
-- The private repository gained `reports/2026-11-16.md` and `.actions.json`.
-  First real window: Search Console 2026-10-18..11-14 with 500 clicks / 13,881
-  impressions (previous 28 days: 406 / 9,301). Five actions: four SERP rewrites
-  and one internal-linking action.
-- The workflow no-ops when `REPORTS_REPO` is unset, and the write credential is
-  a write-enabled deploy key scoped to the private repository.
-- Public CI logs carry no traffic totals: both analytics workflows run the pull
-  with `--quiet`.
-- `npm run analytics:report` against the fixture store produces the same
-  Markdown and JSON shapes, including a measured follow-up row for a
-  previously merged action.
-
-**Verification for Item 5 (2026-11-16):**
-
-- `npm run build:test` succeeds; `_site/fonts/` contains the 12 woff2 files,
-  `fonts.css`, and both OFL licences.
-- All 3,522 built HTML files contain zero references to `fonts.googleapis.com` or
-  `fonts.gstatic.com`, and all 3,522 link `/fonts/fonts.css`.
-- `_site/_headers` CSP lists neither font host; production serves
-  `/fonts/*.woff2` with `Cache-Control: public, max-age=31536000, immutable`,
-  `Content-Type: font/woff2`.
-- **Known edge behaviour (recorded 2026-11-16, after the first deploy):** the
-  custom domain serves every CSS file as `public, max-age=300, must-revalidate`
-  and ignores the `max-age=0` rule in `_headers` — `fonts/fonts.css` and
-  `styles.min.css` both show 300 s, while the same file on
-  `jaikhyapaparampara.pages.dev` honours `max-age=0`. This predates Item 5 (the
-  `/styles.css` / `/styles.min.css` rules behaved the same way) and is harmless
-  here: the woff2 URLs are versioned, so at worst a font update reaches returning
-  visitors five minutes late. **Item 8 hit the same 300 s floor for any rule that
-  tries to *lower* caching**; its `/*.webp` rule raises it, so it is applied as
-  written — like the existing `/*.jpg`, `/*.png` and `/fonts/*.woff2` rules.
-- In Chromium, an article page and the homepage request only same-origin
-  `/fonts/*.woff2` files — seven of them on an IAST-heavy article (Latin +
-  Latin-Extended, normal/italic/600/700) — and load Crimson Text and Philosopher.
-- **Rendering is pixel-identical.** The article body was screenshotted twice: once
-  with the self-hosted files, once with `/fonts/fonts.css` fulfilled from Google's
-  CDN (same 7 gstatic files requested). Both PNGs are byte-identical
-  (1,514,514 bytes), on the IAST-heavy Batuka Bhairava Kavacham page and on a
-  sahasranama page where the Latin-Extended body face is used.
-- Payload: `fonts.css` is 5,413 B (852 B gzip, 687 B brotli); the 12 woff2 files
-  total 239 KB in the repo, of which a typical page downloads the three Latin
-  faces it needs (67.9 KB) — the same files Google was serving, minus the
-  cross-origin connection setup.
-- `npm run fonts:check` passes; `npm run validate` passes 33 tests, including the
-  three new font tests and the four regenerated visual baselines.
-- **Deployed to production 2026-11-16** (`main` at `fec9533`, build-version
-  `1.261116.0402`). Verified on `https://jaikhyapaparampara.com`: `/fonts/fonts.css`
-  200 `text/css`, a woff2 200 `font/woff2`; homepage and article HTML contain no
-  Google font reference; the CSP response header lists neither host; a real
-  Chromium load of `/` and an article page requests only same-origin
-  `/fonts/*.woff2` and reports Crimson Text + Philosopher as `loaded`; the old
-  `/.agents/skills/transcript-context/SKILL/` path now returns 404.
-
-**Verification for Item 8 (2026-11-16):**
-
-- `npm run images` succeeded on the first run (13 derivatives, 7.5 MB total) and
-  the second run logged `viewers: all 13 current` — the cache makes it a no-op.
-  `npm run images:check` reports `13 declared, 0 problem(s)` and `manifest: 187
-  files`. `_data/cache/images-cache.json` is committed, like `og-cache.json`.
-- Gallery masters are untouched: `git status` shows no modification under
-  `images/gallery/` — only the 13 new files in `images/gallery/responsive/`.
-  Every source dimension in `_data/galleryImages.js` matches the file on disk.
-- Derived widths: 7 works at 2048 px (`bhairava_0344`, `kali_0113`, `kali_0249`,
-  `kali_1542`, `kalika_1061`, `Ma_Tara_…_0126`, `shmashana_kali_0144`), 6 at native
-  width (`Jai_Ma_Adya_Mahakali` 1212, `Jai_Ma_ShmashanaKalika` 1896,
-  `Batukbhairava_1712` 1800, `kalika_0122` 2000, `shmashana_kali_0270` 1472,
-  `adya_mahakali_0154` 1280). Encoded at WebP quality 80, which reproduces the
-  existing variants to within ~10% of their bytes.
-- `_site/gallery/index.html` has 44 tiles: 13 point `data-full` at a `viewer`
-  derivative and 31 still point at the untouched master (the works whose largest
-  variant was already under 1200 px — deliberately unchanged). Every `data-full`
-  and `data-original` returns 200 with an `image/*` content type.
-- In Chromium, `/gallery/#image-kali-0249` renders a 2048 px image from
-  `/images/gallery/responsive/kali_0249-2048.webp`, and "View original" still
-  points at the 5600 px master. Opening `#image-kalika-1061` (1.68 MB) starts no
-  request for its 0.88 MB neighbour.
-- Intrinsic dimensions: 3,522 built HTML files hold 188 `<img>` tags, of which 187
-  now carry `width` and `height`; the exception is the lightbox placeholder
-  (`<img id="lightbox-img" alt="" decoding="async" />`), which has no source until
-  a tile is opened. Before Item 8, 122 of 127 article images had neither.
-- The 108 `kalabhairava-name-*` floats had `style="width:100%;max-width:250px"` and
-  no height declaration. Adding the attribute pair alone would have stretched them
-  to 250×1596 (verified in Chromium), so the transform appends `height:auto` when
-  a width constraint has no height declaration; the same page now renders
-  250×420.9, matching the file's 948:1596 ratio.
-- `_site/_headers` carries `/*.webp → Cache-Control: public, max-age=31536000,
-  immutable`.
-- **Deployed to production 2026-11-16** (`main` at `7f428f4`, build-version
-  `1.261116.0458`). Verified on `https://jaikhyapaparampara.com`:
-  `/images/gallery/responsive/kali_0249-2048.webp` returns 200 `image/webp` with
-  `Cache-Control: public, max-age=31536000, immutable`, and the master
-  `kali_0249.webp` now carries the same header (it was `max-age=300` before) — so
-  the WebP rule is applied as written, not floored like the CSS rules; `/gallery/`
-  at the edge already serves `data-full="…kali_0249-2048.webp"` across all 44
-  tiles; a real Chromium load of `/gallery/#image-kali-0249` renders 2048×1665 from
-  the derivative while "View original" still points at the 5600 px master; the
-  float article renders 250×420.9 with `width="948" height="1596"`.
-- `npm run test:unit` passes 20 tests (11 analytics + 9 new image-attribute
-  cases); `npm run validate` passes 41 tests, including the eight new image smoke
-  tests and the unchanged visual baselines.
-
-**Verification for Item 7 (2026-11-16):**
-
-- Article page sample (`/articles/kalabhairava-name-001-kala-bhairava-devaya/`):
-  HTML 40.1 KB → **23.2 KB**, inline `<style>` 17.0 KB → **0**. One article still
-  ships a 1.0 KB `<style>` block (Batuka Bhairava Kavacham) because that block is
-  part of its Markdown — content, not layout.
-- Inline CSS by page type, before → after: gallery 20.2 → 10.1 KB, search 15.0 →
-  4.9 KB, about 13.5 → 3.4 KB, homepage 35.6 → 29.5 KB, topic hubs 5.4 KB,
-  `/articles/` 9.7 KB (all page-specific and deliberate).
-- `site.min.css` is 7,795 B (2,149 gzip / 1,803 brotli); `article.min.css` 7,804 B
-  (1,949 / 1,612). Both are generated by `python minify-css.py` and committed.
-  Re-running the minifier also rewrote `styles.min.css` 66,362 → 66,340 B — the
-  committed file was slightly off the script's output.
-- **Pixel proof.** Ten pages (home, two articles, gallery, search, about, ebooks,
-  tags, article archive, glossary) were captured full-page at 1440×960 before and
-  after the refactor. Nine are byte-identical. The gallery capture differed only
-  because the "before" run screenshotted before its lazy images had loaded (blank
-  tiles; identical 1440×12161 layout), and the committed `gallery-featured`
-  baseline passes with images loaded.
-- `npm run validate` passes **54 tests** (41 before + 13 new CSS tests), including
-  the three unchanged visual baselines and the accessibility scan. `npm run
-  test:unit` still passes 20.
-- `_site/_headers` gives both bundles `public, max-age=3600`; every page emits an
-  absolute `/site.min.css`, and the homepage's two remaining `styles.min.css`
-  references are absolute too.
-- **Deployed to production 2026-11-16** (`main` at `5e7661f`, build-version
-  `1.261116.0550`). Verified on `https://jaikhyapaparampara.com`: both bundles
-  return 200 `text/css; charset=utf-8` with `Cache-Control: public, max-age=3600`
-  (raising the TTL is applied as written); the sampled article page serves 0 KB of
-  inline CSS and links both sheets; the homepage links `/site.min.css` and the
-  absolute `/styles.min.css` with 29.5 KB inline; gallery, search, about, the
-  archive and topic hubs link only the shared sheet. In Chromium the article body
-  renders `rgb(31, 11, 17)` at line-height 28.8 px with Philosopher headings and a
-  sticky header, loading `fonts.css`, `site.min.css` and `article.min.css` with no
-  console errors. The `validation` workflow is green on `ubuntu-24.04`.
-
-**Verification for Item 6 (2026-11-16):**
-
-- `_site/colophon/index.html` (17.5 KB) and `_site/changelog/index.html` (14.7 KB)
-  build; the output count rose 3,534 → 3,536 files.
-- Both pages: `robots: index, follow`, absolute canonical and `og:image`
-  (`/images/gallery/responsive/Jai_Ma_Adya_Mahakali-1200.webp`), the full
-  `layout: base` shell with the shared footer, a single `<h1>`, `/site.min.css`
-  linked and no article bundle.
-- Live counts render as `1,205 written articles`, `44 works in the gallery` and
-  `8 topic paths`; nothing on the page is a hardcoded number that can drift.
-- The changelog's `<time datetime>` sequence is `2026-11-16`, `2026-11-15`,
-  `2026-10-22` — newest first and machine-readable — with headings running
-  h1 → h2 (year) → h3 (date).
-- Every footer (`/`, `/about/`, `/gallery/`, an article page) links both pages;
-  `sitemap.xml` carries both `<loc>` entries; `llms.txt` lists both.
-- Rendered in Chromium: Philosopher h1 at 46.4 px in `rgb(244,228,193)` on the
-  `rgb(31,11,17)` temple background, footer and header unchanged.
-- `npm run validate` passes **62 tests** (54 before + 6 new page tests + the two
-  new URLs added to the shared-stylesheet check).
-- **Deployed to production 2026-11-16** (`main` at `2e15f51`, build-version
-  `1.261116.0613`; the follow-up commit that added the changelog entry for these
-  pages and this record was deployed after it). Verified on
-  `https://jaikhyapaparampara.com`: `/colophon/` and `/changelog/` return 200 with
-  `index, follow`, absolute canonicals, the full document shell and
-  `/site.min.css`; every footer links both; `sitemap.xml` and `llms.txt` list
-  both; the `validation` workflow is green.
+Verification logs for these items are in
+[archive/ROADMAP-VERIFICATION-LOG.md](archive/ROADMAP-VERIFICATION-LOG.md).
 
 **Next task:** [Item 11](#item-11--reader-navigation-cleanup) addresses reader
 navigation before Search Console–guided article work. P7
@@ -363,6 +148,23 @@ one `actions.json` per week, pushed by `.github/workflows/analytics-report.yml`.
 Production `/stats/` remains an empty, `noindex`, unlinked page and is no longer on
 the plan. The report is not built into the site, so there is no Pages environment
 variable to set and no deploy hook to add.
+
+- **Site review fixes (2026-12-23).** `REVIEW-FINDINGS.md` lists every finding with
+  its status. The durable changes are:
+  - Search highlights all words in one pass, ignores Latin diacritics, and indexes
+    decoded text.
+  - Tag pages hold at most 50 articles (`collections.tagPages`). Promoted tags
+    (`promotedTags` in `_data/topics.js`) link straight to their topic hub.
+  - Reading time is counted at build time. The `readingTime` frontmatter is ignored.
+  - Hub pages have social cards, declared in `lib/pageCards.js`.
+  - The teacher's name is spelled "Shri Praveen Radhakrishnan" outside transcripts.
+  - `npm run check:content` runs in CI and blocks new damaged article markup.
+  - Settled weekly-report results are final and are measured only after the change.
+  - `satori` stays at 0.63.2, because 0.67.1 changes every card. The advisory in its
+    `fflate` dependency is fixed with an npm `overrides` entry instead.
+  - Headings before an article's first `<h2>` get an `aria-level` at build time
+    (`lib/headingLevels.js`), so no level is skipped and no source is edited.
+  - Browser translation stays off (`notranslate`): owner decision, 2026-12-23.
 
 ### 4. The one rule that matters most
 
@@ -409,8 +211,7 @@ python minify-css.py      # after editing site.css, article.css or styles.css;
                           # NOT part of `npm run build`
 ```
 
-`build` and `build:test` now run `npm run analytics:fetch` first. With no R2
-credentials it prints one line and exits 0, so a plain clone builds unchanged.
+The build commands never fetch analytics data: `/stats/` is public.
 
 To preview `/stats/` with data but no API credentials:
 
@@ -419,12 +220,8 @@ npm run analytics:fixtures   # writes .analytics/dashboard.json from tests/fixtu
 npm run build:test
 ```
 
-If `npm` is not on PATH, the harness Node install is at
-`C:\Users\kalbhairav\.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\node\bin`
-(add it to `PATH`). Likewise `python` on PATH is the Windows Store stub; the
-harness interpreter is at
-`C:\Users\kalbhairav\.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\python\python.exe`
-(needed for `minify-css.py` / `minify-js.py`).
+If `python` on PATH is the Windows Store stub, use a real interpreter for
+`minify-css.py` / `minify-js.py`.
 
 **Commit identity.** This checkout's repo-local git config authors commits as
 `09ashishkapoor <202602731+09ashishkapoor@users.noreply.github.com>` — the
@@ -455,11 +252,8 @@ and the unit tests now run *before* the browser install so a broken install can
 never hide them. Revisit the pin only when Playwright is upgraded — a new Chromium
 build means regenerated visual baselines.
 
-CI still runs **Node 18** (`.node-version`) and `npm ci` warns
-`EBADENGINE` for `sharp@0.35.5` (needs `>=20.9`). That is harmless today because
-`sharp` is only used by the manual `npm run images` / `npm run og` scripts, never
-by the build, but Node 18 is end-of-life and bumping `.node-version` is worth doing
-alongside the next Playwright upgrade.
+CI and Cloudflare Pages use the version in `.node-version` (**Node 24** since
+2026-12-23; Node 18 was end-of-life).
 
 **Verified green 2026-11-16** on run `43809150895` (`58292c2`): both jobs complete,
 the browser job logs `Runner is Ubuntu 24.04.5 LTS`, the unit tests run before
@@ -822,7 +616,8 @@ actions need no code and are listed in full in
 - **No signed URL in the HTML.** The plan above sketched `/stats/` fetching
   `dashboard.json` from R2 at runtime. Shipped instead:
   `npm run analytics:fetch` copies `analytics/dashboard.json` into
-  `.analytics/dashboard.json` before Eleventy and the page renders server-side.
+  `.analytics/dashboard.json` and the page renders server-side. Since 2026-12-23
+  the build commands no longer run that step; it is for a local preview only.
   A signed URL in a static page either expires or has to be public. `/stats/` is
   no longer the working surface — the weekly report is — so the page needs no
   deploy hook and no fresh data.
@@ -1080,9 +875,8 @@ navigation.
 **Gotchas**
 
 - `python minify-css.py` is not part of `npm run build`: editing a source without
-  running it ships the old CSS. On this machine `python` on `PATH` is the Windows
-  Store stub — use the bundled interpreter at
-  `C:\Users\kalbhairav\.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\python\python.exe`.
+  running it ships the old CSS. If `python` on `PATH` is the Windows Store stub, use
+  a real interpreter.
 - Moving CSS between files changes cascade order. Keep a `<link>` at the DOM
   position its rules used to occupy, and re-check specificity whenever you add a
   scoping selector.
@@ -1436,9 +1230,9 @@ GitHub Actions cron 05:17 UTC (.github/workflows/analytics.yml)
        ├─ CF GraphQL → 7 days, daily grain, [date, path, referer, country, device]
        ├─ upsert    → R2 analytics/raw/YYYY-MM-DD.jsonl
        └─ read back 28 days → R2 analytics/dashboard.json
-  └─ POST CF_PAGES_DEPLOY_HOOK_URL (optional)
-       └─ Pages build → npm run analytics:fetch → .analytics/dashboard.json
-            └─ stats.liquid → /stats/ (Access, noindex, out of the sitemap)
+
+npm run analytics:fetch (by hand, local preview only) → .analytics/dashboard.json
+  └─ stats.liquid → /stats/ (noindex, out of the sitemap, empty in production)
 ```
 
 | Piece | Path |
@@ -1629,7 +1423,7 @@ secret; `/stats/` renders its setup state and is not the working surface.
 
 | # | Pending action | Needed for | Status |
 |---|---|---|---|
-| **P1** | Search Console service account + property access | GSC pull | **done** — `seo-803@gen-lang-client-0722693136.iam.gserviceaccount.com`, `siteFullUser` on `sc-domain:jaikhyapaparampara.com` |
+| **P1** | Search Console service account + property access | GSC pull | **done** — service account added as `siteFullUser` on `sc-domain:jaikhyapaparampara.com` |
 | **P2** | Enable Cloudflare Web Analytics, copy the site tag | Cloudflare pull | **done** — tag `cf5f1187eb2d494bbc60ca6af94707ad` |
 | **P3** | Create the R2 bucket and API token | raw + dashboard storage | **done** — bucket `jaikhyapaparampara-analytics`, Object Read & Write token |
 | **P4** | Add the secrets and run the workflow once | end-to-end proof | **done** — 8 secrets set, run `43840526578` green |
@@ -1650,18 +1444,13 @@ secret; `/stats/` renders its setup state and is not the working surface.
    here; every other value above lives only in the GitHub secrets and the owner's
    profile.
 2. **Cloudflare RUM numbers are estimates, and they depend on query shape.** The same
-   tag and window returned 150 and 200 total loads under two different dimension
-   sets (adaptive sampling). Also expect bots to dominate: with `bot: 0` this site
-   shows 7 human page loads in a week against 150+ including crawlers. Treat small
-   figures as directional.
+   tag and window returned different totals under two different dimension sets
+   (adaptive sampling). Also expect bots to dominate unless `bot: 0` is set. Treat
+   small figures as directional.
 
-**First live reading (2026-11-16, GSC window 2026-11-08..11-14, CF
-2026-11-09..11-15):** 155 clicks, 5,191 impressions, 2.99% CTR, average position
-9.03; 7 page loads and 7 visits (bots excluded); 25 queries and 25 pages with data;
-25 pages with impressions but no clicks. Orphans read 954 of 1,281 sitemap URLs, but
-that is inflated by a 7-day window and by paginated/utility URLs (`/articles/2/`,
-`/articles/a-z/2/`, `/radio/developers/`) — do not treat it as 954 orphaned
-articles, and consider excluding pagination before acting on it.
+**First live reading:** the figures are in the private reports repository. Orphan
+counts from a 7-day window are inflated by paginated and utility URLs, so exclude
+those before acting on them.
 
 **P4 detail:** `npm run analytics:pull` locally and run `43840526578` agree
 exactly; the CI run reported `store: 0 object(s) written` because the local run had
@@ -1670,8 +1459,7 @@ failure.
 
 ### P1 — Search Console
 
-**Done 2026-11-16.** Service account
-`seo-803@gen-lang-client-0722693136.iam.gserviceaccount.com`, added to the property
+**Done 2026-11-16.** The service account was added to the property
 as `siteFullUser`; `GSC_SERVICE_ACCOUNT_JSON` holds the key JSON and `GSC_SITE_URL` is
 unset because the property is the default `sc-domain:jaikhyapaparampara.com`.
 
@@ -1738,11 +1526,9 @@ gains eight objects (GSC lags two days, Cloudflare one, so the two seven-day
 windows union to eight dates) and `analytics/dashboard.json` exists. Local
 equivalent: `npm run analytics:pull` (with the same variables in the environment).
 
-**Before the first run, decide where `/stats/` is allowed to show data.** The
-`build` step runs `npm run analytics:fetch`, which is fail-open: without `R2_*`
-variables in the Pages build environment the page stays in its "no data" state. So
-"the dashboard is only local" and "the dashboard is public" differ by one set of
-Pages environment variables, not by code.
+**`/stats/` never shows data in production.** Until 2026-12-23 the `build` step ran
+`npm run analytics:fetch`, so adding `R2_*` variables to the Pages environment would
+have published the dashboard. The build no longer fetches it.
 
 ### P5 — Access (cancelled 2026-11-16)
 

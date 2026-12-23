@@ -17,8 +17,6 @@ name: analytics
 #   R2_BUCKET                 bucket that stores analytics/raw/*.jsonl
 #   R2_ACCESS_KEY_ID          R2 API token access key
 #   R2_SECRET_ACCESS_KEY      R2 API token secret
-# Optional:
-#   CF_PAGES_DEPLOY_HOOK_URL  Pages deploy hook, so /stats/ picks up fresh data
 # Optional repository variable:
 #   GSC_SITE_URL              defaults to sc-domain:jaikhyapaparampara.com
 
@@ -44,10 +42,10 @@ jobs:
 
     steps:
       - name: Check out repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
 
       - name: Set up Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
         with:
           node-version-file: .node-version
 
@@ -74,18 +72,3 @@ jobs:
           ANALYTICS_DASHBOARD_DAYS: "28"
         # --quiet keeps traffic totals out of the public repository's logs.
         run: npm run analytics:pull -- --quiet
-
-      # The dashboard is baked into /stats/ at build time (no signed URL is
-      # exposed to the browser), so ask Pages to rebuild after a successful
-      # pull. Without the hook, /stats/ refreshes on the next content deploy.
-      - name: Refresh /stats/
-        if: success()
-        env:
-          DEPLOY_HOOK: ${{ secrets.CF_PAGES_DEPLOY_HOOK_URL }}
-        run: |
-          if [ -z "$DEPLOY_HOOK" ]; then
-            echo "No CF_PAGES_DEPLOY_HOOK_URL secret; /stats/ will refresh on the next content deploy."
-            exit 0
-          fi
-          curl --fail --silent --show-error --request POST "$DEPLOY_HOOK" > /dev/null
-          echo "Requested a Cloudflare Pages build."

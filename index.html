@@ -56,11 +56,11 @@
     />
     <meta
       property="og:image"
-      content="https://jaikhyapaparampara.com/uywjs16z45454.jpg"
+      content="{{ socialImage }}"
     />
     <meta
       property="og:image:alt"
-      content="Jai Khyapa Parampara - Temple of Knowledge"
+      content="{{ socialImageAlt | attrEscape }}"
     />
 
     <!-- Twitter -->
@@ -76,11 +76,11 @@
     />
     <meta
       name="twitter:image"
-      content="https://jaikhyapaparampara.com/uywjs16z45454.jpg"
+      content="{{ socialImage }}"
     />
     <meta
       name="twitter:image:alt"
-      content="Jai Khyapa Parampara - Temple of Knowledge"
+      content="{{ socialImageAlt | attrEscape }}"
     />
 
     <!-- Favicon -->
@@ -1707,7 +1707,7 @@
                     >Sacred Art Gallery — Bhairava, Kali &amp; Kalika</span
                   >
                   <span class="hp-start-desc"
-                    >A collection of 45 sacred images of Bhairava Baba and Ma
+                    >A collection of {{ galleryImages | size }} sacred images of Bhairava Baba and Ma
                     Kali.</span
                   >
                 </div>
@@ -1802,7 +1802,7 @@
                     >The Chathurthapurush and Gupta Sadhak Shyama Khyapa</span
                   >
                   <span class="hp-start-desc"
-                    >Shri Praveen Radhakrishna speaks about Guru Baba Shyama
+                    >Shri Praveen Radhakrishnan speaks about Guru Baba Shyama
                     Khyapa, his identity, and his path within the Khyapa
                     lineage.</span
                   >
@@ -2641,12 +2641,6 @@
             });
         });
       })();
-    </script>
-
-    <script>
-      document.querySelectorAll("[data-current-year]").forEach((node) => {
-        node.textContent = new Date().getFullYear();
-      });
     </script>
 
     <script src="script.min.js" defer></script>
