@@ -36,11 +36,6 @@ source: |
 </div>
 
 <div class="speaker-block" style="margin-bottom:2rem;border-left:3px solid var(--accent-color);padding-left:1.5rem;">
-<span class="speaker-name" style="font-weight:700;color:var(--accent-bright);margin-right:0.5rem;text-transform:uppercase;letter-spacing:1px;font-size:1rem;">Narrator:</span>
-<span class="speech-text" style="display:block;margin-top:0.5rem;">Here is the well-formatted transcript of the audio in English:</span>
-</div>
-
-<div class="speaker-block" style="margin-bottom:2rem;border-left:3px solid var(--accent-color);padding-left:1.5rem;">
 <span class="speaker-name" style="font-weight:700;color:var(--accent-bright);margin-right:0.5rem;text-transform:uppercase;letter-spacing:1px;font-size:1rem;">Devotee:</span>
 <span class="speech-text" style="display:block;margin-top:0.5rem;">Dear viewers, on this late afternoon, I welcome you from Shantikunj. Although Guru Dev is irregular at our temple now due to his illness, we catch him whenever he is here and ask him to share some words. Today, he is going to speak to us.</span>
 </div>
