@@ -19,6 +19,7 @@ test("finds lost emoji, lost Bengali text and translation tool notes in the page
 	assert.equal(problems("<a>?? Watch Original Video</a>"), 1);
 	assert.equal(problems("<p>Title: ??????????? by Guru</p>"), 1);
 	assert.equal(problems("<span>Certainly! Here is the clean, well-formatted transcript of the audio.</span>"), 1);
+	assert.equal(problems("<span>This is a transcript of the audio, translated into English.</span>"), 1);
 	assert.equal(problems("<span>Is it true??? Here is the prasad.</span><a>📺 Watch Original Video</a>"), 0);
 });
 

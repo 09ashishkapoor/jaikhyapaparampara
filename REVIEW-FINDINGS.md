@@ -17,7 +17,7 @@ The main problems are damaged article content, a search display bug, and documen
 | [A2](#a2-62-articles-show--in-the-byline) | P1 | 62 articles show `???` in the byline | Small | Fixed |
 | [A3](#a3-search-results-are-garbled-for-common-queries) | P1 | Search results are garbled for queries such as "kali ma" | Small | Fixed |
 | [A4](#a4-search-misses-diacritics-and-shows-raw-html-codes) | P1 | Search misses diacritics and shows raw HTML codes | Small | Fixed |
-| [A5](#a5-translation-leftovers-in-transcripts) | P2 | Translation leftovers in transcripts | Small | Fixed, except nine that need an owner decision |
+| [A5](#a5-translation-leftovers-in-transcripts) | P2 | Translation leftovers in transcripts | Small | Fixed |
 | [B1](#b1-the-page-pulls-readers-back-after-an-in-page-link) | P2 | The homepage pulls readers back after an in-page link | Small | Fixed |
 | [B2](#b2-wrong-or-outdated-facts-in-page-copy) | P2 | Wrong or outdated facts in page copy | Small | Fixed |
 | [B3](#b3-one-teacher-has-two-name-spellings) | P2 | One teacher has two name spellings | Medium | Fixed |
@@ -147,23 +147,11 @@ In `cleanText()` in `lib/articleIndex.js`, decode HTML entities after removing t
 Found while checking the live site after the first fixes.
 
 - 46 articles showed `??` before "Watch Original Video". Fixed.
-- 21 transcripts contained a note from the translation tool, shown as a Narrator line. Removed. No spoken words changed.
+- 30 transcripts contained a note from the translation tool, shown as a Narrator line. Removed. No spoken words changed.
+  Nine of these also described the talk, and the owner chose to remove them too.
 - One article had a garbled Bengali video title. Restored from YouTube.
 
 `npm run check:content` now catches these.
-
-Nine more transcripts open with a Narrator line that mixes such a note with a real description of the talk.
-They are unchanged until the owner decides:
-
-- `ashtami-initiations-gurudev-blesses-disciples-across-india.md`
-- `mayukh-das-meets-guru-shyama-khyapa-devotion-over-money-temple-service.md`
-- `nilanjan-nandy-shantikunj-shyama-sangeet-conversation.md`
-- `predictions-for-2021-guru-shyama-khyapas-warning-of-a-terrifying-year.md`
-- `prophecies-final-war-five-mighty-heroes-bhabishya-malika.md`
-- `prophecy-new-bengali-year-kalki-avatar-mahapralay-2024.md`
-- `shanti-highest-peace-gurudev-social-unrest-unity.md`
-- `tara-baba-rajpur-cremation-ground-sanatan-dharma-yagya-world-peace.md`
-- `the-sorrow-of-subjugation-gurudev-on-indias-thieves-independence.md`
 
 ## B. Pages and reader experience
 
@@ -405,9 +393,8 @@ The skill also refers to `SEO-UNPLUG/PHASE-4-BATCH.md`, which is now under `arch
 ## Still open
 
 1. **A1:** The missing text of the six cut-off transcripts, listed with their source videos under A1.
-2. **A5:** Whether to shorten or remove nine Narrator introductions.
-3. **C5:** Branch protection for `main`, which is a GitHub setting.
-4. **D1:** One follow-up decision for the owner.
+2. **C5:** Branch protection for `main`, which is a GitHub setting.
+3. **D1:** One follow-up decision for the owner.
 
 After the changes are committed, run `npm run sitemap:dates` and commit `_data/articleLastmod.json`.
 
