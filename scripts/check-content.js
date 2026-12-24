@@ -61,6 +61,10 @@ function checkArticle(source) {
 	if (/^(?:author|title|breadcrumbTitle):.*\?\?\?/m.test(match[1])) {
 		encoding.push('"???" in the byline or title (a lost emoji or letter)');
 	}
+	if (/>\s*\?\?|\?{5}/.test(source)) encoding.push('"??" where an emoji or non-Latin text was lost');
+	if (/>[^<]*\bHere is (?:a|the) [^<]*\b(?:transcript|translation)\b/.test(match[2])) {
+		encoding.push("a translation tool's note is left in the transcript");
+	}
 	if (source.includes("\ufffd")) encoding.push("contains the U+FFFD replacement character");
 	return { encoding, markup: markupProblems(match[2]) };
 }
