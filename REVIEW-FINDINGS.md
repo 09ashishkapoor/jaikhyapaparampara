@@ -32,7 +32,7 @@ The main problems are damaged article content, a search display bug, and documen
 | [C2](#c2-dependency-advisories) | P2 | Dependency advisories | Small | Fixed |
 | [C3](#c3-security-headers) | P2 | Security headers | Small | Fixed |
 | [C4](#c4-ci-does-not-catch-the-problems-found-here) | P2 | CI does not catch the problems found here | Medium | Fixed |
-| [C5](#c5-main-is-unprotected-and-actions-use-moving-tags) | P2 | `main` is unprotected and Actions use moving tags | Small | Actions pinned; branch protection open |
+| [C5](#c5-main-is-unprotected-and-actions-use-moving-tags) | P2 | `main` is unprotected and Actions use moving tags | Small | Fixed |
 | [D1](#d1-documentation-did-not-follow-agentsmd-rule-9) | P2 | Documentation did not follow AGENTS.md rule 9 | Small | Fixed |
 | [D2](#d2-stats-claims-a-protection-that-does-not-exist) | P2 | `/stats/` claims a protection that does not exist | Small | Fixed: page kept, data fetch removed |
 | [D3](#d3-weekly-report-follow-up-items-never-expire) | P2 | Weekly report follow-up items never expire | Small | Fixed |
@@ -311,6 +311,11 @@ Workflows use tags such as `actions/checkout@v4` and the third-party `lycheevers
 
 **Fix:** Require the `validation` checks before merging, and pin Actions to full commit hashes.
 
+**Done (2026-12-23):** Actions are pinned, and `main` is covered by two GitHub rulesets that apply to everyone, including the owner.
+"Require passing checks on main" requires "Playwright validation" and "Link check" to pass before a merge.
+"1111" blocks deleting `main` and force pushes. It already existed at the time of the review, and the finding above missed it.
+Every change to `main` therefore goes through a branch and a pull request.
+
 ## D. Analytics and automation modules
 
 ### D1. Documentation did not follow AGENTS.md rule 9
@@ -393,8 +398,6 @@ The skill also refers to `SEO-UNPLUG/PHASE-4-BATCH.md`, which is now under `arch
 ## Still open
 
 1. **A1:** The missing text of the six cut-off transcripts, listed with their source videos under A1.
-2. **C5:** Branch protection for `main`, which is a GitHub setting.
-3. **D1:** One follow-up decision for the owner.
 
 After the changes are committed, run `npm run sitemap:dates` and commit `_data/articleLastmod.json`.
 
