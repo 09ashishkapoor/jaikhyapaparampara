@@ -27,11 +27,6 @@ source: |
 <div class="transcript-container" style="background:rgba(45,15,24,0.4);border:1px solid var(--border-gold);padding:2.5rem;border-radius:8px;box-shadow:0 10px 30px rgba(0,0,0,0.3);margin-bottom:2rem;">
 
 <div class="speaker-block" style="margin-bottom:2rem;border-left:3px solid var(--accent-color);padding-left:1.5rem;">
-<span class="speaker-name" style="font-weight:700;color:var(--accent-bright);margin-right:0.5rem;text-transform:uppercase;letter-spacing:1px;font-size:1rem;">Narrator:</span>
-<span class="speech-text" style="display:block;margin-top:0.5rem;">This is a transcript of the Bengali audio, translated into English for clarity. The discussion features a spiritual teacher (Gurudev) and his associates discussing predictions for the year 2021.</span>
-</div>
-
-<div class="speaker-block" style="margin-bottom:2rem;border-left:3px solid var(--accent-color);padding-left:1.5rem;">
 <span class="speaker-name" style="font-weight:700;color:var(--accent-bright);margin-right:0.5rem;text-transform:uppercase;letter-spacing:1px;font-size:1rem;">Devotee:</span>
 <span class="speech-text" style="display:block;margin-top:0.5rem;">Pranam, Gurudev.</span>
 </div>
