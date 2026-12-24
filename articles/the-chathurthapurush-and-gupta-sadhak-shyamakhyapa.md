@@ -2,9 +2,9 @@
 layout: article
 title: "Gupta Sadhak Shyama Khyapa: Hidden Master of Tarapith"
 breadcrumbTitle: "Hidden Master of Tarapith"
-description: "After years of silence Shri Praveen Radhakrishna names his Guru: a hidden Khyapa master who left a law firm for Tarapith's pyres and made him his son."
-metaDescription: "After years of silence Shri Praveen Radhakrishna names his Guru: a hidden Khyapa master who left a law firm for Tarapith's pyres and made him his son."
-keywords: "GuruDeva Shyama Khyapa, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Baba Shyama Khyapa, Bama Khepa, Khyapa Parampara, Tarapith, Gupta Sadhak, Praveen RadhaKrishnan, Kali sadhana, spiritual guru, cremation ground meditation, Mahashamshana"
+description: "After years of silence Shri Praveen Radhakrishnan names his Guru: a hidden Khyapa master who left a law firm for Tarapith's pyres and made him his son."
+metaDescription: "After years of silence Shri Praveen Radhakrishnan names his Guru: a hidden Khyapa master who left a law firm for Tarapith's pyres and made him his son."
+keywords: "GuruDeva Shyama Khyapa, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Baba Shyama Khyapa, Bama Khepa, Khyapa Parampara, Tarapith, Gupta Sadhak, Praveen Radhakrishnan, Kali sadhana, spiritual guru, cremation ground meditation, Mahashamshana"
 category: "Guru Stories and Devotee Lives"
 author: "KaliPutra-Ashish"
 date: 2025-12-24
@@ -22,7 +22,7 @@ tags:
   - Smashana Bhairava
 source: |
   <p><strong>Source:</strong> YouTube video <a href="https://www.youtube.com/watch?v=6OUjiUfI-n0" style="color:var(--accent-color);" target="_blank">https://www.youtube.com/watch?v=6OUjiUfI-n0</a></p>
-  <p>A clean, punctuated, and well-formatted account of Shri Praveen RadhaKrishnan's revelation of his Guru's identity and the spiritual lineage of Khyapas/Khepas beginning in Tarapith.</p>
+  <p>A clean, punctuated, and well-formatted account of Shri Praveen Radhakrishnan's revelation of his Guru's identity and the spiritual lineage of Khyapas/Khepas beginning in Tarapith.</p>
   <p style="margin-top:0.5rem;"><em>Om Shri Gurubhyo Namah, Jai Khyapa Parampara</em></p>
 ---
 <hr style="border:0;border-top:1px solid var(--border-gold);margin:2rem 0;"/>
@@ -119,5 +119,5 @@ Jai Ma.
 
 <div class="conclusion-section" style="background:rgba(255,215,0,0.05);padding:2rem;border-radius:8px;border:1px dashed var(--border-gold);margin-top:3rem;">
 <h3 style="color:var(--accent-bright);margin-top:0;">Spiritual Insight</h3>
-<p>After years of silence, Shri Praveen RadhaKrishna reveals the identity of his Guru, a hidden master from the Khyapa lineage of Tarapith. From a wealthy businessman to a wandering monk meditating on funeral pyres, this is the extraordinary story of Guru Baba Shyama Khyapa, a disciple of Bama Khepa.</p>
+<p>After years of silence, Shri Praveen Radhakrishnan reveals the identity of his Guru, a hidden master from the Khyapa lineage of Tarapith. From a wealthy businessman to a wandering monk meditating on funeral pyres, this is the extraordinary story of Guru Baba Shyama Khyapa, a disciple of Bama Khepa.</p>
 </div>

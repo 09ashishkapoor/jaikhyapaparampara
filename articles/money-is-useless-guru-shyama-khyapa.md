@@ -196,5 +196,5 @@ source: |
 
 <div class="conclusion-section" style="background:rgba(255,215,0,0.05);padding:2rem;border-radius:8px;border:1px dashed var(--border-gold);margin-top:3rem;">
 <h3 style="color:var(--accent-bright);margin-top:0;">Spiritual Insight</h3>
-<p>A dharmic teaching on the nature of wealth, greed, and spiritual abundance. Guru Baba Shyama Khyapa shares his personal journey from a wealthy exporter to a seeker of God, explaining why \</p>
+<p>A dharmic teaching on the nature of wealth, greed, and spiritual abundance. Guru Baba Shyama Khyapa shares his personal journey from a wealthy exporter to a seeker of God, explaining why "sinful money" should be avoided and how the Divine Mother provides for true seekers.</p>
 </div>

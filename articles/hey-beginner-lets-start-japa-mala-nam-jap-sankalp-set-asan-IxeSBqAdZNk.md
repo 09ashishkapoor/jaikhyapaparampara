@@ -2,16 +2,16 @@
 layout: article
 title: "Nama Japa for Beginners: Mala, Asana and Sankalp"
 breadcrumbTitle: "Beginner Nama Japa Guide"
-description: "Shri Praveen Radhakrishna gives a beginner guide to Bhairava Sadhana: choosing a mala, setting an asana, taking a sankalp and starting Nama Japa without fear."
-metaDescription: "Shri Praveen Radhakrishna gives a beginner guide to Bhairava Sadhana: choosing a mala, setting an asana, taking a sankalp and starting Nama Japa without fear."
-keywords: "Shri Praveen Radhakrishna, Bhairava, Khyapa Parampara, Khepa Tradition, Bhairava Sadhana, Beginner, Japa Mala, Rudraksha, Nama Japa, Sankalp, Asana, Swarnakarshana Bhairava, Vatuka Bhairava, Bija Mantra"
-category: "Spiritual Teachings and Philosophy"
-author: "🗣️ Shri Praveen Radhakrishna"
+description: "Shri Praveen Radhakrishnan gives a beginner guide to Bhairava Sadhana: choosing a mala, setting an asana, taking a sankalp and starting Nama Japa without fear."
+metaDescription: "Shri Praveen Radhakrishnan gives a beginner guide to Bhairava Sadhana: choosing a mala, setting an asana, taking a sankalp and starting Nama Japa without fear."
+keywords: "Shri Praveen Radhakrishnan, Bhairava, Khyapa Parampara, Khepa Tradition, Bhairava Sadhana, Beginner, Japa Mala, Rudraksha, Nama Japa, Sankalp, Asana, Swarnakarshana Bhairava, Vatuka Bhairava, Bija Mantra"
+category: "Sadhana, Tantra and Mantra"
+author: "🗣️ Shri Praveen Radhakrishnan"
 date: 2026-03-18 01:36:00
 readingTime: 6
 tags:
   - articles
-  - Shri Praveen Radhakrishna
+  - Shri Praveen Radhakrishnan
   - Bhairava
   - Khyapa Parampara
   - Bhairava Sadhana

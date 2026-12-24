@@ -114,11 +114,9 @@ source: |
 <span class="speech-text" style="display:block;margin-top:0.5rem;">Pranam.</span>
 </div>
 
-</div>
 <span class="speech-text" style="display:block;margin-top:0.5rem;">She was married to Ramani Mohan Chakravarty, who later became known as 'Ram Pagla'. On their wedding night, her husband found her in such a deep state of meditation (Dhyana) that he was afraid even to touch her. Recognizing her radiance as something beyond human, he bowed to her feet in respect. 
 
 Their relationship remained entirely spiritual, much like that of Sri Ramakrishna and Mother Sarada Devi. Ramani Mohan eventually worshipped her as the Mother of the Universe at the Kamakhya temple, where she officially received that title. Later, at Kailash, she even initiated her own husband into spiritual life. She travelled across India, visiting every major temple and establishing ashrams, yet she spoke very little, preferring to remain immersed in the 'Bhava-sagara' (ocean of divine emotion).</span>
-</div>
 
 <h2>Legacy at Kankhal</h2>
 

@@ -2,16 +2,16 @@
 layout: article
 title: "Swarna Akarshana Bhairava Sadhana for the Perfect Husband"
 breadcrumbTitle: "Twin Womb Bhairava Sadhana"
-description: "Shri Praveen Radhakrishna gives women a step-by-step Swarna Akarshana Bhairava vidhi for a Bhairava Tattva husband, including the Twin Womb teaching."
-metaDescription: "Shri Praveen Radhakrishna gives women a step-by-step Swarna Akarshana Bhairava vidhi for a Bhairava Tattva husband, including the Twin Womb teaching."
-keywords: "Shri Praveen Radhakrishna, Bhairava, Khyapa Parampara, Khepa Tradition, Swarna Akarshana Bhairava, marriage Sadhana, Twin Womb, Bhairava Tattva, Kala Bhairava, Panchali Draupadi Arjuna, Adya Kali, Batuka Bhairava, Kali Sahasranama, Ashtami, Nama Japa"
+description: "Shri Praveen Radhakrishnan gives women a step-by-step Swarna Akarshana Bhairava vidhi for a Bhairava Tattva husband, including the Twin Womb teaching."
+metaDescription: "Shri Praveen Radhakrishnan gives women a step-by-step Swarna Akarshana Bhairava vidhi for a Bhairava Tattva husband, including the Twin Womb teaching."
+keywords: "Shri Praveen Radhakrishnan, Bhairava, Khyapa Parampara, Khepa Tradition, Swarna Akarshana Bhairava, marriage Sadhana, Twin Womb, Bhairava Tattva, Kala Bhairava, Panchali Draupadi Arjuna, Adya Kali, Batuka Bhairava, Kali Sahasranama, Ashtami, Nama Japa"
 category: "Spiritual Teachings and Philosophy"
-author: "🗣️ Shri Praveen Radhakrishna"
+author: "🗣️ Shri Praveen Radhakrishnan"
 date: 2026-03-18 01:21:00
 readingTime: 6
 tags:
   - articles
-  - Shri Praveen Radhakrishna
+  - Shri Praveen Radhakrishnan
   - Bhairava
   - Khyapa Parampara
   - Swarna Akarshana Bhairava
@@ -25,7 +25,7 @@ source: |
   <p style="margin-top:0.5rem;"><em>Prepared by Kaliputra-Ashish</em></p>
 ---
 
-This teaching is addressed to women who carry within them an earnest desire for a *Dharmic* marriage — specifically, for a husband who embodies the **Bhairava Tattva**: a man who will stand by his partner through every storm of destiny, unflinchingly, the way **Arjuna** stood by **Panchali (Draupadi)** through the worst karma the Mahabharata had to offer. Shri Praveen Radhakrishna shares a complete *Sadhana Vidhi* (practice procedure) built around **Swarna Akarshana Bhairava**, along with a rarely discussed concept called the **Twin Womb** — one of the most powerful tools available in this lineage for such purposes.
+This teaching is addressed to women who carry within them an earnest desire for a *Dharmic* marriage — specifically, for a husband who embodies the **Bhairava Tattva**: a man who will stand by his partner through every storm of destiny, unflinchingly, the way **Arjuna** stood by **Panchali (Draupadi)** through the worst karma the Mahabharata had to offer. Shri Praveen Radhakrishnan shares a complete *Sadhana Vidhi* (practice procedure) built around **Swarna Akarshana Bhairava**, along with a rarely discussed concept called the **Twin Womb** — one of the most powerful tools available in this lineage for such purposes.
 
 ### Why Kala Bhairava Is Not for the Desire-Filled Sadhaka
 

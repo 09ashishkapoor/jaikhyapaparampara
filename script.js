@@ -1,12 +1,8 @@
 // ===== DOM CACHE =====
 const DOM = {
     header: null,
-    navLinks: null,
-    sections: null,
     init() {
         this.header = document.querySelector('.site-header, .header');
-        this.navLinks = document.querySelectorAll('.nav-menu a, .site-menu-list a');
-        this.sections = document.querySelectorAll('section[id]');
     }
 };
 
@@ -32,8 +28,11 @@ function getAnchorScrollTop(target) {
     );
 }
 
+let cancelScrollCorrections = () => {};
+
 function scrollToAnchorTarget(target, behavior = 'smooth', updateHash = true) {
     if (!target) return;
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) behavior = 'auto';
     const targetId = target.id;
 
     const scroll = (scrollBehavior) => {
@@ -49,9 +48,28 @@ function scrollToAnchorTarget(target, behavior = 'smooth', updateHash = true) {
         history.pushState(null, '', `#${targetId}`);
     }
 
-    // Correct for late layout changes from deferred content and lazy media.
-    [350, 900, 1600].forEach(delay => {
-        setTimeout(() => scroll('auto'), delay);
+    // Correct for late layout changes from deferred content and lazy media, but
+    // stop as soon as the reader takes over: the page must never pull them back.
+    cancelScrollCorrections();
+    const controller = new AbortController();
+    let lastTop = null;
+    const correct = () => {
+        // Input events miss a dragged scrollbar, so also compare positions.
+        if (lastTop !== null && Math.abs(window.scrollY - lastTop) > 2) {
+            cancelScrollCorrections();
+            return;
+        }
+        scroll('instant');
+        lastTop = window.scrollY;
+    };
+    const timers = [350, 900, 1600].map(delay => setTimeout(correct, delay));
+    cancelScrollCorrections = () => {
+        timers.forEach(clearTimeout);
+        controller.abort();
+    };
+    setTimeout(() => controller.abort(), 1700);
+    ['wheel', 'touchstart', 'keydown', 'pointerdown'].forEach(type => {
+        window.addEventListener(type, () => cancelScrollCorrections(), { passive: true, signal: controller.signal });
     });
 }
 
@@ -93,7 +111,6 @@ let scrollTicking = false;
 const handleScroll = () => {
     const currentScrollY = window.scrollY;
     
-    // 1. Update Header Scroll State
     if (DOM.header) {
         if (currentScrollY > 50) {
             DOM.header.classList.add('scrolled');
@@ -101,9 +118,6 @@ const handleScroll = () => {
             DOM.header.classList.remove('scrolled');
         }
     }
-    
-    // 2. Update Active Nav
-    updateActiveNav(currentScrollY);
     
     scrollTicking = false;
 };
@@ -114,76 +128,6 @@ window.addEventListener('scroll', () => {
         scrollTicking = true;
     }
 }, { passive: true });
-
-// Use Intersection Observer for nav highlighting to avoid forced reflows
-const navObserverOptions = {
-    threshold: 0.5,
-    rootMargin: '-80px 0px -50% 0px'
-};
-
-const navObserver = new IntersectionObserver((entries) => {
-    if (!DOM.navLinks) DOM.navLinks = document.querySelectorAll('.nav-menu a');
-    entries.forEach(entry => {
-        if (entry.isIntersecting) {
-            DOM.navLinks.forEach(link => {
-                link.classList.remove('active');
-                if (link.getAttribute('href').slice(1) === entry.target.id) {
-                    link.classList.add('active');
-                }
-            });
-        }
-    });
-}, navObserverOptions);
-
-DOM.sections = document.querySelectorAll('section[id]');
-DOM.sections.forEach(section => navObserver.observe(section));
-
-// Cache section layout data to prevent forced reflows during scroll
-let sectionDataCache = [];
-let sectionCacheValid = false;
-
-// Rebuild section cache when DOM changes
-function rebuildSectionCache() {
-    if (!DOM.sections) DOM.sections = document.querySelectorAll('section[id]');
-    // Batch all DOM reads together - NOT on scroll path
-    sectionDataCache = Array.from(DOM.sections).map(section => ({
-        id: section.id,
-        top: section.offsetTop,
-        height: section.offsetHeight
-    }));
-    sectionCacheValid = true;
-}
-
-// Function to update active nav link based on current scroll position
-// Uses cached layout data to prevent forced reflows
-function updateActiveNav(scrollY) {
-    // Only read DOM once for this function call
-    if (!sectionCacheValid) {
-        rebuildSectionCache();
-    }
-    
-    if (!DOM.navLinks) DOM.navLinks = document.querySelectorAll('.nav-menu a');
-    let currentSectionId = null;
-    const scrollPosition = (typeof scrollY === 'number' ? scrollY : window.scrollY) + 100; // Account for header height
-    
-    // Find current section from cached data (no DOM reads here)
-    for (const section of sectionDataCache) {
-        if (scrollPosition >= section.top && scrollPosition < section.top + section.height) {
-            currentSectionId = section.id;
-            break;
-        }
-    }
-    
-    // Batch all DOM writes together
-    DOM.navLinks.forEach(link => {
-        const href = link.getAttribute('href').slice(1);
-        if (currentSectionId && href === currentSectionId) {
-            link.classList.add('active');
-        } else {
-            link.classList.remove('active');
-        }
-    });
-}
 
 // Enhanced Scroll Reveal Animation with performance optimization
 const observerOptions = {
@@ -215,11 +159,6 @@ document.addEventListener('DOMContentLoaded', () => {
         requestAnimationFrame(() => scrollToAnchorTarget(hashTarget, 'auto', false));
     }
 
-    // 1. Defer section cache - not needed until user scrolls
-    requestAnimationFrame(() => {
-        rebuildSectionCache();
-    });
-    
     // 2. Defer Scroll Observer - only observe above-fold elements initially
     requestAnimationFrame(() => {
         const revealElements = document.querySelectorAll('.hero-content');
@@ -230,7 +169,7 @@ document.addEventListener('DOMContentLoaded', () => {
         
         // Observe other elements after a delay
         setTimeout(() => {
-            const otherElements = document.querySelectorAll('.book-card, .section-title, .about-content');
+            const otherElements = document.querySelectorAll('.section-title');
             otherElements.forEach(el => {
                 el.classList.add('reveal');
                 observer.observe(el);
@@ -238,14 +177,8 @@ document.addEventListener('DOMContentLoaded', () => {
         }, 500);
     });
     
-    // 4. Mobile menu controls
-    createMobileMenu();
-
     // Use requestIdleCallback for non-critical initializations to minimize main-thread work
     const idleInit = () => {
-        // 5. Initialize Parallax Effect (disabled for CLS)
-        initParallax();
-
         // 6. Initialize Audio (defer - not needed immediately)
         initAudio();
 
@@ -262,24 +195,6 @@ document.addEventListener('DOMContentLoaded', () => {
         setTimeout(idleInit, 1000); // Increased timeout to further defer
     }
     
-    // 10. Set initial active nav state
-    updateActiveNav();
-    
-    // 11. Listen for content changes that might affect section positions
-    // Debounced to prevent multiple reflows during rapid changes
-    let rebuildTimeout;
-    const resizeObserver = new ResizeObserver(() => {
-        clearTimeout(rebuildTimeout);
-        rebuildTimeout = setTimeout(() => {
-            requestAnimationFrame(rebuildSectionCache);
-        }, 200);
-    });
-    
-    if (DOM.sections) {
-        DOM.sections.forEach(section => {
-            resizeObserver.observe(section);
-        });
-    }
 });
 
 // --- Audio Logic ---
@@ -331,54 +246,6 @@ const initAudio = () => {
     audio.addEventListener('ended', () => updateAudioButton(false));
     window.addEventListener('resize', () => updateAudioButton(!audio.paused), { passive: true });
 };
-
-// --- Parallax Logic (DISABLED - Causes CLS) ---
-// The parallax effect was causing layout shifts (CLS score 0.188)
-// by applying transforms to .hero-bg during page load and scroll
-// Commenting out to maintain visual consistency and improve Lighthouse scores
-const initParallax = () => {
-    // Parallax disabled - no longer applying transforms to hero background
-    console.log('Parallax effect disabled (was causing CLS)');
-};
-
-
-// Mobile menu toggle behavior
-const createMobileMenu = () => {
-    const toggle = document.querySelector('.nav-toggle');
-    const menu = document.querySelector('.nav-menu');
-    if (!toggle || !menu) return;
-
-    toggle.addEventListener('click', () => {
-        const isOpen = menu.classList.toggle('open');
-        toggle.setAttribute('aria-expanded', String(isOpen));
-    });
-
-    // Close when a nav link is clicked
-    menu.querySelectorAll('a').forEach(link => {
-        link.addEventListener('click', () => {
-            menu.classList.remove('open');
-            toggle.setAttribute('aria-expanded', 'false');
-        });
-    });
-
-    // Close when clicking outside the header
-    document.addEventListener('click', (e) => {
-        if (!toggle.closest('header').contains(e.target)) {
-            menu.classList.remove('open');
-            toggle.setAttribute('aria-expanded', 'false');
-        }
-    });
-};
-
-// Track download clicks for analytics (optional)
-document.querySelectorAll('.btn').forEach(button => {
-    button.addEventListener('click', (e) => {
-        const bookTitle = e.target.closest('.book-card')?.querySelector('.book-title')?.textContent;
-        const linkType = e.target.classList.contains('btn-primary') ? 'PDF Download' : 'External Link';
-        
-        console.log(`User clicked: ${linkType} for ${bookTitle}`);
-    });
-});
 
 // Add loading state for external links
 document.querySelectorAll('a[target="_blank"]').forEach(link => {

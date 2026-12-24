@@ -2,15 +2,15 @@
 layout: article
 title: "Living Bhairava: Bamakhepa — An Introduction to My Guru Parampara"
 breadcrumbTitle: "Bamakhepa: My Guru Parampara"
-description: "Shri Praveen Radhakrishna introduces his Guru Parampara through the life of his Paramaguru Bamakhepa, explaining how this divinely insane Tara Putra embodied the Bhairava Tattva and broke the Shastras to reveal the highest teaching of Adya Kali."
-keywords: "Shri Praveen Radhakrishna, Bhairava, Khyapa Parampara, Khepa Tradition, Bamakhepa, Bamdev, Ma Tara, Adya Maha Kali, Ma Tarini, Tara Peeth, Guru Parampara, Procedural Collapse, Khepa, Sadhana, Vairagya"
+description: "Shri Praveen Radhakrishnan introduces his Guru Parampara through the life of his Paramaguru Bamakhepa, explaining how this divinely insane Tara Putra embodied the Bhairava Tattva and broke the Shastras to reveal the highest teaching of Adya Kali."
+keywords: "Shri Praveen Radhakrishnan, Bhairava, Khyapa Parampara, Khepa Tradition, Bamakhepa, Bamdev, Ma Tara, Adya Maha Kali, Ma Tarini, Tara Peeth, Guru Parampara, Procedural Collapse, Khepa, Sadhana, Vairagya"
 category: "Guru Stories and Devotee Lives"
-author: "🗣️ Shri Praveen Radhakrishna"
+author: "🗣️ Shri Praveen Radhakrishnan"
 date: 2026-03-18 01:05:00
 readingTime: 9
 tags:
   - articles
-  - Shri Praveen Radhakrishna
+  - Shri Praveen Radhakrishnan
   - Bhairava
   - Khyapa Parampara
   - Bamakhepa
@@ -25,7 +25,7 @@ source: |
   <p style="margin-top:0.5rem;"><em>Prepared by Kaliputra-Ashish</em></p>
 ---
 
-**Bamakhepa** — *Tara Putra* (son of Tara), divinely insane sage of *Tara Peeth* — is the Paramaguru of Shri Praveen Radhakrishna's lineage. In this landmark teaching, Shri Praveen introduces his Guru Parampara for the first time, explaining not merely *who* Bamdev was, but *why* the Devi designed his life the way She did — and what the perfect procedural collapse of his existence teaches every Sadhaka of **Ma Adya Maha Kali** today.
+**Bamakhepa** — *Tara Putra* (son of Tara), divinely insane sage of *Tara Peeth* — is the Paramaguru of Shri Praveen Radhakrishnan's lineage. In this landmark teaching, Shri Praveen introduces his Guru Parampara for the first time, explaining not merely *who* Bamdev was, but *why* the Devi designed his life the way She did — and what the perfect procedural collapse of his existence teaches every Sadhaka of **Ma Adya Maha Kali** today.
 
 ### The Nature of the Goddess and the Path from Tripura Sundari to Kali
 

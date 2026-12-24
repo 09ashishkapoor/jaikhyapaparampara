@@ -5,7 +5,7 @@ breadcrumbTitle: "Navami and Dashami Puja Rituals"
 description: "Guru Shyama Khyapa walks through Durga Puja's Navami and Dashami, from Dashadikpala and Ashtashakti worship to sindoor-khela and the final immersion."
 metaDescription: "Guru Shyama Khyapa walks through Durga Puja's Navami and Dashami, from Dashadikpala and Ashtashakti worship to sindoor-khela and the final immersion."
 keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Guru Shyama Khyapa, Navami Puja, Dashadikpala, Ashtashakti, Bhairava, Durga Puja Rituals, Sindoor Khela, Darpana Visarjana, Dashami, Chausath Yogini"
-category: "Spiritual Teachings and Philosophy"
+category: "Rituals, Worship and Festivals"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-15 10:38:00
 readingTime: 3

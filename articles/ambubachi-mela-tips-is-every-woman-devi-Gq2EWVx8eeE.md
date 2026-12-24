@@ -2,15 +2,15 @@
 layout: article
 title: "Ambubachi Mela Tips: Is Every Woman Devi?"
 breadcrumbTitle: "Ambubachi Mela: Every Woman Is Devi"
-description: "Shri Praveen Radhakrishna explains the spiritual significance of Ambubachi Mela, the post-2026 prophecy about Shakti Peethas, and delivers the core Shakta teaching: giving Aadhara to femininity in every state — including its wildest and most difficult expressions — is the path to becoming Shiva."
-keywords: "Shri Praveen Radhakrishna, Bhairava, Khyapa Parampara, Khepa Tradition, Ambubachi Mela, Maa Kamakhya, Shakti Peetha, Kali Kshetra, Shakta, Shiva Tattva, Feminine divine, Aadhara, Bhairava Sadhana, Arjuna, Brihannala, Shaktipat, Adya Maha Kali"
+description: "Shri Praveen Radhakrishnan explains the spiritual significance of Ambubachi Mela, the post-2026 prophecy about Shakti Peethas, and delivers the core Shakta teaching: giving Aadhara to femininity in every state — including its wildest and most difficult expressions — is the path to becoming Shiva."
+keywords: "Shri Praveen Radhakrishnan, Bhairava, Khyapa Parampara, Khepa Tradition, Ambubachi Mela, Maa Kamakhya, Shakti Peetha, Kali Kshetra, Shakta, Shiva Tattva, Feminine divine, Aadhara, Bhairava Sadhana, Arjuna, Brihannala, Shaktipat, Adya Maha Kali"
 category: "Spiritual Teachings and Philosophy"
-author: "🗣️ Shri Praveen Radhakrishna"
+author: "🗣️ Shri Praveen Radhakrishnan"
 date: 2026-03-18 01:08:00
 readingTime: 9
 tags:
   - articles
-  - Shri Praveen Radhakrishna
+  - Shri Praveen Radhakrishnan
   - Bhairava
   - Khyapa Parampara
   - Ambubachi Mela
@@ -25,7 +25,7 @@ source: |
   <p style="margin-top:0.5rem;"><em>Prepared by Kaliputra-Ashish</em></p>
 ---
 
-**Ambubachi Mela** is one of the most sacred cosmic events in the Shakta calendar — the annual period during which **Maa Kamakhya**, the supreme *Shakti Peetha* of Assam, enters Her monthly cycle. What most Sadhakas receive as elaborate ritual instruction, Shri Praveen Radhakrishna transmits with characteristic directness: *do not disturb Her, adore Her, and use this time to understand what the feminine principle truly is.* But this teaching quickly expands into something far larger — a complete articulation of what it means to walk the *Shakta* path, and why every woman in your life is, in every state she occupies, an expression of the Devi.
+**Ambubachi Mela** is one of the most sacred cosmic events in the Shakta calendar — the annual period during which **Maa Kamakhya**, the supreme *Shakti Peetha* of Assam, enters Her monthly cycle. What most Sadhakas receive as elaborate ritual instruction, Shri Praveen Radhakrishnan transmits with characteristic directness: *do not disturb Her, adore Her, and use this time to understand what the feminine principle truly is.* But this teaching quickly expands into something far larger — a complete articulation of what it means to walk the *Shakta* path, and why every woman in your life is, in every state she occupies, an expression of the Devi.
 
 ### The Prophecy: Post-2026 and the Kali Kshetras
 

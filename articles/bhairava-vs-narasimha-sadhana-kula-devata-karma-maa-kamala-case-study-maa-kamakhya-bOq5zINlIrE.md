@@ -4,14 +4,14 @@ title: "Bhairava vs Narasimha: Which Sadhana Comes First?"
 breadcrumbTitle: "Bhairava vs Narasimha Sadhana"
 description: "Bhairava sadhana is trending, but the Kula Devata comes first: for a Narasimha family, Narasimha stays primary and Bhairava is limited to Ashtami worship."
 metaDescription: "Bhairava sadhana is trending, but the Kula Devata comes first: for a Narasimha family, Narasimha stays primary and Bhairava is limited to Ashtami worship."
-keywords: "Shri Praveen Radhakrishna, Bhairava, Khyapa Parampara, Khepa Tradition, Narasimha, Kula Devata, Maa Kamala, Maa Kamakhya, Dasa Mahavidyas, Prahlada, Maha Vishnu, Shakti Peetha"
+keywords: "Shri Praveen Radhakrishnan, Bhairava, Khyapa Parampara, Khepa Tradition, Narasimha, Kula Devata, Maa Kamala, Maa Kamakhya, Dasa Mahavidyas, Prahlada, Maha Vishnu, Shakti Peetha"
 category: "Discourses, Questions & Practical Life"
-author: "🗣️ Shri Praveen Radhakrishna"
+author: "🗣️ Shri Praveen Radhakrishnan"
 date: 2026-03-18 00:10:00
 readingTime: 9
 tags:
   - articles
-  - Shri Praveen Radhakrishna
+  - Shri Praveen Radhakrishnan
   - Bhairava
   - Khyapa Parampara
   - Narasimha

@@ -2,15 +2,15 @@
 layout: article
 title: "Mother vs Wife: A Man's Guide to Yoni Consciousness (Part 1)"
 breadcrumbTitle: "A Man's Guide to Yoni Consciousness"
-description: "Shri Praveen Radhakrishna introduces the concept of Yoni Consciousness — the collective spiritual awareness shared by all women as manifestations of Adya Shakti — explaining why women's suffering isn't only personal, and why men must understand this to become the Bhairava Tattva."
-keywords: "Shri Praveen Radhakrishna, Bhairava, Khyapa Parampara, Khepa Tradition, Yoni Consciousness, Adya Shakti, Bhairava Tattva, Kunti, Gandhari, Panchali Draupadi, Kali Sahasranama, collective consciousness, women and Devi"
+description: "Shri Praveen Radhakrishnan introduces the concept of Yoni Consciousness — the collective spiritual awareness shared by all women as manifestations of Adya Shakti — explaining why women's suffering isn't only personal, and why men must understand this to become the Bhairava Tattva."
+keywords: "Shri Praveen Radhakrishnan, Bhairava, Khyapa Parampara, Khepa Tradition, Yoni Consciousness, Adya Shakti, Bhairava Tattva, Kunti, Gandhari, Panchali Draupadi, Kali Sahasranama, collective consciousness, women and Devi"
 category: "Spiritual Teachings and Philosophy"
-author: "🗣️ Shri Praveen Radhakrishna"
+author: "🗣️ Shri Praveen Radhakrishnan"
 date: 2026-03-18 01:22:00
 readingTime: 6
 tags:
   - articles
-  - Shri Praveen Radhakrishna
+  - Shri Praveen Radhakrishnan
   - Bhairava
   - Khyapa Parampara
   - Yoni Consciousness
@@ -24,7 +24,7 @@ source: |
   <p style="margin-top:0.5rem;"><em>Prepared by Kaliputra-Ashish</em></p>
 ---
 
-Questions about the tension between mother and wife arrive constantly in Shri Praveen Radhakrishna's inbox — men caught between two women they love, unable to understand why no amount of effort seems to resolve the stress within their families. This teaching does not offer a relationship management tip. It offers a cosmological framework that completely reframes what a woman is, what her suffering means, and what is actually being asked of the man in her life.
+Questions about the tension between mother and wife arrive constantly in Shri Praveen Radhakrishnan's inbox — men caught between two women they love, unable to understand why no amount of effort seems to resolve the stress within their families. This teaching does not offer a relationship management tip. It offers a cosmological framework that completely reframes what a woman is, what her suffering means, and what is actually being asked of the man in her life.
 
 ### Every Woman Is an Imprint of Devi
 

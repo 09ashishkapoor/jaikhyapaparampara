@@ -6,6 +6,13 @@
 // new articles should use the canonical hub name (e.g. "Prophecy and World
 // Events") rather than a legacy value.
 module.exports = {
+	// Tag slugs that became a topic hub. Each needs a matching 301 in _redirects.
+	promotedTags: {
+		"prophecy": "prophecy-world-events",
+		"guru-stories": "guru-stories-devotee-lives",
+		"spiritual-teachings": "spiritual-teachings-philosophy",
+		"sacred-texts": "sacred-texts-scriptures",
+	},
 	topics: [
 		{
 			slug: "prophecy-world-events",

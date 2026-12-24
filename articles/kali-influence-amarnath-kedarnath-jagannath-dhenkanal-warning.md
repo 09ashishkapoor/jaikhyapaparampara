@@ -4,7 +4,7 @@ title: "Kali's Influence: Amarnath, Kedarnath and the Lost Devbhoomi"
 breadcrumbTitle: "Kali's Influence Destroys Holy Lands Warning"
 description: "Guru Shyama Khyapa says Kali is stripping Amarnath, Kedarnath and Puri of sanctity, that Jagannath is moving to Dhenkanal, and warns off mountains and seas."
 keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Kali Yuga, Amarnath, Kedarnath, Devbhoomi, Jagannath, Puri, Dhenkanal, cloudburst, mountains danger, disaster prophecy"
-category: "Spiritual Teachings and Philosophy"
+category: "Prophecy and World Events"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-16 22:17:00
 readingTime: 5

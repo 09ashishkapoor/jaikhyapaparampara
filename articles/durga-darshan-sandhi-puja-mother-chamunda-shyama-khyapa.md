@@ -5,7 +5,7 @@ breadcrumbTitle: "Durga Darshan - Sandhi Puja"
 description: "Guru Shyama Khyapa explains the 48-minute Sandhi window between Ashtami and Navami, the 108-lotus worship of Mother Chamunda at Rajpur Mahashmashana, and grace."
 metaDescription: "Guru Shyama Khyapa explains the 48-minute Sandhi window between Ashtami and Navami, the 108-lotus worship of Mother Chamunda at Rajpur Mahashmashana, and grace."
 keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Shyama Khyapa, Durga Darshan, Sandhi Puja, Mother Chamunda, Maha Ashtami, Maha Navami, Hiranyagarbha, Rajpur Mahashmashan, Divine Grace, Adi Shakti"
-category: "Spiritual Teachings and Philosophy"
+category: "Rituals, Worship and Festivals"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-16 10:54:00
 readingTime: 4

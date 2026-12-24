@@ -6,7 +6,7 @@ description: "Dr. Sujib Kar explains why the monsoon is late: greening the Thar 
 metaDescription: "Dr. Sujib Kar explains why the monsoon is late: greening the Thar Desert has weakened the low pressure, and global warming is driving heat deaths."
 keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Climate Change, Extreme Heat, Khyapa Parampara, Dr. Sujib Kar, Monsoon Delay, Global Warming, Thar Desert, Rain Forecast"
 category: "Spiritual Teachings and Philosophy"
-author: "??? Gupta Sadhak Shyama Khyapa"
+author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-16 23:54:00
 readingTime: 3
 tags:

@@ -2,15 +2,15 @@
 layout: article
 title: "Women Against Husbands: The Waning Shiva Tattva and the Call for Bhairava"
 breadcrumbTitle: "The Waning Shiva Tattva and Bhairava"
-description: "Shri Praveen Radhakrishna explains why women are going berserk against their husbands in modern society — connecting current events to the Puranic truth that Shakti can only find Aadhara (foundation) with Shiva, not with Brahma, and why Bhairava Sadhana is the only answer for modern men."
-keywords: "Shri Praveen Radhakrishna, Bhairava, Khyapa Parampara, Khepa Tradition, Shiva Tattva, Shakti, marriage, Daksha, Sati, Parvati, Brahma, Bhairava Sadhana, Kunti, Gandhari, Adya Maha Kali, masculinity, Kali Yuga"
+description: "Shri Praveen Radhakrishnan explains why women are going berserk against their husbands in modern society — connecting current events to the Puranic truth that Shakti can only find Aadhara (foundation) with Shiva, not with Brahma, and why Bhairava Sadhana is the only answer for modern men."
+keywords: "Shri Praveen Radhakrishnan, Bhairava, Khyapa Parampara, Khepa Tradition, Shiva Tattva, Shakti, marriage, Daksha, Sati, Parvati, Brahma, Bhairava Sadhana, Kunti, Gandhari, Adya Maha Kali, masculinity, Kali Yuga"
 category: "Spiritual Teachings and Philosophy"
-author: "🗣️ Shri Praveen Radhakrishna"
+author: "🗣️ Shri Praveen Radhakrishnan"
 date: 2026-03-18 01:07:00
 readingTime: 9
 tags:
   - articles
-  - Shri Praveen Radhakrishna
+  - Shri Praveen Radhakrishnan
   - Bhairava
   - Khyapa Parampara
   - Shiva Tattva
@@ -26,7 +26,7 @@ source: |
   <p style="margin-top:0.5rem;"><em>Prepared by Kaliputra-Ashish</em></p>
 ---
 
-A disturbing wave of real-world incidents — women killing their husbands, breaking apart marriages with extreme violence — is not a sociological aberration. It is a Puranic event playing out in the present tense. Shri Praveen Radhakrishna delivers a direct, urgent reading of why this is happening: the **Shiva Tattva** has been replaced by the **Brahma Tattva** in the identity of the modern man, and **Shakti** — the cosmic feminine principle — can only remain stable in the presence of true Shiva. Remove Shiva, replace him with Brahma, and Shakti will destroy. The Puranas have been encoding this truth for millennia. It is time to read the guidebook.
+A disturbing wave of real-world incidents — women killing their husbands, breaking apart marriages with extreme violence — is not a sociological aberration. It is a Puranic event playing out in the present tense. Shri Praveen Radhakrishnan delivers a direct, urgent reading of why this is happening: the **Shiva Tattva** has been replaced by the **Brahma Tattva** in the identity of the modern man, and **Shakti** — the cosmic feminine principle — can only remain stable in the presence of true Shiva. Remove Shiva, replace him with Brahma, and Shakti will destroy. The Puranas have been encoding this truth for millennia. It is time to read the guidebook.
 
 ### Brahma vs. Shiva: What Modern Masculinity Has Become
 

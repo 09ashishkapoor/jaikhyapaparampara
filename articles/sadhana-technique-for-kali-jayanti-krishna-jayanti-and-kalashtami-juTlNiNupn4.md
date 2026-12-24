@@ -2,15 +2,15 @@
 layout: article
 title: "Sadhana Technique for Kali Jayanti, Krishna Jayanti, and Kalashtami"
 breadcrumbTitle: "Sadhana for Kali Jayanti and Janmashtami"
-description: "On the rare convergence of Kali Jayanti, Janmashtami, and Kalashtami, Shri Praveen Radhakrishna reveals the profound teaching that Krishna is Kali — and delivers a specific Sadhana technique using the Beeja mantra Om Kling Krishnaya Namah, with two distinct visualizations for those in spiritual battle and those approaching the Smashan path."
-keywords: "Shri Praveen Radhakrishna, Bhairava, Khyapa Parampara, Khepa Tradition, Kali Jayanti, Janmashtami, Kalashtami, Krishna is Kali, Yogastabuddhi, Kling Krishnaya Namah, Kali Sadhana, Bhairava Adhara, Yashoda, Gopi, Smashan Kali, Kurukshetra"
+description: "On the rare convergence of Kali Jayanti, Janmashtami, and Kalashtami, Shri Praveen Radhakrishnan reveals the profound teaching that Krishna is Kali — and delivers a specific Sadhana technique using the Beeja mantra Om Kling Krishnaya Namah, with two distinct visualizations for those in spiritual battle and those approaching the Smashan path."
+keywords: "Shri Praveen Radhakrishnan, Bhairava, Khyapa Parampara, Khepa Tradition, Kali Jayanti, Janmashtami, Kalashtami, Krishna is Kali, Yogastabuddhi, Kling Krishnaya Namah, Kali Sadhana, Bhairava Adhara, Yashoda, Gopi, Smashan Kali, Kurukshetra"
 category: "Spiritual Teachings and Philosophy"
-author: "🗣️ Shri Praveen Radhakrishna"
+author: "🗣️ Shri Praveen Radhakrishnan"
 date: 2026-03-18 01:16:00
 readingTime: 8
 tags:
   - articles
-  - Shri Praveen Radhakrishna
+  - Shri Praveen Radhakrishnan
   - Bhairava
   - Khyapa Parampara
   - Kali Jayanti
@@ -25,7 +25,7 @@ source: |
   <p style="margin-top:0.5rem;"><em>Prepared by Kaliputra-Ashish</em></p>
 ---
 
-When **Kali Jayanti**, **Janmashtami**, and **Kalashtami** fall on the same *Tithi* (lunar day), an exceptional geometric alignment opens in the *Kala Chakra* (Wheel of Time): **Maa Kali and Sri Krishna** at the top, with **Bhairava as the Adhara** (foundation), forming the perfect triangle that is the structural basis of the deepest Sadhana within this tradition. Shri Praveen Radhakrishna uses this convergence to transmit both a complete teaching on the relationship between Kali and Krishna, and a specific Sadhana technique anyone can use immediately.
+When **Kali Jayanti**, **Janmashtami**, and **Kalashtami** fall on the same *Tithi* (lunar day), an exceptional geometric alignment opens in the *Kala Chakra* (Wheel of Time): **Maa Kali and Sri Krishna** at the top, with **Bhairava as the Adhara** (foundation), forming the perfect triangle that is the structural basis of the deepest Sadhana within this tradition. Shri Praveen Radhakrishnan uses this convergence to transmit both a complete teaching on the relationship between Kali and Krishna, and a specific Sadhana technique anyone can use immediately.
 
 ### Krishna Is Kali: The 36th and 37th Name
 

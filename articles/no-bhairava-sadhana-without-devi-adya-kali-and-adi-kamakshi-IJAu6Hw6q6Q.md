@@ -2,15 +2,15 @@
 layout: article
 title: "No Bhairava Sadhana Without Devi: Adya Kali and Adi Kamakshi"
 breadcrumbTitle: "Devi for Bhairava"
-description: "Shri Praveen Radhakrishna explains why Bhairava Sadhana must be rooted in Shakti through Adya Kali and Adi Kamakshi, shares how a visit to the Kanchi Kamakshi Peetham relates to generational curses and broken vows, and describes the deep love between Shiva and Shakti across cycles of creation and dissolution."
-keywords: "Shri Praveen Radhakrishna, Bhairava, Khyapa Parampara, Khepa Tradition, Adya Kali, Ma Adhya, Adi Kamakshi, Kanchi Kamakshi, Shakti Peetha, Nabhi, generational curse, bloodline, Bhairava Sadhana, Fifth Head, Kali Purusha, Bhakti, Bhasma, Smashana, Shiva, Shakti, Mahadeva, Rajarajeshwari, Lalita Tripurasundari"
+description: "Shri Praveen Radhakrishnan explains why Bhairava Sadhana must be rooted in Shakti through Adya Kali and Adi Kamakshi, shares how a visit to the Kanchi Kamakshi Peetham relates to generational curses and broken vows, and describes the deep love between Shiva and Shakti across cycles of creation and dissolution."
+keywords: "Shri Praveen Radhakrishnan, Bhairava, Khyapa Parampara, Khepa Tradition, Adya Kali, Ma Adhya, Adi Kamakshi, Kanchi Kamakshi, Shakti Peetha, Nabhi, generational curse, bloodline, Bhairava Sadhana, Fifth Head, Kali Purusha, Bhakti, Bhasma, Smashana, Shiva, Shakti, Mahadeva, Rajarajeshwari, Lalita Tripurasundari"
 category: "Spiritual Teachings and Philosophy"
-author: "??? Shri Praveen Radhakrishna"
+author: "🗣️ Shri Praveen Radhakrishnan"
 date: 2026-03-18 00:43:00
 readingTime: 10
 tags:
   - articles
-  - Shri Praveen Radhakrishna
+  - Shri Praveen Radhakrishnan
   - Bhairava
   - Khyapa Parampara
   - Ma Adhya
@@ -22,7 +22,7 @@ source: |
   <p style="margin-top:0.5rem;"><em>Prepared by Kaliputra-Ashish</em></p>
 ---
 
-Shri Praveen Radhakrishna delivers a direct thesis in this discourse: **there is no Bhairava Sadhana without Devi**. If Bhairava is approached as an isolated force, the path collapses into confusion. Bhairava’s current, he insists, must be rooted in **Shakti**—especially in the axis of **Ma Adhya (Adya Kali)** and **Adi Kamakshi**.
+Shri Praveen Radhakrishnan delivers a direct thesis in this discourse: **there is no Bhairava Sadhana without Devi**. If Bhairava is approached as an isolated force, the path collapses into confusion. Bhairava’s current, he insists, must be rooted in **Shakti**—especially in the axis of **Ma Adhya (Adya Kali)** and **Adi Kamakshi**.
 
 ### Why Devi Is Non-Negotiable in the Bhairava Path
 

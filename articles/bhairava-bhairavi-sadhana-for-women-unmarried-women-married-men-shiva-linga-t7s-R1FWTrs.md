@@ -2,16 +2,16 @@
 layout: article
 title: "Bhairava Sadhana for Women: Cycles and the Shiva Linga"
 breadcrumbTitle: "Bhairava & Bhairavi Sadhana"
-description: "Shri Praveen Radhakrishna answers women's doubts about menstruation in Bhairava Sadhana, reading the body as a Yantra and the cycle as a doorway to Shakti."
-metaDescription: "Shri Praveen Radhakrishna answers women's doubts about menstruation in Bhairava Sadhana, reading the body as a Yantra and the cycle as a doorway to Shakti."
-keywords: "Shri Praveen Radhakrishna, Bhairava, Khyapa Parampara, Khepa Tradition, Bhairavi, Maa Adya Kali, menstruation, women in sadhana, ovulation, testosterone, Shiva Linga, Nandishwara, Kangayam bull, Swarna Akarshana Bhairava, procedural collapse, Fifth Veda, Brahma, Agamas, Moon cycle, Pournami, Surya Deva, Shiva Tattva, Sankalpa"
+description: "Shri Praveen Radhakrishnan answers women's doubts about menstruation in Bhairava Sadhana, reading the body as a Yantra and the cycle as a doorway to Shakti."
+metaDescription: "Shri Praveen Radhakrishnan answers women's doubts about menstruation in Bhairava Sadhana, reading the body as a Yantra and the cycle as a doorway to Shakti."
+keywords: "Shri Praveen Radhakrishnan, Bhairava, Khyapa Parampara, Khepa Tradition, Bhairavi, Maa Adya Kali, menstruation, women in sadhana, ovulation, testosterone, Shiva Linga, Nandishwara, Kangayam bull, Swarna Akarshana Bhairava, procedural collapse, Fifth Veda, Brahma, Agamas, Moon cycle, Pournami, Surya Deva, Shiva Tattva, Sankalpa"
 category: "Spiritual Teachings and Philosophy"
-author: "??? Shri Praveen Radhakrishna"
+author: "🗣️ Shri Praveen Radhakrishnan"
 date: 2026-03-18 00:30:00
 readingTime: 7
 tags:
   - articles
-  - Shri Praveen Radhakrishna
+  - Shri Praveen Radhakrishnan
   - Bhairava
   - Khyapa Parampara
   - Bhairavi
@@ -25,7 +25,7 @@ source: |
   <p style="margin-top:0.5rem;"><em>Prepared by Kaliputra-Ashish</em></p>
 ---
 
-Many doubts arise in the path of **Bhairava** not because seekers lack devotion, but because old ideas from *Brahma’s* rule-based frameworks still linger in the mind. Shri Praveen Radhakrishna addresses one such area directly: women’s eligibility during menstruation, and how unmarried women can stabilize the **Bhairava Tattva** within themselves without relying on an external “Bhairava” in physical form. The core key is simple but profound: the body is a *Yantra* (spiritual instrument), and the cycle itself can become a doorway rather than a barrier.
+Many doubts arise in the path of **Bhairava** not because seekers lack devotion, but because old ideas from *Brahma’s* rule-based frameworks still linger in the mind. Shri Praveen Radhakrishnan addresses one such area directly: women’s eligibility during menstruation, and how unmarried women can stabilize the **Bhairava Tattva** within themselves without relying on an external “Bhairava” in physical form. The core key is simple but profound: the body is a *Yantra* (spiritual instrument), and the cycle itself can become a doorway rather than a barrier.
 
 ### The Sun, the Body, and the Reality of Dependency
 

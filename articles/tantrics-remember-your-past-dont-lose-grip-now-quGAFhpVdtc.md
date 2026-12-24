@@ -2,16 +2,16 @@
 layout: article
 title: "Tantra Is Not Worship: Face Your Ghrina and Become Shiva"
 breadcrumbTitle: "Tantrics Remember Your Past"
-description: "Shri Praveen Radhakrishna teaches that Tantra is the technique to become Shiva, not worship, and that Tantrics must face their Ghrina to avoid rebirth."
-metaDescription: "Shri Praveen Radhakrishna teaches that Tantra is the technique to become Shiva, not worship, and that Tantrics must face their Ghrina to avoid rebirth."
-keywords: "Shri Praveen Radhakrishna, Bhairava, Khyapa Parampara, Khepa Tradition, Tantra, Kali, Ghrina, Tantric Mind, Yogic Mind, Kaula Path, Brahma Tattva, Vishnu Tattva, Shiva Tattva, Vatuka Bhairava, Kali Yuga, Bama Khepa, Warrior Monk"
+description: "Shri Praveen Radhakrishnan teaches that Tantra is the technique to become Shiva, not worship, and that Tantrics must face their Ghrina to avoid rebirth."
+metaDescription: "Shri Praveen Radhakrishnan teaches that Tantra is the technique to become Shiva, not worship, and that Tantrics must face their Ghrina to avoid rebirth."
+keywords: "Shri Praveen Radhakrishnan, Bhairava, Khyapa Parampara, Khepa Tradition, Tantra, Kali, Ghrina, Tantric Mind, Yogic Mind, Kaula Path, Brahma Tattva, Vishnu Tattva, Shiva Tattva, Vatuka Bhairava, Kali Yuga, Bama Khepa, Warrior Monk"
 category: "Spiritual Teachings and Philosophy"
-author: "🗣️ Shri Praveen Radhakrishna"
+author: "🗣️ Shri Praveen Radhakrishnan"
 date: 2026-03-18 01:37:00
 readingTime: 8
 tags:
   - articles
-  - Shri Praveen Radhakrishna
+  - Shri Praveen Radhakrishnan
   - Bhairava
   - Khyapa Parampara
   - Tantra

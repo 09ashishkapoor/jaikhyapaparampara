@@ -22,10 +22,10 @@ jobs:
 
     steps:
       - name: Check out repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
 
       - name: Set up Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
         with:
           node-version-file: .node-version
           cache: npm
@@ -37,6 +37,22 @@ jobs:
       # can no longer hide them.
       - name: Run unit tests
         run: npm run test:unit
+
+      - name: Check article markup
+        run: npm run check:content
+
+      - name: Check generated images, cards and fonts
+        run: |
+          npm run og:check
+          npm run images:check
+          npm run fonts:check
+
+      # The minify step is manual, so an edit can ship without its .min file.
+      - name: Check minified files match their sources
+        run: |
+          python3 minify-css.py
+          python3 minify-js.py
+          git diff --exit-code -- '*.min.css' '*.min.js'
 
       - name: Report runner image
         run: |
@@ -50,7 +66,7 @@ jobs:
 
       - name: Upload Playwright artifacts on failure
         if: failure()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         with:
           name: playwright-artifacts
           path: |
@@ -66,10 +82,10 @@ jobs:
 
     steps:
       - name: Check out repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
 
       - name: Set up Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
         with:
           node-version-file: .node-version
           cache: npm
@@ -81,10 +97,12 @@ jobs:
         run: npm run build
 
       - name: Check every generated article
-        run: npm run check:archive
+        run: |
+          npm run check:archive
+          npm run check:content -- _site
 
       - name: Check README and key entry pages
-        uses: lycheeverse/lychee-action@v2
+        uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.9.0
         with:
           fail: true
           args: >-

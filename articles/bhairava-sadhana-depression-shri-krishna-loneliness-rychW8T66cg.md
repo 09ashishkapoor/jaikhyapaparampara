@@ -2,16 +2,16 @@
 layout: article
 title: "Bhairava Sadhana: Depression, Sri Krishna and Loneliness"
 breadcrumbTitle: "Depression and Loneliness"
-description: "Shri Praveen Radhakrishna explains why depression and loneliness mark real progress, using Sri Krishna's solitary death as the lesson on burning karma."
-metaDescription: "Shri Praveen Radhakrishna explains why depression and loneliness mark real progress, using Sri Krishna's solitary death as the lesson on burning karma."
-keywords: "Shri Praveen Radhakrishna, Bhairava, Khyapa Parampara, Khepa Tradition, Sadhana, depression, loneliness, Sri Krishna, karma, Moksha, Vairagya, Kali Yuga, special days, Ashtami"
+description: "Shri Praveen Radhakrishnan explains why depression and loneliness mark real progress, using Sri Krishna's solitary death as the lesson on burning karma."
+metaDescription: "Shri Praveen Radhakrishnan explains why depression and loneliness mark real progress, using Sri Krishna's solitary death as the lesson on burning karma."
+keywords: "Shri Praveen Radhakrishnan, Bhairava, Khyapa Parampara, Khepa Tradition, Sadhana, depression, loneliness, Sri Krishna, karma, Moksha, Vairagya, Kali Yuga, special days, Ashtami"
 category: "Spiritual Teachings and Philosophy"
-author: "🗣️ Shri Praveen Radhakrishna"
+author: "🗣️ Shri Praveen Radhakrishnan"
 date: 2026-03-17 10:08:00
 readingTime: 8
 tags:
   - articles
-  - Shri Praveen Radhakrishna
+  - Shri Praveen Radhakrishnan
   - Bhairava
   - Khyapa Parampara
   - Sadhana
@@ -27,7 +27,7 @@ source: |
   <p style="margin-top:0.5rem;"><em>Prepared by Kaliputra-Ashish</em></p>
 ---
 
-This discourse from Shri Praveen Radhakrishna addresses three of the most commonly expressed struggles among Sadhakas on this path: depression, loneliness, and the sense of being perpetually misunderstood. Rather than offering comfort, he offers a profound reframe — one rooted in the example of **Sri Krishna's** final hours. The depression you are experiencing, he argues, is not a sign that something has gone wrong. It may be the most reliable sign that you are progressing.
+This discourse from Shri Praveen Radhakrishnan addresses three of the most commonly expressed struggles among Sadhakas on this path: depression, loneliness, and the sense of being perpetually misunderstood. Rather than offering comfort, he offers a profound reframe — one rooted in the example of **Sri Krishna's** final hours. The depression you are experiencing, he argues, is not a sign that something has gone wrong. It may be the most reliable sign that you are progressing.
 
 ### Why Sadhakas Experience Depression and Loneliness
 

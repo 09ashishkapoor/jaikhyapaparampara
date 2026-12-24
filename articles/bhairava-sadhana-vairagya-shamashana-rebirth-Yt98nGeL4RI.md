@@ -2,15 +2,15 @@
 layout: article
 title: "Bhairava Sadhana: Vairagya, the Smashana, and Rebirth"
 breadcrumbTitle: "Vairagya, Smashana and Rebirth in Sadhana"
-description: "Shri Praveen Radhakrishna explains the true meaning of Vairagya — not mere detachment but the burning of the ego while alive — and reveals how Bhairava Sadhana, the Smashana, and Tantra are all ultimately about preparing the Jiva to consciously control its own rebirth."
-keywords: "Shri Praveen Radhakrishna, Bhairava, Khyapa Parampara, Khepa Tradition, Vairagya, Smashana, rebirth, Jiva, ego, Tantra, Batuka Bhairava, Kala Bhairava, Moksha, karma"
-category: "Spiritual Teachings and Philosophy"
-author: "🗣️ Shri Praveen Radhakrishna"
+description: "Shri Praveen Radhakrishnan explains the true meaning of Vairagya — not mere detachment but the burning of the ego while alive — and reveals how Bhairava Sadhana, the Smashana, and Tantra are all ultimately about preparing the Jiva to consciously control its own rebirth."
+keywords: "Shri Praveen Radhakrishnan, Bhairava, Khyapa Parampara, Khepa Tradition, Vairagya, Smashana, rebirth, Jiva, ego, Tantra, Batuka Bhairava, Kala Bhairava, Moksha, karma"
+category: "Sadhana, Tantra and Mantra"
+author: "🗣️ Shri Praveen Radhakrishnan"
 date: 2026-03-18 00:09:00
 readingTime: 9
 tags:
   - articles
-  - Shri Praveen Radhakrishna
+  - Shri Praveen Radhakrishnan
   - Bhairava
   - Khyapa Parampara
   - Vairagya
@@ -25,7 +25,7 @@ source: |
   <p style="margin-top:0.5rem;"><em>Prepared by Kaliputra-Ashish</em></p>
 ---
 
-What is *Vairagya*? Most who use the word mean something like comfortable detachment — a relaxed non-attachment, a lighter grip on outcomes. Shri Praveen Radhakrishna dismantles this understanding entirely. **Vairagya is not relaxation. It is fire.** It is the burning of the ego while the body is still alive — the preparation for death undertaken during life, so that when the final moment arrives, the Jiva is not lost.
+What is *Vairagya*? Most who use the word mean something like comfortable detachment — a relaxed non-attachment, a lighter grip on outcomes. Shri Praveen Radhakrishnan dismantles this understanding entirely. **Vairagya is not relaxation. It is fire.** It is the burning of the ego while the body is still alive — the preparation for death undertaken during life, so that when the final moment arrives, the Jiva is not lost.
 
 ### What Vairagya Actually Is
 

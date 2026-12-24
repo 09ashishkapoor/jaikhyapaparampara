@@ -83,6 +83,7 @@ source: |
 <div class="speaker-block" style="margin-bottom:2rem;border-left:3px solid var(--accent-color);padding-left:1.5rem;">
 <span class="speaker-name" style="font-weight:700;color:var(--accent-bright);margin-right:0.5rem;text-transform:uppercase;letter-spacing:1px;font-size:1rem;">Guru:</span>
 <span class="speech-text" style="display:block;margin-top:0.5rem;">With these five, the Panchamundi is formed. There's a specific method for this, which shouldn't be disclosed. It's done on a fierce Amavasya night after midnight. If an ignorant person sits on it, their death is certain. The power is like 440 volts; it will throw you off. This is no lie; it's true, provided the Panchamundi seat is correctly awakened. If it remains inactive for 10-20 years, it's different.</span>
+</div>
 
 <div class="speaker-block" style="margin-bottom:2rem;border-left:3px solid var(--accent-color);padding-left:1.5rem;">
 <span class="speaker-name" style="font-weight:700;color:var(--accent-bright);margin-right:0.5rem;text-transform:uppercase;letter-spacing:1px;font-size:1rem;">Disciple:</span>
@@ -127,6 +128,7 @@ source: |
 <div class="speaker-block" style="margin-bottom:2rem;border-left:3px solid var(--accent-color);padding-left:1.5rem;">
 <span class="speaker-name" style="font-weight:700;color:var(--accent-bright);margin-right:0.5rem;text-transform:uppercase;letter-spacing:1px;font-size:1rem;">Guru:</span>
 <span class="speech-text" style="display:block;margin-top:0.5rem;">There are two powerful things: Shava Sadhana and Panchamundi. When Ramprasad was practicing, his guru Krishnananda Agambagish came and told him he must perform Shava Sadhana. He agreed and performed it on a funeral pyre all night. It causes a fierce reaction in the body. So much power comes that you can command someone to die, and they will. That's why many seekers avoid it, as it can lead to people's deaths if they get annoyed.</span>
+</div>
 
 <div class="speaker-block" style="margin-bottom:2rem;border-left:3px solid var(--accent-color);padding-left:1.5rem;">
 <span class="speaker-name" style="font-weight:700;color:var(--accent-bright);margin-right:0.5rem;text-transform:uppercase;letter-spacing:1px;font-size:1rem;">Disciple:</span>
@@ -161,6 +163,7 @@ source: |
 <div class="speaker-block" style="margin-bottom:2rem;border-left:3px solid var(--accent-color);padding-left:1.5rem;">
 <span class="speaker-name" style="font-weight:700;color:var(--accent-bright);margin-right:0.5rem;text-transform:uppercase;letter-spacing:1px;font-size:1rem;">Guru:</span>
 <span class="speech-text" style="display:block;margin-top:0.5rem;">Royal Bengal tiger skin is also important, but people usually use cheetah skins. Deer skin is also used by seekers for meditation.</span>
+</div>
 
 <div class="speaker-block" style="margin-bottom:2rem;border-left:3px solid var(--accent-color);padding-left:1.5rem;">
 <span class="speaker-name" style="font-weight:700;color:var(--accent-bright);margin-right:0.5rem;text-transform:uppercase;letter-spacing:1px;font-size:1rem;">Disciple:</span>
@@ -200,8 +203,6 @@ source: |
 <div class="speaker-block" style="margin-bottom:2rem;border-left:3px solid var(--accent-color);padding-left:1.5rem;">
 <span class="speaker-name" style="font-weight:700;color:var(--accent-bright);margin-right:0.5rem;text-transform:uppercase;letter-spacing:1px;font-size:1rem;">Guru:</span>
 <span class="speech-text" style="display:block;margin-top:0.5rem;">Pranam, my son.</span>
-</div>
-
 </div>
 
 </div>

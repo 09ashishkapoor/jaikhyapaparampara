@@ -143,14 +143,14 @@ Nothing about Phases 1, 2, 3, or 5 requires manual coding from you. Phase 4 is t
 
 | Bucket | Pages |
 |---|---|
-| Indexed | **946** |
-| Excluded by `noindex` | **1,352** |
-| Crawled – currently not indexed | **710** |
-| Discovered – currently not indexed | **507** |
-| Alternate page w/ proper canonical | 70 |
-| 404 | 6 |
-| Page with redirect | 4 |
-| **Total known** | **~3,595** |
+| Indexed | removed |
+| Excluded by `noindex` | removed |
+| Crawled – currently not indexed | removed |
+| Discovered – currently not indexed | removed |
+| Alternate page w/ proper canonical | removed |
+| 404 | removed |
+| Page with redirect | removed |
+| **Total known** | removed |
 
 Current published sitemap: **3,514 URLs**
 - 1,264 article URLs

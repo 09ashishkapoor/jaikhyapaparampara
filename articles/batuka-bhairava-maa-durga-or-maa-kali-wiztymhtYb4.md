@@ -2,15 +2,15 @@
 layout: article
 title: "Batuka Bhairava: Maa Durga or Maa Kali — Which Path Is Right for You?"
 breadcrumbTitle: "Batuka Bhairava: Durga or Kali?"
-description: "Shri Praveen Radhakrishna explains the precise transition from Batuka Bhairava and Maa Durga to Kala Bhairava and Maa Kali — how each combination maps to a specific stage of life, why the Kali within Durga is revealed through the Raktabija story, and a critical teaching on never surrendering your sorrows to human beings."
-keywords: "Shri Praveen Radhakrishna, Bhairava, Khyapa Parampara, Khepa Tradition, Batuka Bhairava, Maa Durga, Kala Bhairava, Maa Kali, Raktabija, Vairagya, Sadhana path, Dasa Mahavidyas"
+description: "Shri Praveen Radhakrishnan explains the precise transition from Batuka Bhairava and Maa Durga to Kala Bhairava and Maa Kali — how each combination maps to a specific stage of life, why the Kali within Durga is revealed through the Raktabija story, and a critical teaching on never surrendering your sorrows to human beings."
+keywords: "Shri Praveen Radhakrishnan, Bhairava, Khyapa Parampara, Khepa Tradition, Batuka Bhairava, Maa Durga, Kala Bhairava, Maa Kali, Raktabija, Vairagya, Sadhana path, Dasa Mahavidyas"
 category: "Spiritual Teachings and Philosophy"
-author: "🗣️ Shri Praveen Radhakrishna"
+author: "🗣️ Shri Praveen Radhakrishnan"
 date: 2026-03-17 10:06:00
 readingTime: 7
 tags:
   - articles
-  - Shri Praveen Radhakrishna
+  - Shri Praveen Radhakrishnan
   - Bhairava
   - Khyapa Parampara
   - Batuka Bhairava
@@ -26,7 +26,7 @@ source: |
   <p style="margin-top:0.5rem;"><em>Prepared by Kaliputra-Ashish</em></p>
 ---
 
-One of the most practical questions a Sadhaka on this path must eventually answer is: which combination of deities should I pursue — **Batuka Bhairava** and **Maa Durga**, or **Mahakala Bhairava** and **Maa Kali**? Shri Praveen Radhakrishna addresses this with unusual directness, mapping each combination to a specific stage of the Jiva's evolutionary journey — and warning that leaping to the higher forms before one is ready brings a particular kind of pain.
+One of the most practical questions a Sadhaka on this path must eventually answer is: which combination of deities should I pursue — **Batuka Bhairava** and **Maa Durga**, or **Mahakala Bhairava** and **Maa Kali**? Shri Praveen Radhakrishnan addresses this with unusual directness, mapping each combination to a specific stage of the Jiva's evolutionary journey — and warning that leaping to the higher forms before one is ready brings a particular kind of pain.
 
 ### Why Batuka Bhairava with Maa Durga
 

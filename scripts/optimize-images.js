@@ -122,6 +122,15 @@ function listImageSources() {
 	return filterGitIgnored(files).sort((a, b) => urlPath(a).localeCompare(urlPath(b)));
 }
 
+/**
+ * File size for the manifest. SVGs are text, so Git may check them out with CRLF
+ * on Windows and LF on CI; count them as LF so both agree.
+ */
+function manifestBytes(file) {
+	if (path.extname(file).toLowerCase() !== ".svg") return fs.statSync(file).size;
+	return fs.readFileSync(file).filter((byte, i, all) => !(byte === 13 && all[i + 1] === 10)).length;
+}
+
 async function probe(file) {
 	try {
 		const meta = await sharp(file).metadata();
@@ -129,7 +138,7 @@ async function probe(file) {
 		return {
 			width: meta.width,
 			height: meta.height,
-			bytes: fs.statSync(file).size,
+			bytes: manifestBytes(file),
 		};
 	} catch {
 		return null;
@@ -447,4 +456,4 @@ if (require.main === module) {
 	});
 }
 
-module.exports = { collectViewerJobs, listImageSources, viewerHash, VIEWER_MAX_WIDTH };
+module.exports = { collectViewerJobs, listImageSources, manifestBytes, viewerHash, VIEWER_MAX_WIDTH };

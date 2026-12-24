@@ -4,7 +4,7 @@
 User-agent: *
 Allow: /
 Disallow: /version.json
-# Private analytics dashboard, behind Cloudflare Access.
+# Empty analytics page. Not access-controlled, so it must never hold data.
 Disallow: /stats/
 
 # Google specific

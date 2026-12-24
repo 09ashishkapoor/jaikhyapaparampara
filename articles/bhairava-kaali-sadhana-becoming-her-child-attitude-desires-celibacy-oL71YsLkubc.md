@@ -2,16 +2,16 @@
 layout: article
 title: "Bhairava Kali Sadhana: Why Kali Wears Babies as Earrings"
 breadcrumbTitle: "Becoming Her Child"
-description: "Shri Praveen Radhakrishna explains why true Brahmacharya comes from finishing desire, and why Maa Kali wears babies as earrings: the Sadhaka as her child."
-metaDescription: "Shri Praveen Radhakrishna explains why true Brahmacharya comes from finishing desire, and why Maa Kali wears babies as earrings: the Sadhaka as her child."
-keywords: "Shri Praveen Radhakrishna, Bhairava, Khyapa Parampara, Khepa Tradition, Maa Kali, Kala Bhairava, Brahmacharya, celibacy, desires, Vairagya, Sadhana, non-attachment, Smashana Kali, black mass, child ornament, Kali earrings"
+description: "Shri Praveen Radhakrishnan explains why true Brahmacharya comes from finishing desire, and why Maa Kali wears babies as earrings: the Sadhaka as her child."
+metaDescription: "Shri Praveen Radhakrishnan explains why true Brahmacharya comes from finishing desire, and why Maa Kali wears babies as earrings: the Sadhaka as her child."
+keywords: "Shri Praveen Radhakrishnan, Bhairava, Khyapa Parampara, Khepa Tradition, Maa Kali, Kala Bhairava, Brahmacharya, celibacy, desires, Vairagya, Sadhana, non-attachment, Smashana Kali, black mass, child ornament, Kali earrings"
 category: "Spiritual Teachings and Philosophy"
-author: "🗣️ Shri Praveen Radhakrishna"
+author: "🗣️ Shri Praveen Radhakrishnan"
 date: 2026-03-17 10:09:00
 readingTime: 9
 tags:
   - articles
-  - Shri Praveen Radhakrishna
+  - Shri Praveen Radhakrishnan
   - Bhairava
   - Khyapa Parampara
   - Maa Kali
@@ -27,7 +27,7 @@ source: |
   <p style="margin-top:0.5rem;"><em>Prepared by Kaliputra-Ashish</em></p>
 ---
 
-This wide-ranging discourse from Shri Praveen Radhakrishna moves through several of the most commonly misunderstood aspects of Bhairava and Maa Kali Sadhana — the role of the basic mantra, the problem of special days, the truth about celibacy and desires, and one of the most beautiful and least-discussed descriptions of Maa Kali's form: why she wears *babies* as her earrings, and what it reveals about the ideal Sadhaka.
+This wide-ranging discourse from Shri Praveen Radhakrishnan moves through several of the most commonly misunderstood aspects of Bhairava and Maa Kali Sadhana — the role of the basic mantra, the problem of special days, the truth about celibacy and desires, and one of the most beautiful and least-discussed descriptions of Maa Kali's form: why she wears *babies* as her earrings, and what it reveals about the ideal Sadhaka.
 
 ### Trust the Basic Mantra
 

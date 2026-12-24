@@ -2,15 +2,15 @@
 layout: article
 title: "My Darshan of Bhairava: A Personal Vision"
 breadcrumbTitle: "My Darshan of Bhairava"
-description: "Shri Praveen Radhakrishna shares his personal, transformative vision of Bhairava — a moment of fierce divine presence that decisively turned him from Bhairava Sadhana toward Kali Sadhana."
-keywords: "Shri Praveen Radhakrishna, Bhairava, Khyapa Parampara, Khepa Tradition, Kali Sadhana, Darshan, spiritual vision, divine experience"
+description: "Shri Praveen Radhakrishnan shares his personal, transformative vision of Bhairava — a moment of fierce divine presence that decisively turned him from Bhairava Sadhana toward Kali Sadhana."
+keywords: "Shri Praveen Radhakrishnan, Bhairava, Khyapa Parampara, Khepa Tradition, Kali Sadhana, Darshan, spiritual vision, divine experience"
 category: "Spiritual Teachings and Philosophy"
-author: "🗣️ Shri Praveen Radhakrishna"
+author: "🗣️ Shri Praveen Radhakrishnan"
 date: 2026-03-18 01:27:00
 readingTime: 2
 tags:
   - articles
-  - Shri Praveen Radhakrishna
+  - Shri Praveen Radhakrishnan
   - Bhairava
   - Khyapa Parampara
   - Kali Sadhana
@@ -21,7 +21,7 @@ source: |
   <p style="margin-top:0.5rem;"><em>Prepared by Kaliputra-Ashish</em></p>
 ---
 
-There are moments in a *Sadhaka's* (practitioner's) life that cannot be explained through doctrine or scripture — moments where the divine makes itself undeniably present, and the practitioner is forever changed. This is Shri Praveen Radhakrishna's account of the day he received a direct **Darshan** (divine vision) of Bhairava, and the single word that transformed his entire spiritual path.
+There are moments in a *Sadhaka's* (practitioner's) life that cannot be explained through doctrine or scripture — moments where the divine makes itself undeniably present, and the practitioner is forever changed. This is Shri Praveen Radhakrishnan's account of the day he received a direct **Darshan** (divine vision) of Bhairava, and the single word that transformed his entire spiritual path.
 
 ### The Setting: A Darkened Room and Devoted Companions
 

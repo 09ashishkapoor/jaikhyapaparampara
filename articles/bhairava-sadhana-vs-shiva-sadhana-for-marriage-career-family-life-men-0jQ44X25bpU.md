@@ -2,15 +2,15 @@
 layout: article
 title: "Bhairava Sadhana vs Shiva Sadhana: For Marriage, Career, and Family Life (Men)"
 breadcrumbTitle: "Choosing Bhairava or Shiva"
-description: "Shri Praveen Radhakrishna explains how a young man’s desires for marriage, career, and family reveal which Shiva-path is appropriate, why chasing the inert Sadashiva state while holding worldly goals creates pain, and why Batuka Bhairava’s Guru Tattva accelerates progress by breaking Prakriti’s design."
-keywords: "Shri Praveen Radhakrishna, Bhairava, Khyapa Parampara, Khepa Tradition, Shiva, Sadashiva, Mahakala, Kailasanathan, Svachanda Bhairava, Batuka Bhairava, Prakriti, Dharma, Karma, Sadhana, Jiva, Tantra, Guru Tattva, Marriage, Career, Family"
+description: "Shri Praveen Radhakrishnan explains how a young man’s desires for marriage, career, and family reveal which Shiva-path is appropriate, why chasing the inert Sadashiva state while holding worldly goals creates pain, and why Batuka Bhairava’s Guru Tattva accelerates progress by breaking Prakriti’s design."
+keywords: "Shri Praveen Radhakrishnan, Bhairava, Khyapa Parampara, Khepa Tradition, Shiva, Sadashiva, Mahakala, Kailasanathan, Svachanda Bhairava, Batuka Bhairava, Prakriti, Dharma, Karma, Sadhana, Jiva, Tantra, Guru Tattva, Marriage, Career, Family"
 category: "Spiritual Teachings and Philosophy"
-author: "??? Shri Praveen Radhakrishna"
+author: "🗣️ Shri Praveen Radhakrishnan"
 date: 2026-03-18 00:24:00
 readingTime: 8
 tags:
   - articles
-  - Shri Praveen Radhakrishna
+  - Shri Praveen Radhakrishnan
   - Bhairava
   - Khyapa Parampara
   - Shiva

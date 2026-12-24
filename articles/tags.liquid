@@ -1,11 +1,11 @@
 ---
 pagination:
-  data: collections.allTags
+  data: collections.tagPages
   size: 1
-  alias: tag
+  alias: tagPage
 layout: base
 robotsMeta: "noindex, follow"
-permalink: /tags/{{ tag | slugify }}/
+permalink: "{{ tagPage.url }}index.html"
 ---
 
 <style>
@@ -46,6 +46,10 @@ permalink: /tags/{{ tag | slugify }}/
 .article-card-meta{color:var(--accent-color);font-size:0.9rem;opacity:0.8;}
 .article-card-footer{display:flex;justify-content:space-between;align-items:center;margin-top:1.5rem;padding-top:1rem;border-top:1px solid var(--border-gold);}                                                                     .read-more{background:var(--gold-gradient);color:var(--light-bg);padding:0.6rem 1.5rem;border-radius:5px;text-decoration:none;font-weight:700;font-size:0.9rem;transition:all 0.3s ease;}                                           .read-more:hover{transform:scale(1.05);box-shadow:0 4px 15px rgba(232,196,104,0.4);}
 
+.tag-pagination{display:flex;justify-content:center;flex-wrap:wrap;gap:0.5rem;margin:0 0 2.5rem;}
+.tag-pagination a,.tag-pagination span{min-width:44px;min-height:44px;display:inline-flex;align-items:center;justify-content:center;padding:0.5rem;border:1px solid var(--border-gold);border-radius:8px;color:var(--accent-bright);text-decoration:none;}
+.tag-pagination [aria-current]{background:var(--accent-color);color:var(--light-bg);}
+
 @media(max-width:768px){
 .articles-grid{grid-template-columns:1fr;gap:1.5rem;padding:2rem 0;}
 .article-card{padding:1.5rem;}
@@ -54,14 +58,13 @@ permalink: /tags/{{ tag | slugify }}/
 </style>
 
 <div class="container">
-    {% assign tagMeta = collections.tagMeta[tag] %}
-    {% assign tagLabel = tagMeta.label | default: tag %}
-    {% assign taglist = collections.all[tag] %}
-    {% assign articleCount = taglist | size %}
+    {% assign tag = tagPage.tag %}
+    {% assign tagLabel = tagPage.label %}
+    {% assign articleCount = tagPage.count %}
     <div class="blog-header">
         <h1 class="blog-title">Topic: {{ tagLabel }}</h1>
         <p class="blog-description">
-            Exploring {{ articleCount }} article{% if articleCount != 1 %}s{% endif %} related to "{{ tagLabel }}".
+            Exploring {{ articleCount }} article{% if articleCount != 1 %}s{% endif %} related to "{{ tagLabel }}".{% if tagPage.totalPages > 1 %} Page {{ tagPage.number }} of {{ tagPage.totalPages }}, newest first.{% endif %}
         </p>
     </div>
 
@@ -78,7 +81,7 @@ permalink: /tags/{{ tag | slugify }}/
     </div>
 
     <div class="articles-grid">
-        {% for article in taglist %}
+        {% for article in tagPage.articles %}
         <div class="article-card">
             <span class="article-card-category">{{ article.data.category | categoryLabel }}</span>
             <h2 class="article-card-title">
@@ -95,6 +98,18 @@ permalink: /tags/{{ tag | slugify }}/
         </div>
         {% endfor %}
     </div>
+
+    {% if tagPage.totalPages > 1 %}
+    <nav class="tag-pagination" aria-label="Pages for {{ tagLabel | attrEscape }}">
+        {% for url in tagPage.urls %}
+        {% if forloop.index == tagPage.number %}
+        <span aria-current="page">{{ forloop.index }}</span>
+        {% else %}
+        <a href="{{ url }}" aria-label="Page {{ forloop.index }}">{{ forloop.index }}</a>
+        {% endif %}
+        {% endfor %}
+    </nav>
+    {% endif %}
 
     <div style="text-align: center; margin-bottom: 4rem;">
         <a href="/articles/" class="read-more">← Back to All Articles</a>

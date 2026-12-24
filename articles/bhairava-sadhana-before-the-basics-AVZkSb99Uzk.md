@@ -2,16 +2,16 @@
 layout: article
 title: "Bhairava Sadhana: Burning Karma Before the Basics"
 breadcrumbTitle: "Burning Karma Before the Basics"
-description: "Shri Praveen Radhakrishna gives the mindset for Bhairava Sadhana: the Kali Yuga return of Ugra Shaktis, procedural collapse, and burning karma while alive."
-metaDescription: "Shri Praveen Radhakrishna gives the mindset for Bhairava Sadhana: the Kali Yuga return of Ugra Shaktis, procedural collapse, and burning karma while alive."
-keywords: "Shri Praveen Radhakrishna, Bhairava, Khyapa Parampara, Khepa Tradition, Bhairava Sadhana, Karma, Batuka Bhairava, Kali Yuga, Moksha, Ganesha, Procedural Collapse, Ugra Shaktis"
+description: "Shri Praveen Radhakrishnan gives the mindset for Bhairava Sadhana: the Kali Yuga return of Ugra Shaktis, procedural collapse, and burning karma while alive."
+metaDescription: "Shri Praveen Radhakrishnan gives the mindset for Bhairava Sadhana: the Kali Yuga return of Ugra Shaktis, procedural collapse, and burning karma while alive."
+keywords: "Shri Praveen Radhakrishnan, Bhairava, Khyapa Parampara, Khepa Tradition, Bhairava Sadhana, Karma, Batuka Bhairava, Kali Yuga, Moksha, Ganesha, Procedural Collapse, Ugra Shaktis"
 category: "Spiritual Teachings and Philosophy"
-author: "🗣️ Shri Praveen Radhakrishna"
+author: "🗣️ Shri Praveen Radhakrishnan"
 date: 2026-03-18 00:02:00
 readingTime: 4
 tags:
   - articles
-  - Shri Praveen Radhakrishna
+  - Shri Praveen Radhakrishnan
   - Bhairava
   - Khyapa Parampara
   - Bhairava Sadhana

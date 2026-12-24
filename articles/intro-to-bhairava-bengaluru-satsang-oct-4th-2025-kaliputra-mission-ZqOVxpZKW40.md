@@ -2,15 +2,15 @@
 layout: article
 title: "Introduction to Bhairava: Bengaluru Satsang — Kaliputra Mission"
 breadcrumbTitle: "Introduction to Bhairava: Bengaluru Satsang"
-description: "A complete record of Shri Praveen Radhakrishna's October 2025 Bengaluru Satsang introducing Bhairava — covering the Kaula path, Sri Bamakhepa's lineage, the etymology of Bhairava, his dog Vahana, Adya Kali, and the correct approach to Bhairava Sadhana."
-keywords: "Shri Praveen Radhakrishna, Bhairava, Khyapa Parampara, Khepa Tradition, Kaliputra Mission, Bamakhepa, Adya Kali, Kaula path, Swarna Akarshana Bhairava, Vatuka Bhairava, Kshetrapala, Bhairava Sadhana"
+description: "A complete record of Shri Praveen Radhakrishnan's October 2025 Bengaluru Satsang introducing Bhairava — covering the Kaula path, Sri Bamakhepa's lineage, the etymology of Bhairava, his dog Vahana, Adya Kali, and the correct approach to Bhairava Sadhana."
+keywords: "Shri Praveen Radhakrishnan, Bhairava, Khyapa Parampara, Khepa Tradition, Kaliputra Mission, Bamakhepa, Adya Kali, Kaula path, Swarna Akarshana Bhairava, Vatuka Bhairava, Kshetrapala, Bhairava Sadhana"
 category: "Spiritual Teachings and Philosophy"
-author: "🗣️ Shri Praveen Radhakrishna"
+author: "🗣️ Shri Praveen Radhakrishnan"
 date: 2026-03-18 01:28:00
 readingTime: 11
 tags:
   - articles
-  - Shri Praveen Radhakrishna
+  - Shri Praveen Radhakrishnan
   - Bhairava
   - Khyapa Parampara
   - Kaliputra Mission
@@ -25,7 +25,7 @@ source: |
   <p style="margin-top:0.5rem;"><em>Prepared by Kaliputra-Ashish</em></p>
 ---
 
-What follows is the core of Shri Praveen Radhakrishna's Bengaluru Satsang from October 4, 2025 — an introductory talk on **Bhairava** delivered under the banner of the **Kaliputra Mission**. This was not a typical spiritual gathering. The audience was largely made up of working professionals — engineers, bankers, IT workers — many of whom, Shri Praveen reminded them, were monks in previous lives who had returned to complete unfulfilled desires before resuming their spiritual journey. The talk covers Bhairava's etymology, the *Kaula* path, the lineage of **Sri Bamakhepa**, and the practical architecture of Bhairava *Sadhana* for the modern seeker.
+What follows is the core of Shri Praveen Radhakrishnan's Bengaluru Satsang from October 4, 2025 — an introductory talk on **Bhairava** delivered under the banner of the **Kaliputra Mission**. This was not a typical spiritual gathering. The audience was largely made up of working professionals — engineers, bankers, IT workers — many of whom, Shri Praveen reminded them, were monks in previous lives who had returned to complete unfulfilled desires before resuming their spiritual journey. The talk covers Bhairava's etymology, the *Kaula* path, the lineage of **Sri Bamakhepa**, and the practical architecture of Bhairava *Sadhana* for the modern seeker.
 
 ### The Procedural Collapse: This Is Not a General Satsang
 

@@ -2,16 +2,16 @@
 layout: article
 title: "Lord Kartikeya as Chand Bhairava: The Guru of Shiva"
 breadcrumbTitle: "Kartikeya as Chand Bhairava"
-description: "Shri Praveen Radhakrishna presents Lord Kartikeya (Muruga) as Chand Bhairava, the straight-path Dharma force who is guru to Shiva and burns away dishonesty."
-metaDescription: "Shri Praveen Radhakrishna presents Lord Kartikeya (Muruga) as Chand Bhairava, the straight-path Dharma force who is guru to Shiva and burns away dishonesty."
-keywords: "Shri Praveen Radhakrishna, Bhairava, Khyapa Parampara, Khepa Tradition, Lord Kartikeya, Muruga, Chand Bhairava, Dharma, Devaloka, Sadashiva, Adi Shakti, Shakti, Vairagya, Kundalini Shakti, Mars, Peacock, Vahana, Tamil Nadu, Guru Tattva, Shiva"
+description: "Shri Praveen Radhakrishnan presents Lord Kartikeya (Muruga) as Chand Bhairava, the straight-path Dharma force who is guru to Shiva and burns away dishonesty."
+metaDescription: "Shri Praveen Radhakrishnan presents Lord Kartikeya (Muruga) as Chand Bhairava, the straight-path Dharma force who is guru to Shiva and burns away dishonesty."
+keywords: "Shri Praveen Radhakrishnan, Bhairava, Khyapa Parampara, Khepa Tradition, Lord Kartikeya, Muruga, Chand Bhairava, Dharma, Devaloka, Sadashiva, Adi Shakti, Shakti, Vairagya, Kundalini Shakti, Mars, Peacock, Vahana, Tamil Nadu, Guru Tattva, Shiva"
 category: "Spiritual Teachings and Philosophy"
-author: "??? Shri Praveen Radhakrishna"
+author: "🗣️ Shri Praveen Radhakrishnan"
 date: 2026-03-18 00:26:00
 readingTime: 8
 tags:
   - articles
-  - Shri Praveen Radhakrishna
+  - Shri Praveen Radhakrishnan
   - Bhairava
   - Khyapa Parampara
   - Kartikeya

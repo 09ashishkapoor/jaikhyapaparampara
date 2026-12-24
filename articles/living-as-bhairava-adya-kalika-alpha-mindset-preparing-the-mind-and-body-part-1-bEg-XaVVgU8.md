@@ -2,16 +2,16 @@
 layout: article
 title: "Adya Kalika Part 1: Preparing the Mind and Body as Yantra"
 breadcrumbTitle: "Living as Bhairava (Part 1)"
-description: "Shri Praveen Radhakrishna introduces Adya Kalika as the vast Shakti that demands total alignment, and explains why the body must be treated as yantra."
-metaDescription: "Shri Praveen Radhakrishna introduces Adya Kalika as the vast Shakti that demands total alignment, and explains why the body must be treated as yantra."
-keywords: "Shri Praveen Radhakrishna, Bhairava, Khyapa Parampara, Khepa Tradition, Adya Kalika, Adya Kali, Shakti, Sadhana, Birth design, Identity crisis, Karma, Jiva, Mrityu Loka, Moksha, Yantra, Mantra, Garbhagriha, Swarnakarshana Bhairava, alpha mindset"
-category: "Spiritual Teachings and Philosophy"
-author: "??? Shri Praveen Radhakrishna"
+description: "Shri Praveen Radhakrishnan introduces Adya Kalika as the vast Shakti that demands total alignment, and explains why the body must be treated as yantra."
+metaDescription: "Shri Praveen Radhakrishnan introduces Adya Kalika as the vast Shakti that demands total alignment, and explains why the body must be treated as yantra."
+keywords: "Shri Praveen Radhakrishnan, Bhairava, Khyapa Parampara, Khepa Tradition, Adya Kalika, Adya Kali, Shakti, Sadhana, Birth design, Identity crisis, Karma, Jiva, Mrityu Loka, Moksha, Yantra, Mantra, Garbhagriha, Swarnakarshana Bhairava, alpha mindset"
+category: "Sadhana, Tantra and Mantra"
+author: "🗣️ Shri Praveen Radhakrishnan"
 date: 2026-03-18 00:28:00
 readingTime: 8
 tags:
   - articles
-  - Shri Praveen Radhakrishna
+  - Shri Praveen Radhakrishnan
   - Bhairava
   - Khyapa Parampara
   - Kali

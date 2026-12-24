@@ -11,7 +11,7 @@ Thank you for contributing to this project.
 
 ## Local Setup
 
-1. Use Node.js `18.x` (see `.node-version`).
+1. Use Node.js `24.x` (see `.node-version`).
 2. Install dependencies:
    ```bash
    npm install

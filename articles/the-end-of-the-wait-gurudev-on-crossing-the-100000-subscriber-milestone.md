@@ -224,7 +224,6 @@ source: |
 <span class="speech-text" style="display:block;margin-top:0.5rem;">It's a moment of joy to share that we've reached 100,000. It was an aspiration. When it was at 99,900, I was constantly checking the screen to see how many were left. When I saw it hit 100,000 at night, I felt a deep sense of peace. I kept pressing the button to see it grow by 5 or 10 at a time. It's a kind of enthusiasm—like a wine that creates a certain intoxication. I want to give an episode every day. I thank the viewers once again for helping us reach 100,000 subscribers. We will end today's video here.</span>
 </div>
 
-</div>
 
 <h2>From a Hidden Village to the World</h2>
 

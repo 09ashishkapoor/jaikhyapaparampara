@@ -33,7 +33,7 @@ This site documents two luminaries of the lineage:
 | Teacher | Role |
 |---|---|
 | **Gurubaba Shyama Khyapa** | ChaturthaPurusha — the fourth realized master of the Khyapa Parampara; GuptaSadhaka (hidden practitioner) |
-| **Shri Praveen RadhaKrishnan** | Founder of the Kaliputra Mission; and my Guru ❤️ |
+| **Shri Praveen Radhakrishnan** | Founder of the Kaliputra Mission; and my Guru ❤️ |
 
 *Compiled with devotion by KaliPutra-Ashish. Curated for all seekers.*
 
@@ -52,11 +52,11 @@ The site also hosts **free downloadable ebooks**:
 
 | Layer | Technology |
 |---|---|
-| Static site generator | [Eleventy (11ty)](https://www.11ty.dev/) v2 |
+| Static site generator | [Eleventy (11ty)](https://www.11ty.dev/) v3 |
 | Templating engine | [Liquid](https://shopify.github.io/liquid/) (Eleventy built-in) |
 | Content format | Markdown + YAML frontmatter + inline HTML |
 | Deployment | [Cloudflare Pages](https://pages.cloudflare.com/) (auto-deploy on push to `main`) |
-| Node version | 18 (pinned in `.node-version`) |
+| Node version | 24 (pinned in `.node-version`) |
 
 ---
 
@@ -77,7 +77,7 @@ npm run build
 npm start
 ```
 
-After cloning, the site builds and serves identically to production — no environment variables or secrets required. The private `/stats/` dashboard renders a setup page until analytics credentials are configured.
+After cloning, the site builds and serves identically to production — no environment variables or secrets required. `/stats/` is an empty page that never receives traffic data.
 
 ---
 
@@ -237,19 +237,19 @@ To deploy your own fork:
 2. Set build command: `npm run build`
 3. Set output directory: `_site`
 
-The optional nightly analytics job needs its own secrets (listed in `.github/workflows/analytics.yml`). Without them the build is unchanged: `npm run analytics:fetch` is a no-op and `/stats/` renders setup instructions.
+The optional nightly analytics job needs its own secrets (listed in `.github/workflows/analytics.yml`). The build never reads analytics data, with or without them.
 
 ---
 
 ## Crawling and indexing
 
-All non-empty tag archives allow indexing. Their links appear on articles and in the alphabetical topic directory at `/tags/`, which lists 100 topics per page. Every directory page is included in the sitemap. Keep this link policy in sync with the robots metadata; removing `noindex` alone does not restore internal links.
+Tag pages are navigation only: `noindex, follow`, and not in the sitemap. Their links appear on articles and in the alphabetical topic directory at `/tags/`, which lists 100 topics per page. A tag page lists at most 50 articles; larger tags continue at `/tags/<tag>/page/2/`.
 
 The homepage, `/search/`, and the `/articles/` "Surprise me" control load `/article-index.json`, a compact metadata index (title, description, category, tags). The search page renders those results immediately, then loads `/search-index.json` in the background and merges in full article-text matches; the text index never blocks the first result.
 
 Sitemap `<lastmod>` uses each article's last git commit date. Cloudflare Pages builds from a shallow clone, so run `npm run sitemap:dates` after editing article content and commit `_data/articleLastmod.json` with those edits.
 
-The build emits `/404.html` so Cloudflare Pages returns a real 404 for missing URLs instead of its single-page-app homepage fallback. The internal search page, the 404 page, and the private `/stats/` dashboard intentionally use `noindex` and are excluded from the sitemap.
+The build emits `/404.html` so Cloudflare Pages returns a real 404 for missing URLs instead of its single-page-app homepage fallback. The internal search page, the 404 page, and the empty `/stats/` page intentionally use `noindex` and are excluded from the sitemap.
 
 After deploying indexing changes, use Search Console's live URL test on representative URLs and request indexing for important pages. Submit `https://jaikhyapaparampara.com/sitemap.xml` if it is not already submitted. An in-progress validation should be allowed to finish. A nonzero noindex count is expected for intentionally excluded pages; neither sitemap submission nor validation guarantees indexing.
 
@@ -272,7 +272,7 @@ Traffic and SEO measurement is cookieless and carries no client-side tag:
 | **Google Search Console API** | Queries, pages, impressions, clicks, CTR, average position — the primary SEO input |
 | **Cloudflare Web Analytics** | Page loads, visits, referrers, country, device — injected at the edge, no cookies |
 
-Google Analytics was removed in favour of these two. `scripts/analytics-pull.js` runs nightly from `.github/workflows/analytics.yml`: it stores raw daily rows as JSONL in Cloudflare R2 (`analytics/raw/YYYY-MM-DD.jsonl`), re-pulling the last seven days every time, and aggregates them into `analytics/dashboard.json`. `npm run analytics:fetch` copies that dashboard to `.analytics/dashboard.json` before Eleventy runs, and `/stats/` renders it.
+Google Analytics was removed in favour of these two. `scripts/analytics-pull.js` runs nightly from `.github/workflows/analytics.yml`: it stores raw daily rows as JSONL in Cloudflare R2 (`analytics/raw/YYYY-MM-DD.jsonl`), re-pulling the last seven days every time, and aggregates them into `analytics/dashboard.json`. `npm run analytics:fetch` copies that dashboard to `.analytics/dashboard.json` for a local preview only. The build commands do not run it, because `/stats/` is public.
 
 Cloudflare injects its Web Analytics beacon at the edge, so no tag ships in the HTML. The CSP in `_headers` allows `https://static.cloudflareinsights.com`, and the beacon reports to same-origin `/cdn-cgi/rum`, covered by `connect-src 'self'`.
 
@@ -285,7 +285,7 @@ npm run analytics:report                # build this week's report from R2
 npm run test:analytics                  # unit tests, no browser needed
 ```
 
-Raw analytics never enters the repository (`.analytics/` is gitignored). Without R2 credentials the fetch step is a no-op, so a normal clone builds and serves identically to production.
+Raw analytics never enters the repository (`.analytics/` is gitignored). A normal clone builds and serves identically to production.
 
 Setup, outside the repository:
 
@@ -293,7 +293,6 @@ Setup, outside the repository:
 2. Create a Cloudflare API token with **Account Analytics: Read**, and note the account id.
 3. Enable **Web Analytics** for the zone and copy the 32-character site tag (not the zone id).
 4. Create an R2 bucket and an R2 API token, then add every secret listed at the top of `.github/workflows/analytics.yml`.
-5. Optionally add a Pages deploy hook as `CF_PAGES_DEPLOY_HOOK_URL` so `/stats/` refreshes after the nightly pull.
 
 These are recorded as deferred pending actions (P1–P7) in [ROADMAP.md](ROADMAP.md#13-pending-owner-actions-deferred), to be done once the remaining roadmap items are finished. The site builds and serves identically until then.
 

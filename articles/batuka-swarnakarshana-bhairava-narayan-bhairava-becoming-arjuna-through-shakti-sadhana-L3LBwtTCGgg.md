@@ -2,16 +2,16 @@
 layout: article
 title: "Batuka Swarnakarshana Bhairava: Becoming Arjuna"
 breadcrumbTitle: "Becoming Arjuna Through Shakti"
-description: "Shri Praveen Radhakrishna separates lust from love, traces Kama Deva's burning into Ananga, and presents Arjuna's Brihannala year as the Shakti pattern."
-metaDescription: "Shri Praveen Radhakrishna separates lust from love, traces Kama Deva's burning into Ananga, and presents Arjuna's Brihannala year as the Shakti pattern."
-keywords: "Shri Praveen Radhakrishna, Bhairava, Khyapa Parampara, Khepa Tradition, Batuka Swarnakarshana Bhairava, Narayana Bhairava, Shakti Sadhana, masculinity, lust, love, Kama Deva, Rati, Ananga, Mahadeva, Parvati, Tapasya, Samadhi, Kartikeya, Tarakasura, Vajra, Arjuna, Sri Krishna, Gandiva, Brihannala, Agyatavasa, Gograhana, Gau Seva, Shiva Tattva, Bhairava Tattva, Kali Yuga"
+description: "Shri Praveen Radhakrishnan separates lust from love, traces Kama Deva's burning into Ananga, and presents Arjuna's Brihannala year as the Shakti pattern."
+metaDescription: "Shri Praveen Radhakrishnan separates lust from love, traces Kama Deva's burning into Ananga, and presents Arjuna's Brihannala year as the Shakti pattern."
+keywords: "Shri Praveen Radhakrishnan, Bhairava, Khyapa Parampara, Khepa Tradition, Batuka Swarnakarshana Bhairava, Narayana Bhairava, Shakti Sadhana, masculinity, lust, love, Kama Deva, Rati, Ananga, Mahadeva, Parvati, Tapasya, Samadhi, Kartikeya, Tarakasura, Vajra, Arjuna, Sri Krishna, Gandiva, Brihannala, Agyatavasa, Gograhana, Gau Seva, Shiva Tattva, Bhairava Tattva, Kali Yuga"
 category: "Spiritual Teachings and Philosophy"
-author: "??? Shri Praveen Radhakrishna"
+author: "🗣️ Shri Praveen Radhakrishnan"
 date: 2026-03-18 00:34:00
 readingTime: 5
 tags:
   - articles
-  - Shri Praveen Radhakrishna
+  - Shri Praveen Radhakrishnan
   - Bhairava
   - Khyapa Parampara
   - Shakti Sadhana

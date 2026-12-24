@@ -2,16 +2,16 @@
 layout: article
 title: "Uchchhishta Ganapati and Valli Devi: Maa Matangi's Secret"
 breadcrumbTitle: "Secret of Uchchhishta Ganapati"
-description: "On Vinayaka Chaturthi, Shri Praveen Radhakrishna reads the Skanda-Valli folklore as Tantric initiation, where Uchchhishta Ganapati transmits Matangi's vidya."
-metaDescription: "On Vinayaka Chaturthi, Shri Praveen Radhakrishna reads the Skanda-Valli folklore as Tantric initiation, where Uchchhishta Ganapati transmits Matangi's vidya."
-keywords: "Shri Praveen Radhakrishna, Bhairava, Khyapa Parampara, Khepa Tradition, Uchchhishta Ganapati, Skanda Muruga, Valli Devi, Maa Matangi, Devasena, Tantra, Das Mahavidya, Vinayaka Chaturthi, Uchchhishta Chandalini, Saturn"
+description: "On Vinayaka Chaturthi, Shri Praveen Radhakrishnan reads the Skanda-Valli folklore as Tantric initiation, where Uchchhishta Ganapati transmits Matangi's vidya."
+metaDescription: "On Vinayaka Chaturthi, Shri Praveen Radhakrishnan reads the Skanda-Valli folklore as Tantric initiation, where Uchchhishta Ganapati transmits Matangi's vidya."
+keywords: "Shri Praveen Radhakrishnan, Bhairava, Khyapa Parampara, Khepa Tradition, Uchchhishta Ganapati, Skanda Muruga, Valli Devi, Maa Matangi, Devasena, Tantra, Das Mahavidya, Vinayaka Chaturthi, Uchchhishta Chandalini, Saturn"
 category: "Spiritual Teachings and Philosophy"
-author: "🗣️ Shri Praveen Radhakrishna"
+author: "🗣️ Shri Praveen Radhakrishnan"
 date: 2026-03-18 01:20:00
 readingTime: 5
 tags:
   - articles
-  - Shri Praveen Radhakrishna
+  - Shri Praveen Radhakrishnan
   - Bhairava
   - Khyapa Parampara
   - Ganapati
@@ -25,7 +25,7 @@ source: |
   <p style="margin-top:0.5rem;"><em>Prepared by Kaliputra-Ashish</em></p>
 ---
 
-On **Vinayaka Chaturthi**, the festival celebrating **Ganesha**, Shri Praveen Radhakrishna offers a teaching that moves beyond popular devotion into the heart of Tantric cosmology — specifically, the secret encoded in the beloved Tamil folklore of **Skanda (Muruga)**, **Valli Devi**, and the extraordinary role played by **Uchchhishta Ganapati**. As always, the teaching begins at the surface of the story and descends to reveal the design of **Maa Kali** at its core.
+On **Vinayaka Chaturthi**, the festival celebrating **Ganesha**, Shri Praveen Radhakrishnan offers a teaching that moves beyond popular devotion into the heart of Tantric cosmology — specifically, the secret encoded in the beloved Tamil folklore of **Skanda (Muruga)**, **Valli Devi**, and the extraordinary role played by **Uchchhishta Ganapati**. As always, the teaching begins at the surface of the story and descends to reveal the design of **Maa Kali** at its core.
 
 ### The Folklore of Skanda and Valli Devi
 

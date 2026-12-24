@@ -2,15 +2,15 @@
 layout: article
 title: "My Gurudev: Shree Gurubaba Shyama Khyapa — The Revelation of a Gupta Sadhak"
 breadcrumbTitle: "My Gurudev: Revealing Shyama Khyapa"
-description: "After long deliberation, Shri Praveen Radhakrishna reveals the identity of his Guru — Shyamaka Gupta, the youngest disciple of Shri Bama Khepa of Tarapith. This teaching traces his Guru's extraordinary journey from a wealthy businessman to a gupta Sadhak of the Kapalika tradition, and the story of how Shri Praveen came to sit at his feet."
-keywords: "Shri Praveen Radhakrishna, Bhairava, Khyapa Parampara, Khepa Tradition, Shyama Khyapa, Shyamaka Gupta, Bama Khepa, Tarapith, Rajpur Mahashamshana, Kapalika, gupta sadhak, Ugratara, Kali Sadhana, Guru Tattva"
+description: "After long deliberation, Shri Praveen Radhakrishnan reveals the identity of his Guru — Shyamaka Gupta, the youngest disciple of Shri Bama Khepa of Tarapith. This teaching traces his Guru's extraordinary journey from a wealthy businessman to a gupta Sadhak of the Kapalika tradition, and the story of how Shri Praveen came to sit at his feet."
+keywords: "Shri Praveen Radhakrishnan, Bhairava, Khyapa Parampara, Khepa Tradition, Shyama Khyapa, Shyamaka Gupta, Bama Khepa, Tarapith, Rajpur Mahashamshana, Kapalika, gupta sadhak, Ugratara, Kali Sadhana, Guru Tattva"
 category: "Guru Stories and Devotee Lives"
-author: "🗣️ Shri Praveen Radhakrishna"
+author: "🗣️ Shri Praveen Radhakrishnan"
 date: 2026-03-18 01:11:00
 readingTime: 9
 tags:
   - articles
-  - Shri Praveen Radhakrishna
+  - Shri Praveen Radhakrishnan
   - Bhairava
   - Khyapa Parampara
   - Shyama Khyapa
@@ -25,7 +25,7 @@ source: |
   <p style="margin-top:0.5rem;"><em>Prepared by Kaliputra-Ashish</em></p>
 ---
 
-For a long period, Shri Praveen Radhakrishna withheld his Guru's name from public knowledge. He had been invited to over a dozen podcasts — some with audiences in the crores — and had considered each one as a potential first platform for the revelation. The answer he received from Devi was clear and humbling: *there is no bigger channel than the one you already occupy.* And so, with his Guru's permission and with Devi's *kriya* (divine action) as the enabling force, he names his Guru publicly for the first time — **Shri Shyamaka Gupta**, known as *Sadhak Shyamaka*, the youngest disciple of **Shri Bama Khepa of Tarapith**.
+For a long period, Shri Praveen Radhakrishnan withheld his Guru's name from public knowledge. He had been invited to over a dozen podcasts — some with audiences in the crores — and had considered each one as a potential first platform for the revelation. The answer he received from Devi was clear and humbling: *there is no bigger channel than the one you already occupy.* And so, with his Guru's permission and with Devi's *kriya* (divine action) as the enabling force, he names his Guru publicly for the first time — **Shri Shyamaka Gupta**, known as *Sadhak Shyamaka*, the youngest disciple of **Shri Bama Khepa of Tarapith**.
 
 ### What Is a Gupta Sadhak?
 

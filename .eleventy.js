@@ -1,13 +1,18 @@
 module.exports = (eleventyConfig) => {
 	const fs = require("fs");
 	const path = require("path");
-	const { topics: browseGroupDefinitions, categoryAliases } = require("./_data/topics.js");
+	const {
+		topics: browseGroupDefinitions,
+		categoryAliases,
+		promotedTags,
+	} = require("./_data/topics.js");
 	const {
 		normalizeCategory,
 		categoryTopicSlug,
 		categoryLabel,
 	} = require("./lib/taxonomy.js");
 	const { addImageDimensions } = require("./lib/imageAttributes.js");
+	const { levelLeadingHeadings } = require("./lib/headingLevels.js");
 	const { articleUrl, buildArticleNavigation } = require("./lib/articleNavigation.js");
 	const readingPaths = require("./_data/readingPaths.js");
 	let navigationIndexes = new WeakMap();
@@ -52,9 +57,6 @@ module.exports = (eleventyConfig) => {
 	eleventyConfig.addPassthroughCopy("site.min.css");
 	eleventyConfig.addPassthroughCopy("article.css");
 	eleventyConfig.addPassthroughCopy("article.min.css");
-	eleventyConfig.addPassthroughCopy("icons.css");
-	eleventyConfig.addPassthroughCopy("performance-optimizations.css");
-	eleventyConfig.addPassthroughCopy("CLS_FIXES.css");
 	eleventyConfig.addPassthroughCopy("script.js");
 	eleventyConfig.addPassthroughCopy("script.min.js");
 	eleventyConfig.addPassthroughCopy("fonts");
@@ -104,6 +106,16 @@ module.exports = (eleventyConfig) => {
 		return new Date(dateObj).toISOString();
 	});
 
+	// Last real change of an article for structured data. Falls back to the publish
+	// date, and never reports a change earlier than publication.
+	eleventyConfig.addFilter("lastModified", (published, changed) => {
+		const publishedAt = new Date(published);
+		const changedAt = new Date(changed || published);
+		return (changedAt > publishedAt ? changedAt : publishedAt).toISOString();
+	});
+
+	eleventyConfig.addGlobalData("currentYear", () => new Date().getFullYear());
+
 	eleventyConfig.addFilter("jsonify", (value) => {
 		return JSON.stringify(value == null ? "" : value);
 	});
@@ -123,6 +135,8 @@ module.exports = (eleventyConfig) => {
 		if (!outputPath || !outputPath.endsWith(".html")) return content;
 		return addImageDimensions(content);
 	});
+
+	eleventyConfig.addFilter("levelLeadingHeadings", levelLeadingHeadings);
 
 	eleventyConfig.addFilter("categoryLabel", categoryLabel);
 
@@ -250,6 +264,13 @@ module.exports = (eleventyConfig) => {
 			if (!slugs.has(slug)) {
 				throw new Error(
 					`_data/topics.js: category alias "${alias}" points at unknown topic "${slug}"`,
+				);
+			}
+		}
+		for (const [tag, slug] of Object.entries(promotedTags)) {
+			if (!slugs.has(slug)) {
+				throw new Error(
+					`_data/topics.js: promoted tag "${tag}" points at unknown topic "${slug}"`,
 				);
 			}
 		}
@@ -500,7 +521,9 @@ module.exports = (eleventyConfig) => {
 					label: joinedNameLabels.get(canonicalTag) || canonicalTag,
 					count: tagArticles.length,
 					isIndexable: tagArticles.length > 0,
-					url: `/tags/${slug}/`,
+					url: promotedTags[slug]
+						? `/articles/topics/${promotedTags[slug]}/`
+						: `/tags/${slug}/`,
 					articles: tagArticles,
 					tags: [...tags],
 				};
@@ -512,12 +535,9 @@ module.exports = (eleventyConfig) => {
 			);
 
 		const allTags = entries.map((entry) => entry.canonicalTag);
-		const tagCollections = {};
 		const metaByTag = {};
 
 		for (const entry of entries) {
-			tagCollections[entry.canonicalTag] = entry.articles;
-
 			for (const tag of entry.tags) {
 				metaByTag[tag] = {
 					slug: entry.slug,
@@ -532,7 +552,7 @@ module.exports = (eleventyConfig) => {
 
 		return {
 			allTags,
-			tagCollections,
+			entries,
 			metaByTag,
 		};
 	}
@@ -549,10 +569,31 @@ module.exports = (eleventyConfig) => {
 		buildBrowseGroups(getArticles(collectionApi)),
 	);
 
-	eleventyConfig.addCollection(
-		"allTags",
-		(collectionApi) => buildTagLookup(getArticles(collectionApi)).allTags,
-	);
+	// One entry per generated tag page. Large tags are split so a page never lists
+	// more than 50 articles. Promoted tags have no page: _redirects sends their old
+	// URL to a topic hub, and tag links point straight at that hub.
+	eleventyConfig.addCollection("tagPages", (collectionApi) => {
+		const pageSize = 50;
+		return buildTagLookup(getArticles(collectionApi))
+			.entries.filter((entry) => !promotedTags[entry.slug])
+			.flatMap((entry) => {
+				const totalPages = Math.ceil(entry.count / pageSize);
+				const urls = Array.from({ length: totalPages }, (_, index) =>
+					index === 0 ? entry.url : `${entry.url}page/${index + 1}/`,
+				);
+				return urls.map((url, index) => ({
+					tag: entry.canonicalTag,
+					slug: entry.slug,
+					label: entry.label,
+					count: entry.count,
+					number: index + 1,
+					totalPages,
+					urls,
+					url,
+					articles: entry.articles.slice(index * pageSize, (index + 1) * pageSize),
+				}));
+			});
+	});
 
 	eleventyConfig.addCollection("tagDirectoryPages", (collectionApi) => {
 		const tags = buildTagLookup(getArticles(collectionApi)).allTags;
@@ -566,12 +607,6 @@ module.exports = (eleventyConfig) => {
 			totalPages,
 		}));
 	});
-
-	eleventyConfig.addCollection(
-		"all",
-		(collectionApi) =>
-			buildTagLookup(getArticles(collectionApi)).tagCollections,
-	);
 
 	eleventyConfig.addCollection(
 		"tagMeta",

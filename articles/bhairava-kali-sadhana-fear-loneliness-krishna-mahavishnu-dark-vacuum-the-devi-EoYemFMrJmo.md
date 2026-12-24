@@ -2,16 +2,16 @@
 layout: article
 title: "Krishna to Kali: Bhairava Sadhana and the Dark Vacuum"
 breadcrumbTitle: "Krishna to Kali in Bhakti"
-description: "Shri Praveen Radhakrishna explains what remains when Bhakti Marga rituals collapse, tracing a Krishna devotee's movement toward the dark vacuum of Kali."
-metaDescription: "Shri Praveen Radhakrishna explains what remains when Bhakti Marga rituals collapse, tracing a Krishna devotee's movement toward the dark vacuum of Kali."
-keywords: "Shri Praveen Radhakrishna, Bhairava, Khyapa Parampara, Khepa Tradition, Bhakti Marga, Krishna, Maha Vishnu, Ma Kali, Devi, Nama Japa, Alankaram, Leela, Maya, Amavasya, Ashtami, Khadga, Shakti, Krodha Bhairava, Chhinnamasta, Preta Loka, Siddhis"
+description: "Shri Praveen Radhakrishnan explains what remains when Bhakti Marga rituals collapse, tracing a Krishna devotee's movement toward the dark vacuum of Kali."
+metaDescription: "Shri Praveen Radhakrishnan explains what remains when Bhakti Marga rituals collapse, tracing a Krishna devotee's movement toward the dark vacuum of Kali."
+keywords: "Shri Praveen Radhakrishnan, Bhairava, Khyapa Parampara, Khepa Tradition, Bhakti Marga, Krishna, Maha Vishnu, Ma Kali, Devi, Nama Japa, Alankaram, Leela, Maya, Amavasya, Ashtami, Khadga, Shakti, Krodha Bhairava, Chhinnamasta, Preta Loka, Siddhis"
 category: "Spiritual Teachings and Philosophy"
-author: "??? Shri Praveen Radhakrishna"
+author: "🗣️ Shri Praveen Radhakrishnan"
 date: 2026-03-18 00:21:00
 readingTime: 7
 tags:
   - articles
-  - Shri Praveen Radhakrishna
+  - Shri Praveen Radhakrishnan
   - Bhairava
   - Khyapa Parampara
   - Kali

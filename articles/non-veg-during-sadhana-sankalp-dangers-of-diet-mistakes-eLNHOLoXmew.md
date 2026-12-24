@@ -2,15 +2,15 @@
 layout: article
 title: "Non-Veg During Sadhana Sankalp? The Dangers of Diet Mistakes"
 breadcrumbTitle: "Non-Veg During Sadhana Sankalp"
-description: "Shri Praveen Radhakrishna tackles the persistent question of non-vegetarian diet during Sadhana Sankalp, explaining why forced diet suppression is spiritually counterproductive — and how the teaching of Sri Krishna reveals the true nature of Kali Yuga Sadhana."
-keywords: "Shri Praveen Radhakrishna, Bhairava, Khyapa Parampara, Khepa Tradition, Kali Sadhana, Sankalp, non-veg Sadhana, Adya Kali, Krishna Avatar, Kali Yuga, diet and spirituality, Vama Khepa"
+description: "Shri Praveen Radhakrishnan tackles the persistent question of non-vegetarian diet during Sadhana Sankalp, explaining why forced diet suppression is spiritually counterproductive — and how the teaching of Sri Krishna reveals the true nature of Kali Yuga Sadhana."
+keywords: "Shri Praveen Radhakrishnan, Bhairava, Khyapa Parampara, Khepa Tradition, Kali Sadhana, Sankalp, non-veg Sadhana, Adya Kali, Krishna Avatar, Kali Yuga, diet and spirituality, Vama Khepa"
 category: "Spiritual Teachings and Philosophy"
-author: "🗣️ Shri Praveen Radhakrishna"
+author: "🗣️ Shri Praveen Radhakrishnan"
 date: 2026-03-18 01:18:00
 readingTime: 5
 tags:
   - articles
-  - Shri Praveen Radhakrishna
+  - Shri Praveen Radhakrishnan
   - Bhairava
   - Khyapa Parampara
   - Kali Sadhana
@@ -24,7 +24,7 @@ source: |
   <p style="margin-top:0.5rem;"><em>Prepared by Kaliputra-Ashish</em></p>
 ---
 
-One of the most frequently asked questions among new practitioners of **Adya Kali Sadhana** concerns diet — specifically, whether one must abstain from non-vegetarian food during a *Sankalp* (vow or intent period), and whether eating meat on the day after a *Sankalp* ends negates the work done. Shri Praveen Radhakrishna addresses this directly, and his answer cuts through the confusion with a keen understanding of the difference between religious ritual and genuine spiritual transformation.
+One of the most frequently asked questions among new practitioners of **Adya Kali Sadhana** concerns diet — specifically, whether one must abstain from non-vegetarian food during a *Sankalp* (vow or intent period), and whether eating meat on the day after a *Sankalp* ends negates the work done. Shri Praveen Radhakrishnan addresses this directly, and his answer cuts through the confusion with a keen understanding of the difference between religious ritual and genuine spiritual transformation.
 
 ### Suppression Is Not Surrender
 

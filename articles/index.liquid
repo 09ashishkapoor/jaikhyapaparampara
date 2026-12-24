@@ -507,7 +507,7 @@ eleventyComputed:
 
         <ol class="articles-list" id="articlesGrid">
             {% for article in pagedArticles %}
-            <li class="article-row" data-title="{{ article.data.title | downcase }}" data-description="{{ article.data.description | downcase }}" data-tags="{{ article.data.tags | join: '|' | downcase }}" data-category="{{ article.data.category | downcase }}">
+            <li class="article-row">
                 <a href="{{ article.url }}" class="article-row-link">
                     <div class="article-row-header">
                         <span class="article-row-category">{{ article.data.category | categoryLabel }}</span>

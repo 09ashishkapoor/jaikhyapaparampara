@@ -2,15 +2,15 @@
 layout: article
 title: "Bhairava Sadhana: Sri Krishna's Secret Sadhana of Adya Shakti"
 breadcrumbTitle: "Sri Krishna's Secret Sadhana of Adya Shakti"
-description: "Shri Praveen Radhakrishna reveals that even Maha Vishnu, upon incarnating as Sri Krishna, performed the Sadhana of Adi Shakti — proving that pure Bhakti is not only valid but the most powerful way to invoke Maa Kali and the Dasa Mahavidyas."
-keywords: "Shri Praveen Radhakrishna, Bhairava, Khyapa Parampara, Khepa Tradition, Sri Krishna, Maa Radha, Adi Shakti, Maa Kali, Dasa Mahavidyas, Bhakti Marga, Panchali, Mahabharata"
+description: "Shri Praveen Radhakrishnan reveals that even Maha Vishnu, upon incarnating as Sri Krishna, performed the Sadhana of Adi Shakti — proving that pure Bhakti is not only valid but the most powerful way to invoke Maa Kali and the Dasa Mahavidyas."
+keywords: "Shri Praveen Radhakrishnan, Bhairava, Khyapa Parampara, Khepa Tradition, Sri Krishna, Maa Radha, Adi Shakti, Maa Kali, Dasa Mahavidyas, Bhakti Marga, Panchali, Mahabharata"
 category: "Spiritual Teachings and Philosophy"
-author: "🗣️ Shri Praveen Radhakrishna"
+author: "🗣️ Shri Praveen Radhakrishnan"
 date: 2026-03-17 10:00:00
 readingTime: 8
 tags:
   - articles
-  - Shri Praveen Radhakrishna
+  - Shri Praveen Radhakrishnan
   - Bhairava
   - Khyapa Parampara
   - Sri Krishna
@@ -27,7 +27,7 @@ source: |
   <p style="margin-top:0.5rem;"><em>Prepared by Kaliputra-Ashish</em></p>
 ---
 
-There is a persistent and deeply mistaken claim that **Maa Kali** cannot be invoked through *Bhakti* (pure devotion) — that she is a cosmic force requiring elaborate ritual, precise science, and strict protocol. Shri Praveen Radhakrishna addresses this head-on: Sri Krishna himself, the Avatar of **Maha Vishnu**, spent his entire earthly life doing the *Sadhana* (spiritual practice) of **Adi Shakti** in the form of **Maa Radha**. That is the answer. Sri Krishna has already given it.
+There is a persistent and deeply mistaken claim that **Maa Kali** cannot be invoked through *Bhakti* (pure devotion) — that she is a cosmic force requiring elaborate ritual, precise science, and strict protocol. Shri Praveen Radhakrishnan addresses this head-on: Sri Krishna himself, the Avatar of **Maha Vishnu**, spent his entire earthly life doing the *Sadhana* (spiritual practice) of **Adi Shakti** in the form of **Maa Radha**. That is the answer. Sri Krishna has already given it.
 
 ### Why Avatars Matter More Than Astral Forms
 

@@ -2,15 +2,15 @@
 layout: article
 title: "Dog Sadhana? Bhairava's Vahana Explained"
 breadcrumbTitle: "Bhairava's Vahana: The Sacred Dog"
-description: "Shri Praveen Radhakrishna reveals the profound esoteric significance of Bhairava's Vahana — the dog — explaining how the 'inauspicious' animal embodies the entire four Vedas, the Jyotish Shastra, and the gateway to ultimate Bhairava Sadhana."
-keywords: "Shri Praveen Radhakrishna, Bhairava, Khyapa Parampara, Khepa Tradition, Bhairava Vahana, dog and Bhairava, Sarama, Yudhisthira and dog, Batuka Bhairava, Sharvara, Shyama, four Vedas, Fifth Head of Brahma, Canis Major"
+description: "Shri Praveen Radhakrishnan reveals the profound esoteric significance of Bhairava's Vahana — the dog — explaining how the 'inauspicious' animal embodies the entire four Vedas, the Jyotish Shastra, and the gateway to ultimate Bhairava Sadhana."
+keywords: "Shri Praveen Radhakrishnan, Bhairava, Khyapa Parampara, Khepa Tradition, Bhairava Vahana, dog and Bhairava, Sarama, Yudhisthira and dog, Batuka Bhairava, Sharvara, Shyama, four Vedas, Fifth Head of Brahma, Canis Major"
 category: "Spiritual Teachings and Philosophy"
-author: "🗣️ Shri Praveen Radhakrishna"
+author: "🗣️ Shri Praveen Radhakrishnan"
 date: 2026-03-18 00:57:00
 readingTime: 7
 tags:
   - articles
-  - Shri Praveen Radhakrishna
+  - Shri Praveen Radhakrishnan
   - Bhairava
   - Khyapa Parampara
   - Batuka Bhairava
@@ -25,7 +25,7 @@ source: |
   <p style="margin-top:0.5rem;"><em>Prepared by Kaliputra-Ashish</em></p>
 ---
 
-A popular Tamil astrologer recently warned that keeping a dog in the house is inauspicious — that the animal represents dirt and spiritual collapse. The interviewer pressed him: *"But Bhairava's own Vahana is a dog. Are you calling Bhairava inauspicious?"* The astrologer did not relent. Shri Praveen Radhakrishna responds with a detailed, scripturally-rooted explanation of precisely why the dog is not just *permitted* in the Bhairava path — it *is* the path.
+A popular Tamil astrologer recently warned that keeping a dog in the house is inauspicious — that the animal represents dirt and spiritual collapse. The interviewer pressed him: *"But Bhairava's own Vahana is a dog. Are you calling Bhairava inauspicious?"* The astrologer did not relent. Shri Praveen Radhakrishnan responds with a detailed, scripturally-rooted explanation of precisely why the dog is not just *permitted* in the Bhairava path — it *is* the path.
 
 ### The Dog as the Four Vedas
 

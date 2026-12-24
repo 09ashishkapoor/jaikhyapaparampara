@@ -2,16 +2,16 @@
 layout: article
 title: "Avesh in Sadhana: Bhima's Raktapan as Maa Kali"
 breadcrumbTitle: "Bhima's Raktapan as Avesh"
-description: "Shri Praveen Radhakrishna reads Bhima's drinking of Dushasana's blood as a divine Avesh of Maa Kali, and decodes the 42 Rakta names of her Sahasranamavali."
-metaDescription: "Shri Praveen Radhakrishna reads Bhima's drinking of Dushasana's blood as a divine Avesh of Maa Kali, and decodes the 42 Rakta names of her Sahasranamavali."
-keywords: "Shri Praveen Radhakrishna, Bhairava, Khyapa Parampara, Khepa Tradition, Bhima, Maa Kali, Avesh, Sahasranamavali, Panchali, Raktapan, Bhakti Marga, Procedural Collapse, Dushasana, Adhya Kali Sahasranamavali"
+description: "Shri Praveen Radhakrishnan reads Bhima's drinking of Dushasana's blood as a divine Avesh of Maa Kali, and decodes the 42 Rakta names of her Sahasranamavali."
+metaDescription: "Shri Praveen Radhakrishnan reads Bhima's drinking of Dushasana's blood as a divine Avesh of Maa Kali, and decodes the 42 Rakta names of her Sahasranamavali."
+keywords: "Shri Praveen Radhakrishnan, Bhairava, Khyapa Parampara, Khepa Tradition, Bhima, Maa Kali, Avesh, Sahasranamavali, Panchali, Raktapan, Bhakti Marga, Procedural Collapse, Dushasana, Adhya Kali Sahasranamavali"
 category: "Spiritual Teachings and Philosophy"
-author: "🗣️ Shri Praveen Radhakrishna"
+author: "🗣️ Shri Praveen Radhakrishnan"
 date: 2026-03-18 00:51:00
 readingTime: 8
 tags:
   - articles
-  - Shri Praveen Radhakrishna
+  - Shri Praveen Radhakrishnan
   - Bhairava
   - Khyapa Parampara
   - Bhima
@@ -26,7 +26,7 @@ source: |
   <p style="margin-top:0.5rem;"><em>Prepared by Kaliputra-Ashish</em></p>
 ---
 
-The subject of this video arrived through a striking synchronicity. Shri Praveen Radhakrishna had five or six upcoming video topics in mind when a social media page — completely inactive since 2019 — suddenly posted an 1890s painting depicting **Bhima** breaking open Dushasana's chest and drinking his blood, with the ribcage split wide and Bhima's mouth red. That image, appearing precisely as he was considering whether to speak about Bhima's divine *Avesh* (possession/embodiment) of **Maa Kali**, resolved the question instantly. The resonance was too precise to ignore.
+The subject of this video arrived through a striking synchronicity. Shri Praveen Radhakrishnan had five or six upcoming video topics in mind when a social media page — completely inactive since 2019 — suddenly posted an 1890s painting depicting **Bhima** breaking open Dushasana's chest and drinking his blood, with the ribcage split wide and Bhima's mouth red. That image, appearing precisely as he was considering whether to speak about Bhima's divine *Avesh* (possession/embodiment) of **Maa Kali**, resolved the question instantly. The resonance was too precise to ignore.
 
 ### Finding Sacred Land — The Kshetra for Ma Adya Kali
 

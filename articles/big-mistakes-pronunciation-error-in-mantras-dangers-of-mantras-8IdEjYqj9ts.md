@@ -2,16 +2,16 @@
 layout: article
 title: "Mantra Pronunciation Errors: Do They Really Harm Sadhana?"
 breadcrumbTitle: "Pronunciation Errors in Mantras"
-description: "Shri Praveen Radhakrishna explains why mispronounced mantras do not harm a sincere sadhaka, and why intent and the Manasic Guru matter more than perfect sound."
-metaDescription: "Shri Praveen Radhakrishna explains why mispronounced mantras do not harm a sincere sadhaka, and why intent and the Manasic Guru matter more than perfect sound."
-keywords: "Shri Praveen Radhakrishna, Bhairava, Khyapa Parampara, Khepa Tradition, Kali Sadhana, Mantra pronunciation, Manasic Guru, Adya Kali, Vama Khepa, Matru Bhav, Sri Guru Shyama Khepa, Bija Mantra"
+description: "Shri Praveen Radhakrishnan explains why mispronounced mantras do not harm a sincere sadhaka, and why intent and the Manasic Guru matter more than perfect sound."
+metaDescription: "Shri Praveen Radhakrishnan explains why mispronounced mantras do not harm a sincere sadhaka, and why intent and the Manasic Guru matter more than perfect sound."
+keywords: "Shri Praveen Radhakrishnan, Bhairava, Khyapa Parampara, Khepa Tradition, Kali Sadhana, Mantra pronunciation, Manasic Guru, Adya Kali, Vama Khepa, Matru Bhav, Sri Guru Shyama Khepa, Bija Mantra"
 category: "Spiritual Teachings and Philosophy"
-author: "🗣️ Shri Praveen Radhakrishna"
+author: "🗣️ Shri Praveen Radhakrishnan"
 date: 2026-03-18 01:17:00
 readingTime: 4
 tags:
   - articles
-  - Shri Praveen Radhakrishna
+  - Shri Praveen Radhakrishnan
   - Bhairava
   - Khyapa Parampara
   - Kali Sadhana
@@ -25,7 +25,7 @@ source: |
   <p style="margin-top:0.5rem;"><em>Prepared by Kaliputra-Ashish</em></p>
 ---
 
-Among the most common anxieties that new *Sadhakas* (practitioners) bring to the path of **Adya Kali** is the fear of mispronouncing mantras. Questions pile up: "Is my pronunciation of the *Dhyana Mantra* correct? Am I saying the *Stava* words right? Will I harm myself by saying this wrong?" Shri Praveen Radhakrishna addresses this fear directly — and firmly — with a teaching rooted in the nature of Kali herself and the wisdom of the **Khepa Parampara**.
+Among the most common anxieties that new *Sadhakas* (practitioners) bring to the path of **Adya Kali** is the fear of mispronouncing mantras. Questions pile up: "Is my pronunciation of the *Dhyana Mantra* correct? Am I saying the *Stava* words right? Will I harm myself by saying this wrong?" Shri Praveen Radhakrishnan addresses this fear directly — and firmly — with a teaching rooted in the nature of Kali herself and the wisdom of the **Khepa Parampara**.
 
 ### The Baby Learning to Speak
 

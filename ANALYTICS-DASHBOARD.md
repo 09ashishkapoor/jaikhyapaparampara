@@ -62,7 +62,7 @@ most recent `.actions.json` to measure what changed.
 | Cloudflare Web Analytics | trailing 28 days | 1 day |
 
 Each is compared with the 28 days before it. Week-over-week is shown only as a
-health signal, never as a finding: at ~150 clicks a week it is noise.
+health signal, never as a finding: at this volume it is noise.
 
 ### Sections
 
@@ -72,7 +72,9 @@ health signal, never as a finding: at ~150 clicks a week it is noise.
    page, the number that justifies it, and the file to edit. Four slots go to
    performance work; one is reserved for internal linking when an orphan exists,
    because an orphan never outranks a CTR gap on its own.
-3. **Follow-up** — every previously merged action, re-measured after 14 days:
+3. **Follow-up** — every previously merged action, measured once
+   at least 14 days of data exist after the change, on those days only, and listed for
+   56 days:
    `improved`, `unchanged`, `regressed`, `measuring`, or `stale`.
 4. **Watchlist** — counts and examples for zero-click pages, non-Google
    traffic, orphans, and new articles.
@@ -132,8 +134,7 @@ report UI.
 
 A scheduled browser check runs Mondays at 09:00 America/New_York, after the
 06:10 UTC workflow, using the `browser-skill` tools against the logged-in
-Search Console (property `sc-domain:jaikhyapaparampara.com`, account
-`adyakaligeneral@gmail.com`). It is **read-only**: no validation, no
+Search Console (property `sc-domain:jaikhyapaparampara.com`). It is **read-only**: no validation, no
 "Request indexing", no sitemap resubmission, no settings.
 
 | Read | Why |

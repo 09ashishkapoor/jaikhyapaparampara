@@ -2,15 +2,15 @@
 layout: article
 title: "Stages of Sadhana: Upasana, Sadhana, Tapasya, Veerabhava—and Embracing Tamas"
 breadcrumbTitle: "Stages of Sadhana"
-description: "Shri Praveen Radhakrishna explains how to recognize progress in Bhairava Sadhana through discipline and inner change, why revisiting teachings every Mandala reveals new layers, and how Tamas is not laziness but the Shunyata that allows Sattva to emerge."
-keywords: "Shri Praveen Radhakrishna, Bhairava, Khyapa Parampara, Khepa Tradition, Upasana, Sadhana, Tapasya, Veerabhava, Mandala, Asana, discipline, Kali Yuga, Tamas, Shunyata, Rajo Guna, Sattva Guna, Ma Kali, Smashana, Hum Phat Swaha, Agni Chakra, Rudhirapriya, bloodline, DNA memory, lineage, Ma Adya Kali"
+description: "Shri Praveen Radhakrishnan explains how to recognize progress in Bhairava Sadhana through discipline and inner change, why revisiting teachings every Mandala reveals new layers, and how Tamas is not laziness but the Shunyata that allows Sattva to emerge."
+keywords: "Shri Praveen Radhakrishnan, Bhairava, Khyapa Parampara, Khepa Tradition, Upasana, Sadhana, Tapasya, Veerabhava, Mandala, Asana, discipline, Kali Yuga, Tamas, Shunyata, Rajo Guna, Sattva Guna, Ma Kali, Smashana, Hum Phat Swaha, Agni Chakra, Rudhirapriya, bloodline, DNA memory, lineage, Ma Adya Kali"
 category: "Spiritual Teachings and Philosophy"
-author: "??? Shri Praveen Radhakrishna"
+author: "🗣️ Shri Praveen Radhakrishnan"
 date: 2026-03-18 00:39:00
 readingTime: 12
 tags:
   - articles
-  - Shri Praveen Radhakrishna
+  - Shri Praveen Radhakrishnan
   - Bhairava
   - Khyapa Parampara
   - Sadhana
@@ -23,7 +23,7 @@ source: |
   <p style="margin-top:0.5rem;"><em>Prepared by Kaliputra-Ashish</em></p>
 ---
 
-Many seekers ask the same question in different words: *Am I progressing?* Shri Praveen Radhakrishna answers by describing both a **method** for absorbing his teachings and a **map** of how a sadhaka moves from basic devotion into the deity’s direct inhabitation of the practitioner.
+Many seekers ask the same question in different words: *Am I progressing?* Shri Praveen Radhakrishnan answers by describing both a **method** for absorbing his teachings and a **map** of how a sadhaka moves from basic devotion into the deity’s direct inhabitation of the practitioner.
 
 The talk also carries a surprising thesis: the state most people fear—**Tamas**—is often the very medicine that breaks false momentum and opens the door to real spiritual depth.
 

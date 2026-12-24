@@ -5,7 +5,7 @@ breadcrumbTitle: "Shmashana Kali Puja"
 description: "Guru Shyama Khyapa sets out the rules of Shmashana Kali worship: Panchamakara offerings, the thigh blood offering, and a night-long cremation ground ritual."
 metaDescription: "Guru Shyama Khyapa sets out the rules of Shmashana Kali worship: Panchamakara offerings, the thigh blood offering, and a night-long cremation ground ritual."
 keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Panchamakara, Tantric puja, Pashvachar, Hom Yajna, cremation ground rituals, Shmashana Kali"
-category: "Spiritual Teachings and Philosophy"
+category: "Rituals, Worship and Festivals"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-16 23:59:08
 readingTime: 11

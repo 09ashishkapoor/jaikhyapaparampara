@@ -2,15 +2,15 @@
 layout: article
 title: "Shani Dev Sadhana Tips: Bhairava, Maa Adya Kali, and the True Grace of Saturn"
 breadcrumbTitle: "Shani Dev Sadhana: Bhairava and Kali"
-description: "Shri Praveen Radhakrishna reveals the esoteric truth behind Shanishwara — his mythological birth from the Sun's own shadow, why rituals cannot please him, and how the path of Bhairava and Ma Kali is the only true Sadhana of Saturn."
-keywords: "Shri Praveen Radhakrishna, Bhairava, Khyapa Parampara, Khepa Tradition, Shanishwara, Shani Dev, Saturn Sadhana, Chaya Devi, Kali, Sade Sati, Ashtama Shani, Karma Yoga, blue collar workers, Adya Kali"
+description: "Shri Praveen Radhakrishnan reveals the esoteric truth behind Shanishwara — his mythological birth from the Sun's own shadow, why rituals cannot please him, and how the path of Bhairava and Ma Kali is the only true Sadhana of Saturn."
+keywords: "Shri Praveen Radhakrishnan, Bhairava, Khyapa Parampara, Khepa Tradition, Shanishwara, Shani Dev, Saturn Sadhana, Chaya Devi, Kali, Sade Sati, Ashtama Shani, Karma Yoga, blue collar workers, Adya Kali"
 category: "Spiritual Teachings and Philosophy"
-author: "🗣️ Shri Praveen Radhakrishna"
+author: "🗣️ Shri Praveen Radhakrishnan"
 date: 2026-03-18 00:55:00
 readingTime: 8
 tags:
   - articles
-  - Shri Praveen Radhakrishna
+  - Shri Praveen Radhakrishnan
   - Bhairava
   - Khyapa Parampara
   - Shanishwara
@@ -25,7 +25,7 @@ source: |
   <p style="margin-top:0.5rem;"><em>Prepared by Kaliputra-Ashish</em></p>
 ---
 
-**Shanishwara** — Saturn — is probably the most feared planet in popular astrology. When *Sade Sati* (the 7.5-year cycle) or *Ashtama Shani* (the 2.5-year phase) arrives, people rush to astrologers, light mustard oil lamps, visit Shani temples, and look for any shortcut that will blunt the blow. Shri Praveen Radhakrishna addresses this directly: those shortcuts and rituals do not work. Not because Saturn is cruel, but because of *who* he is. Understanding his true nature — through the lens of Ma Adya Kali and Bhairava — fundamentally changes what *Sadhana of Shanishwara* actually means.
+**Shanishwara** — Saturn — is probably the most feared planet in popular astrology. When *Sade Sati* (the 7.5-year cycle) or *Ashtama Shani* (the 2.5-year phase) arrives, people rush to astrologers, light mustard oil lamps, visit Shani temples, and look for any shortcut that will blunt the blow. Shri Praveen Radhakrishnan addresses this directly: those shortcuts and rituals do not work. Not because Saturn is cruel, but because of *who* he is. Understanding his true nature — through the lens of Ma Adya Kali and Bhairava — fundamentally changes what *Sadhana of Shanishwara* actually means.
 
 ### The Mythological Birth of Saturn: Sun's Own Shadow
 

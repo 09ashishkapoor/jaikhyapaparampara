@@ -2,15 +2,15 @@
 layout: article
 title: "Bhairava Sadhana: Shri Krishna's Role in the Kali Yuga Path"
 breadcrumbTitle: "Shri Krishna's Role in Bhairava Sadhana"
-description: "Shri Praveen Radhakrishna explains the inner Yuga cycle of the Jiva — from Satya to Treta to Dvapara to Kali — and why Sri Krishna's Yogastha Buddhi is the indispensable guide for any practitioner walking toward Bhairava and Maa Kali in the Kali Yuga."
-keywords: "Shri Praveen Radhakrishna, Bhairava, Khyapa Parampara, Khepa Tradition, Sri Krishna, Kali Yuga, Jiva, Yuga Chakra, Moksha, Yogastha Buddhi, Hanuman, Ganesha, Sri Rama, Maa Kali, Mahakala"
+description: "Shri Praveen Radhakrishnan explains the inner Yuga cycle of the Jiva — from Satya to Treta to Dvapara to Kali — and why Sri Krishna's Yogastha Buddhi is the indispensable guide for any practitioner walking toward Bhairava and Maa Kali in the Kali Yuga."
+keywords: "Shri Praveen Radhakrishnan, Bhairava, Khyapa Parampara, Khepa Tradition, Sri Krishna, Kali Yuga, Jiva, Yuga Chakra, Moksha, Yogastha Buddhi, Hanuman, Ganesha, Sri Rama, Maa Kali, Mahakala"
 category: "Spiritual Teachings and Philosophy"
-author: "🗣️ Shri Praveen Radhakrishna"
+author: "🗣️ Shri Praveen Radhakrishnan"
 date: 2026-03-18 00:08:00
 readingTime: 12
 tags:
   - articles
-  - Shri Praveen Radhakrishna
+  - Shri Praveen Radhakrishnan
   - Bhairava
   - Khyapa Parampara
   - Sri Krishna
@@ -25,7 +25,7 @@ source: |
   <p style="margin-top:0.5rem;"><em>Prepared by Kaliputra-Ashish</em></p>
 ---
 
-Not every person who hears about **Bhairava Sadhana** is currently at the stage in their Jiva's journey where that path is the right one. To understand eligibility, Shri Praveen Radhakrishna introduces a powerful inner framework: the **Yuga Cycle of the Jiva** — a personal, soul-level passage through Satya, Treta, Dvapara, and Kali Yugas that mirrors the cosmic Yuga Cycle, but plays out uniquely within each individual soul's evolution. Crucially, he also reveals why **Sri Krishna** is the single most important deity for the *Kali Yuga Jiva* walking toward Bhairava and Maa Kali.
+Not every person who hears about **Bhairava Sadhana** is currently at the stage in their Jiva's journey where that path is the right one. To understand eligibility, Shri Praveen Radhakrishnan introduces a powerful inner framework: the **Yuga Cycle of the Jiva** — a personal, soul-level passage through Satya, Treta, Dvapara, and Kali Yugas that mirrors the cosmic Yuga Cycle, but plays out uniquely within each individual soul's evolution. Crucially, he also reveals why **Sri Krishna** is the single most important deity for the *Kali Yuga Jiva* walking toward Bhairava and Maa Kali.
 
 ### The Jiva's Inner Yuga: A Personal Journey
 

@@ -2,15 +2,15 @@
 layout: article
 title: "Ranveer Allahbadia — My Take on the Subject and Bhairava's Way Forward"
 breadcrumbTitle: "Bhairava's Way Forward: The Ranveer Incident"
-description: "Shri Praveen Radhakrishna analyzes the Ranveer Allahbadia controversy through the lens of Nimitta Shastra, revealing the role of Deva Senapati Skanda, Ma Kamakhya, and the divine principle of decentralization in the spread of Bhairava Sadhana."
-keywords: "Shri Praveen Radhakrishna, Bhairava, Khyapa Parampara, Khepa Tradition, Skanda, Nimitta Shastra, Ma Kamakhya, Thaipusam, Kshetra Neeti, Rajapalayam, Ma Kali, Smashana Kali, Trikaal Darshan"
+description: "Shri Praveen Radhakrishnan analyzes the Ranveer Allahbadia controversy through the lens of Nimitta Shastra, revealing the role of Deva Senapati Skanda, Ma Kamakhya, and the divine principle of decentralization in the spread of Bhairava Sadhana."
+keywords: "Shri Praveen Radhakrishnan, Bhairava, Khyapa Parampara, Khepa Tradition, Skanda, Nimitta Shastra, Ma Kamakhya, Thaipusam, Kshetra Neeti, Rajapalayam, Ma Kali, Smashana Kali, Trikaal Darshan"
 category: "Discourses, Questions & Practical Life"
-author: "🗣️ Shri Praveen Radhakrishna"
+author: "🗣️ Shri Praveen Radhakrishnan"
 date: 2026-03-18 00:49:00
 readingTime: 10
 tags:
   - articles
-  - Shri Praveen Radhakrishna
+  - Shri Praveen Radhakrishnan
   - Bhairava
   - Khyapa Parampara
   - Skanda
@@ -25,7 +25,7 @@ source: |
   <p style="margin-top:0.5rem;"><em>Prepared by Kaliputra-Ashish</em></p>
 ---
 
-The controversy surrounding Ranveer Allahbadia's podcast and the spread of Bhairava Sadhana produced an enormous volume of confusion among *Sadhakas* (practitioners) across India. Shri Praveen Radhakrishna chose to address the subject from his *Garbhagriha* (sanctum sanctorum), not to gossip or take sides, but to offer a clear *Nimitta Shastra* (the science of omens and divine signs) reading of the entire episode — and to deliver what he believes is the central divine message embedded within it: **Bhairava cannot and will not be centralized.**
+The controversy surrounding Ranveer Allahbadia's podcast and the spread of Bhairava Sadhana produced an enormous volume of confusion among *Sadhakas* (practitioners) across India. Shri Praveen Radhakrishnan chose to address the subject from his *Garbhagriha* (sanctum sanctorum), not to gossip or take sides, but to offer a clear *Nimitta Shastra* (the science of omens and divine signs) reading of the entire episode — and to deliver what he believes is the central divine message embedded within it: **Bhairava cannot and will not be centralized.**
 
 ### Ranveer Allahbadia and the Bhairava Name
 

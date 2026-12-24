@@ -2,16 +2,16 @@
 layout: article
 title: "Swarnakarshana Bhairava: King of Samsara, Kubera's Guru"
 breadcrumbTitle: "Batuka Swarnakarshana Bhairava"
-description: "Shri Praveen Radhakrishna explains why Batuka Swarnakarshana Bhairava suits seekers still in Samsara and why he is Kubera's Guru and the source of wealth."
-metaDescription: "Shri Praveen Radhakrishna explains why Batuka Swarnakarshana Bhairava suits seekers still in Samsara and why he is Kubera's Guru and the source of wealth."
-keywords: "Shri Praveen Radhakrishna, Bhairava, Khyapa Parampara, Khepa Tradition, Batuka Swarnakarshana Bhairava, Swarna Akarshana Bhairava, Kubera, Mahalakshmi, Dhanada, wealth, Samsara, karma, Fifth Head, Brahma, Mahadeva, Smashana, Nayaka"
+description: "Shri Praveen Radhakrishnan explains why Batuka Swarnakarshana Bhairava suits seekers still in Samsara and why he is Kubera's Guru and the source of wealth."
+metaDescription: "Shri Praveen Radhakrishnan explains why Batuka Swarnakarshana Bhairava suits seekers still in Samsara and why he is Kubera's Guru and the source of wealth."
+keywords: "Shri Praveen Radhakrishnan, Bhairava, Khyapa Parampara, Khepa Tradition, Batuka Swarnakarshana Bhairava, Swarna Akarshana Bhairava, Kubera, Mahalakshmi, Dhanada, wealth, Samsara, karma, Fifth Head, Brahma, Mahadeva, Smashana, Nayaka"
 category: "Spiritual Teachings and Philosophy"
-author: "??? Shri Praveen Radhakrishna"
+author: "🗣️ Shri Praveen Radhakrishnan"
 date: 2026-03-18 00:31:00
 readingTime: 6
 tags:
   - articles
-  - Shri Praveen Radhakrishna
+  - Shri Praveen Radhakrishnan
   - Bhairava
   - Khyapa Parampara
   - Batuka Swarnakarshana Bhairava
@@ -25,7 +25,7 @@ source: |
   <p style="margin-top:0.5rem;"><em>Prepared by Kaliputra-Ashish</em></p>
 ---
 
-Many seekers have already spent lakhs of repetitions in *Nama Japa* (name-chanting) of **Bhairava**. But Shri Praveen Radhakrishna points out a simple diagnostic: if one is still living in *Mrityu Loka* (the mortal realm), then desires remain to be experienced, fulfilled, and ultimately burned away in the *Smashana* (cremation ground). For that stage of life — where one is still in **Samsara** — a more precise direction is needed.
+Many seekers have already spent lakhs of repetitions in *Nama Japa* (name-chanting) of **Bhairava**. But Shri Praveen Radhakrishnan points out a simple diagnostic: if one is still living in *Mrityu Loka* (the mortal realm), then desires remain to be experienced, fulfilled, and ultimately burned away in the *Smashana* (cremation ground). For that stage of life — where one is still in **Samsara** — a more precise direction is needed.
 
 This teaching is an attempt to clarify *who* **Batuka Swarnakarshana Bhairava** is, and why this form becomes central for householders, students, and anyone still moving through the world with goals, duties, and longing.
 

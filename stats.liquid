@@ -187,12 +187,12 @@ eleventyExcludeFromCollections: true
     {%- endif %}
   </section>
 
-  <p class="stats-foot">Built nightly by <code>.github/workflows/analytics.yml</code> from <code>scripts/analytics-pull.js</code>. Raw daily rows are stored in R2; the aggregate dashboard is fetched at build time. This page is excluded from the sitemap, marked <code>noindex</code>, and only reachable through Cloudflare Access.</p>
+  <p class="stats-foot">Built nightly by <code>.github/workflows/analytics.yml</code> from <code>scripts/analytics-pull.js</code>. Raw daily rows are stored in R2; this local preview reads <code>.analytics/dashboard.json</code>. Production builds never fetch it, because this page has no access control.</p>
 
 {%- else %}
   <section class="stats-empty">
     <h2>No dashboard data yet</h2>
-    <p>The pipeline is installed but has not produced a dashboard for this build. This is expected on a fresh clone and on every build where R2 credentials are absent.</p>
+    <p>The pipeline is installed but has not produced a dashboard for this build. This is expected on a fresh clone and on every production build.</p>
     <ol>
       <li>Enable the <strong>Search Console API</strong> in a Google Cloud project, create a service account, and add its email as a user on the Search Console property.</li>
       <li>Add the secrets <code>GSC_SERVICE_ACCOUNT_JSON</code>, <code>CF_API_TOKEN</code>, <code>CF_ACCOUNT_ID</code>, <code>CF_RUM_SITE_TAG</code>, <code>R2_ACCOUNT_ID</code>, <code>R2_BUCKET</code>, <code>R2_ACCESS_KEY_ID</code>, and <code>R2_SECRET_ACCESS_KEY</code>.</li>

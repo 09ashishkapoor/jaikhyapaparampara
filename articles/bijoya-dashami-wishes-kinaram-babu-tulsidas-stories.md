@@ -6,7 +6,7 @@ description: "On Bijoya Dashami, Guru Shyama Khyapa tells how Kinaram Babu struc
 metaDescription: "On Bijoya Dashami, Guru Shyama Khyapa tells how Kinaram Babu struck away a woman's three childless lifetimes, and how Tulsidas caught Hanumanji."
 keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Bijoya Dashami, Kinaram Babu, Tulsidas, Hanumanji, Banaras, Kinaram Estate, Ramayana, Lahiri Mahasaya, Sitaramdas Omkarnath, darshan"
 category: "Guru Stories and Devotee Lives"
-author: "??? Gupta Sadhak Shyama Khyapa"
+author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-17 20:38:00
 readingTime: 14
 tags:

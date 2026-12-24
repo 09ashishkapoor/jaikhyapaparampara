@@ -5,7 +5,7 @@ breadcrumbTitle: "Maha Ashtami Rituals"
 description: "Guru Shyama Khyapa explains Maha Ashtami: forbidden practices, Ashta Shakti, Dash Dikpal and Sandhi Puja, plus the Puja-period weather forecast."
 metaDescription: "Guru Shyama Khyapa explains Maha Ashtami: forbidden practices, Ashta Shakti, Dash Dikpal and Sandhi Puja, plus the Puja-period weather forecast."
 keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Shyama Khyapa, Gupta Sadhak Shyamakhyapa, Guru Shyama Khyapa, Maha Ashtami, Durga Puja, Ashta Shakti, Dash Dikpal, Sandhi Puja, Chamunda, Khyapa Parampara, Chandi Path, Bali"
-category: "Spiritual Teachings and Philosophy"
+category: "Rituals, Worship and Festivals"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"
 date: 2026-03-15 10:29:00
 readingTime: 4

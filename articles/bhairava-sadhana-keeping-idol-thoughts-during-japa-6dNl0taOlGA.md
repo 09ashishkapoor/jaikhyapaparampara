@@ -2,15 +2,15 @@
 layout: article
 title: "Bhairava Sadhana: Keeping Idols, Managing Thoughts During Japa"
 breadcrumbTitle: "Idols, Thoughts, and Japa Practice"
-description: "Shri Praveen Radhakrishna addresses essential practical questions in Bhairava Sadhana — when to keep idols versus photographs, how to handle wandering thoughts during mantra Japa using the clock technique, and the discipline required during Sankalpa periods."
-keywords: "Shri Praveen Radhakrishna, Bhairava, Khyapa Parampara, Khepa Tradition, Bhairava Sadhana, Japa, idol worship, photograph worship, Prana Pratishta, Sankalpa, Anushtana, fasting, Devi Anugraha, mantra discipline"
-category: "Spiritual Teachings and Philosophy"
-author: "🗣️ Shri Praveen Radhakrishna"
+description: "Shri Praveen Radhakrishnan addresses essential practical questions in Bhairava Sadhana — when to keep idols versus photographs, how to handle wandering thoughts during mantra Japa using the clock technique, and the discipline required during Sankalpa periods."
+keywords: "Shri Praveen Radhakrishnan, Bhairava, Khyapa Parampara, Khepa Tradition, Bhairava Sadhana, Japa, idol worship, photograph worship, Prana Pratishta, Sankalpa, Anushtana, fasting, Devi Anugraha, mantra discipline"
+category: "Sadhana, Tantra and Mantra"
+author: "🗣️ Shri Praveen Radhakrishnan"
 date: 2026-03-17 10:04:00
 readingTime: 7
 tags:
   - articles
-  - Shri Praveen Radhakrishna
+  - Shri Praveen Radhakrishnan
   - Bhairava
   - Khyapa Parampara
   - Bhairava Sadhana

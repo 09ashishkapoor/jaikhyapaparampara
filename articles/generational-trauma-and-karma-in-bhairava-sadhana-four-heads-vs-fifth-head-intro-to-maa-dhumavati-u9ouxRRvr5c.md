@@ -2,16 +2,16 @@
 layout: article
 title: "Bhairava Sadhana: Generational Trauma and the Fifth Head"
 breadcrumbTitle: "Generational Karma"
-description: "Praveen Radhakrishna explains how karma and trauma pass through a bloodline for 7.5 generations, and why Bhairava as Kshetrapala differs in the fifth head."
-metaDescription: "Praveen Radhakrishna explains how karma and trauma pass through a bloodline for 7.5 generations, and why Bhairava as Kshetrapala differs in the fifth head."
-keywords: "Shri Praveen Radhakrishna, Bhairava, Khyapa Parampara, Khepa Tradition, generational trauma, generational karma, bloodline, Rudhirapriya, Prana, Shanishwara, 7.5 generations, Kshetrapala, Four Heads of Brahma, Fifth Head of Brahma, Ma Adhya, Adi Shakti, Yantra, Niyama, curse, lineage, Sri Krishna, loneliness, Dhumavati, Samudra Manthan"
+description: "Praveen Radhakrishnan explains how karma and trauma pass through a bloodline for 7.5 generations, and why Bhairava as Kshetrapala differs in the fifth head."
+metaDescription: "Praveen Radhakrishnan explains how karma and trauma pass through a bloodline for 7.5 generations, and why Bhairava as Kshetrapala differs in the fifth head."
+keywords: "Shri Praveen Radhakrishnan, Bhairava, Khyapa Parampara, Khepa Tradition, generational trauma, generational karma, bloodline, Rudhirapriya, Prana, Shanishwara, 7.5 generations, Kshetrapala, Four Heads of Brahma, Fifth Head of Brahma, Ma Adhya, Adi Shakti, Yantra, Niyama, curse, lineage, Sri Krishna, loneliness, Dhumavati, Samudra Manthan"
 category: "Spiritual Teachings and Philosophy"
-author: "??? Shri Praveen Radhakrishna"
+author: "🗣️ Shri Praveen Radhakrishnan"
 date: 2026-03-18 00:41:00
 readingTime: 9
 tags:
   - articles
-  - Shri Praveen Radhakrishna
+  - Shri Praveen Radhakrishnan
   - Bhairava
   - Khyapa Parampara
   - karma
@@ -23,7 +23,7 @@ source: |
   <p style="margin-top:0.5rem;"><em>Prepared by Kaliputra-Ashish</em></p>
 ---
 
-This discourse opens a new line of teaching that Shri Praveen Radhakrishna links with **Maa Dhumavati**—not yet by giving a full practice method, but by laying the foundation: how **generational trauma and karma** travel through a lineage, why Bhairava’s role differs across spiritual “heads,” and what it means to burn inherited patterns without waiting for multiple lifetimes.
+This discourse opens a new line of teaching that Shri Praveen Radhakrishnan links with **Maa Dhumavati**—not yet by giving a full practice method, but by laying the foundation: how **generational trauma and karma** travel through a lineage, why Bhairava’s role differs across spiritual “heads,” and what it means to burn inherited patterns without waiting for multiple lifetimes.
 
 ### Two Bhairava Paths: The Four Heads and the Fifth Head
 

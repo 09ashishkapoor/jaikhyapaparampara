@@ -2,15 +2,15 @@
 layout: article
 title: "Q&A Session: Bengaluru Satsang — Bhairava, Kali, and the Path of the Seeker"
 breadcrumbTitle: "Q&A: Bengaluru Satsang Oct 2025"
-description: "The complete Q&A session from Shri Praveen Radhakrishna's October 2025 Bengaluru Satsang — covering identity, non-spiritual families, fear of Kali's vision, multiple Gurus, past lives, Murugar's connection to Kali, and practical Sadhana questions."
-keywords: "Shri Praveen Radhakrishna, Bhairava, Khyapa Parampara, Khepa Tradition, Kali Sadhana, Kaliputra Mission, Murugar, Kanda Bhairava, Guru Tattva, Nama Japa, Shunyata, Vairagya"
+description: "The complete Q&A session from Shri Praveen Radhakrishnan's October 2025 Bengaluru Satsang — covering identity, non-spiritual families, fear of Kali's vision, multiple Gurus, past lives, Murugar's connection to Kali, and practical Sadhana questions."
+keywords: "Shri Praveen Radhakrishnan, Bhairava, Khyapa Parampara, Khepa Tradition, Kali Sadhana, Kaliputra Mission, Murugar, Kanda Bhairava, Guru Tattva, Nama Japa, Shunyata, Vairagya"
 category: "Spiritual Teachings and Philosophy"
-author: "🗣️ Shri Praveen Radhakrishna"
+author: "🗣️ Shri Praveen Radhakrishnan"
 date: 2026-03-18 01:30:00
 readingTime: 13
 tags:
   - articles
-  - Shri Praveen Radhakrishna
+  - Shri Praveen Radhakrishnan
   - Bhairava
   - Khyapa Parampara
   - Kali Sadhana
@@ -24,7 +24,7 @@ source: |
   <p style="margin-top:0.5rem;"><em>Prepared by Kaliputra-Ashish</em></p>
 ---
 
-Following the main talk at the October 2025 Bengaluru Satsang, Shri Praveen Radhakrishna opened the floor for questions. What followed was a wide-ranging conversation that moved from the nature of identity and the breaking of the ego-mirror, to practical concerns about family disapproval, multiple Gurus, fear of Kali's vision, and the deep connections between **Murugar**, **Kanda Bhairava**, and **Maa Kali**. These are the complete questions and responses.
+Following the main talk at the October 2025 Bengaluru Satsang, Shri Praveen Radhakrishnan opened the floor for questions. What followed was a wide-ranging conversation that moved from the nature of identity and the breaking of the ego-mirror, to practical concerns about family disapproval, multiple Gurus, fear of Kali's vision, and the deep connections between **Murugar**, **Kanda Bhairava**, and **Maa Kali**. These are the complete questions and responses.
 
 ### Breaking Identity: The Mirror of Chitta Abhasa
 

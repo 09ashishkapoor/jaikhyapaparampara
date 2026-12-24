@@ -6,12 +6,13 @@ const { execFileSync } = require("child_process");
 module.exports = () => {
 	const dates = {};
 	try {
-		const commitCount = Number(
-			execFileSync("git", ["rev-list", "--count", "HEAD"], {
+		// A partial history would date every older article to the oldest fetched
+		// commit, so any shallow clone uses the committed map instead.
+		const isShallow =
+			execFileSync("git", ["rev-parse", "--is-shallow-repository"], {
 				encoding: "utf8",
-			}).trim(),
-		);
-		if (commitCount >= 2) {
+			}).trim() !== "false";
+		if (!isShallow) {
 			const output = execFileSync(
 				"git",
 				["log", "--format=%cI", "--name-only", "--", "articles"],

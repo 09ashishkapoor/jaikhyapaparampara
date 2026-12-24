@@ -2,15 +2,15 @@
 layout: article
 title: "Samudra Manthan of the Bloodline: Breaking Generational Trauma with Shiva and Dhumavati (Part 2)"
 breadcrumbTitle: "Bloodline Churning"
-description: "Shri Praveen Radhakrishna continues his Dhumavati teaching by explaining the body’s Sthala Purana as inherited lineage, why Devi births Gurus into ordinary careers to experience trauma first-hand, and how a seeker begins churning generational karma instead of living in an identity crisis."
-keywords: "Shri Praveen Radhakrishna, Bhairava, Khyapa Parampara, Khepa Tradition, Dhumavati, Shiva, generational trauma, generational curse, bloodline, Samudra Manthan, Sthala Purana, lineage, DNA memory, Jiva, identity crisis, corporate ID card, banking, Karma Bhoomi, Ma Adya, Kali Yuga, Kali Purush, language, English, Sanskrit, Tamil"
+description: "Shri Praveen Radhakrishnan continues his Dhumavati teaching by explaining the body’s Sthala Purana as inherited lineage, why Devi births Gurus into ordinary careers to experience trauma first-hand, and how a seeker begins churning generational karma instead of living in an identity crisis."
+keywords: "Shri Praveen Radhakrishnan, Bhairava, Khyapa Parampara, Khepa Tradition, Dhumavati, Shiva, generational trauma, generational curse, bloodline, Samudra Manthan, Sthala Purana, lineage, DNA memory, Jiva, identity crisis, corporate ID card, banking, Karma Bhoomi, Ma Adya, Kali Yuga, Kali Purush, language, English, Sanskrit, Tamil"
 category: "Discourses, Questions & Practical Life"
-author: "??? Shri Praveen Radhakrishna"
+author: "🗣️ Shri Praveen Radhakrishnan"
 date: 2026-03-18 00:42:00
 readingTime: 10
 tags:
   - articles
-  - Shri Praveen Radhakrishna
+  - Shri Praveen Radhakrishnan
   - Bhairava
   - Khyapa Parampara
   - karma
@@ -22,7 +22,7 @@ source: |
   <p style="margin-top:0.5rem;"><em>Prepared by Kaliputra-Ashish</em></p>
 ---
 
-This discourse continues the previous teaching on **generational trauma and curses**, now framed explicitly as a **Samudra Manthan of the bloodline**—a churning that brings both poison and nectar to the surface. Shri Praveen Radhakrishna ties this churning to **Shiva**, to the Dhumavati current, and to a simple but uncomfortable demand: stop living as an identity-card and begin living as a *Jiva* who has inherited a very specific “plot of land” called the body.
+This discourse continues the previous teaching on **generational trauma and curses**, now framed explicitly as a **Samudra Manthan of the bloodline**—a churning that brings both poison and nectar to the surface. Shri Praveen Radhakrishnan ties this churning to **Shiva**, to the Dhumavati current, and to a simple but uncomfortable demand: stop living as an identity-card and begin living as a *Jiva* who has inherited a very specific “plot of land” called the body.
 
 ### Devi Makes Gurus by Burning Them First
 

@@ -189,7 +189,6 @@ source: |
 <span class="speech-text" style="display:block;margin-top:0.5rem;">I have no more words. I bow to you and the Mother Goddess. Stay well, everyone.</span>
 </div>
 <span class="speech-text" style="display:block;margin-top:0.5rem;">Greetings, child. Come in, come in. </span>
-</div>
 
 Interviewer: Today, I have brought some comments and questions from devotees on YouTube. I have written them down to ask you. 
 
