@@ -28,7 +28,7 @@ The main problems are damaged article content, a search display bug, and documen
 | [B8](#b8-social-previews-on-hub-pages-use-portrait-images) | P2 | Social previews on hub pages use portrait images | Small | Fixed |
 | [B9](#b9-structured-data-never-reports-an-update) | P2 | Structured data never reports an update | Small | Fixed |
 | [B10](#b10-radio-player-status-and-resume) | P2 | Radio player status and resume | Small | Fixed |
-| [C1](#c1-the-build-uses-an-unsupported-nodejs-version) | P2 | The build uses an unsupported Node.js version | Small | Changed: needs a preview deploy |
+| [C1](#c1-the-build-uses-an-unsupported-nodejs-version) | P2 | The build uses an unsupported Node.js version | Small | Fixed |
 | [C2](#c2-dependency-advisories) | P2 | Dependency advisories | Small | Fixed |
 | [C3](#c3-security-headers) | P2 | Security headers | Small | Fixed |
 | [C4](#c4-ci-does-not-catch-the-problems-found-here) | P2 | CI does not catch the problems found here | Medium | Fixed |
