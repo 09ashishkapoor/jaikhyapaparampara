@@ -21,7 +21,7 @@ tags:
   - Pitru Dosha
 source: |
   <p><strong>Source:</strong> YouTube video | English</p>
-  <p><a href="https://www.youtube.com/watch?v=uOWN57iQ_IE" target="_blank" rel="noopener" style="color:var(--accent-bright);">?? Watch Original Video</a></p>
+  <p><a href="https://www.youtube.com/watch?v=uOWN57iQ_IE" target="_blank" rel="noopener" style="color:var(--accent-bright);">📺 Watch Original Video</a></p>
   <p style="margin-top:0.5rem;"><em>Prepared by Kaliputra-Ashish</em></p>
 ---
 
