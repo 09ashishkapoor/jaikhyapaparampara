@@ -1,9 +1,13 @@
 const test = require("node:test");
 const assert = require("node:assert/strict");
+const fs = require("node:fs");
+const os = require("node:os");
+const path = require("node:path");
 const {
 	addImageDimensions,
 	needsAutoHeight,
 } = require("../../lib/imageAttributes.js");
+const { manifestBytes } = require("../../scripts/optimize-images.js");
 
 // Shapes copied from the real sources so the tests describe the actual pages.
 const SIZES = {
@@ -98,4 +102,20 @@ test("needsAutoHeight only fires for width constraints without a height", () => 
 	assert.equal(needsAutoHeight("max-width:100%;height:auto;"), false);
 	assert.equal(needsAutoHeight("border-width: 1px;"), false);
 	assert.equal(needsAutoHeight(null), false);
+});
+
+test("counts an SVG the same with Windows and Unix line endings, and other files exactly", () => {
+	const dir = fs.mkdtempSync(path.join(os.tmpdir(), "manifest-bytes-"));
+	try {
+		const write = (name, text) => {
+			const file = path.join(dir, name);
+			fs.writeFileSync(file, text);
+			return file;
+		};
+		assert.equal(manifestBytes(write("lf.svg", "<svg>\n</svg>\n")), 13);
+		assert.equal(manifestBytes(write("crlf.svg", "<svg>\r\n</svg>\r\n")), 13);
+		assert.equal(manifestBytes(write("photo.jpg", "a\r\nb")), 4);
+	} finally {
+		fs.rmSync(dir, { recursive: true, force: true });
+	}
 });
