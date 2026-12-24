@@ -168,7 +168,7 @@ Use these rules:
 | Article indexation ≥ 90% and crawled-not-indexed < 200 | Stop sitemap work. Move to internal linking, authority, and content quality. |
 | Article indexation 75–90% and crawled-not-indexed > 300 | Continue reader context on high-value articles; consider consolidating single-use tags. |
 | Article indexation < 75%, or indexed total dropped | Inspect noindex/canonical/robots on 10 unindexed articles; check the latest deploy; sample URL Inspection. |
-| `noindex` still > 1,000 after 6 weeks | Verify live `robots` meta on removed random thin tag pages; check Cloudflare deploy; do not add more noindex. |
+| `noindex` still > 1,000 after 6 weeks | Verify live `robots` meta on 10 random thin tag pages; check Cloudflare deploy; do not add more noindex. |
 | Impressions down > 20% | Check for accidental noindex, changed titles, or a broken deploy before changing policy. |
 | Sitemap URL count changed unexpectedly | Check `.eleventy.js` tag collections, `sitemap.liquid`, and the build log. |
 
