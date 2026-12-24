@@ -21,7 +21,7 @@ tags:
   - Tantra
 source: |
   <p><strong>Source:</strong> YouTube video | Bengali to English Translation</p>
-  <p><a href="https://www.youtube.com/watch?v=ygxFeLa7cHw" target="_blank" rel="noopener" style="color:var(--accent-bright);">?? Watch Original Bengali Video</a></p>
+  <p><a href="https://www.youtube.com/watch?v=ygxFeLa7cHw" target="_blank" rel="noopener" style="color:var(--accent-bright);">📺 Watch Original Bengali Video</a></p>
   <p style="margin-top:0.5rem;"><em>Verified by Kaliputra-Ashish</em></p>
 ---
 
@@ -32,11 +32,6 @@ source: |
 <div class="speaker-block" style="margin-bottom:2rem;border-left:3px solid var(--accent-color);padding-left:1.5rem;">
 <span class="speaker-name" style="font-weight:700;color:var(--accent-bright);margin-right:0.5rem;text-transform:uppercase;letter-spacing:1px;font-size:1rem;">Narrator:</span>
 <span class="speech-text" style="display:block;margin-top:0.5rem;">Aghori Arniban meets Gurudev. (part-1) YouTube Link: https://www.youtube.com/watch?v=ygxFeLa7cHw</span>
-</div>
-
-<div class="speaker-block" style="margin-bottom:2rem;border-left:3px solid var(--accent-color);padding-left:1.5rem;">
-<span class="speaker-name" style="font-weight:700;color:var(--accent-bright);margin-right:0.5rem;text-transform:uppercase;letter-spacing:1px;font-size:1rem;">Narrator:</span>
-<span class="speech-text" style="display:block;margin-top:0.5rem;">This transcript provides a translation and well-formatted record of the conversation regarding the Aghori tradition.</span>
 </div>
 
 <div class="speaker-block" style="margin-bottom:2rem;border-left:3px solid var(--accent-color);padding-left:1.5rem;">

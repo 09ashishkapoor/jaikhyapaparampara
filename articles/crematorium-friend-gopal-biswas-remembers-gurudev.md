@@ -20,7 +20,7 @@ tags:
   - Gopal Biswas
 source: |
   <p><strong>Source:</strong> YouTube video | Bengali to English Translation</p>
-  <p><a href="https://www.youtube.com/watch?v=VVsd-YVktzY" target="_blank" rel="noopener" style="color:var(--accent-bright);">?? Watch Original Bengali Video</a></p>
+  <p><a href="https://www.youtube.com/watch?v=VVsd-YVktzY" target="_blank" rel="noopener" style="color:var(--accent-bright);">📺 Watch Original Bengali Video</a></p>
   <p style="margin-top:0.5rem;"><em>Verified by Kaliputra-Ashish</em></p>
 ---
 
@@ -31,11 +31,6 @@ source: |
 <div class="speaker-block" style="margin-bottom:2rem;border-left:3px solid var(--accent-color);padding-left:1.5rem;">
 <span class="speaker-name" style="font-weight:700;color:var(--accent-bright);margin-right:0.5rem;text-transform:uppercase;letter-spacing:1px;font-size:1rem;">Narrator:</span>
 <span class="speech-text" style="display:block;margin-top:0.5rem;">Crematorium Friend | What did Gurudev say? | by Shymakhyapa YouTube Link: https://www.youtube.com/watch?v=VVsd-YVktzY</span>
-</div>
-
-<div class="speaker-block" style="margin-bottom:2rem;border-left:3px solid var(--accent-color);padding-left:1.5rem;">
-<span class="speaker-name" style="font-weight:700;color:var(--accent-bright);margin-right:0.5rem;text-transform:uppercase;letter-spacing:1px;font-size:1rem;">Narrator:</span>
-<span class="speech-text" style="display:block;margin-top:0.5rem;">Here is the clean, well-formatted English transcript of the audio.</span>
 </div>
 
 <div class="speaker-block" style="margin-bottom:2rem;border-left:3px solid var(--accent-color);padding-left:1.5rem;">

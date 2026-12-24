@@ -22,7 +22,7 @@ tags:
   - Smashana Bhairava
 source: |
   <p><strong>Source:</strong> YouTube video | Bengali to English Translation</p>
-  <p><a href="https://www.youtube.com/watch?v=VJF6e5pZYNw" target="_blank" rel="noopener" style="color:var(--accent-bright);">?? Watch Original Bengali Video</a></p>
+  <p><a href="https://www.youtube.com/watch?v=VJF6e5pZYNw" target="_blank" rel="noopener" style="color:var(--accent-bright);">📺 Watch Original Bengali Video</a></p>
   <p style="margin-top:0.5rem;"><em>Verified by Kaliputra-Ashish</em></p>
 ---
 
@@ -33,11 +33,6 @@ source: |
 <div class="speaker-block" style="margin-bottom:2rem;border-left:3px solid var(--accent-color);padding-left:1.5rem;">
 <span class="speaker-name" style="font-weight:700;color:var(--accent-bright);margin-right:0.5rem;text-transform:uppercase;letter-spacing:1px;font-size:1rem;">Narrator:</span>
 <span class="speech-text" style="display:block;margin-top:0.5rem;">He came to Shantikunj and performed Shyama Sangeet ~Nilanjan Nandi || YouTube Link: https://www.youtube.com/watch?v=VJF6e5pZYNw</span>
-</div>
-
-<div class="speaker-block" style="margin-bottom:2rem;border-left:3px solid var(--accent-color);padding-left:1.5rem;">
-<span class="speaker-name" style="font-weight:700;color:var(--accent-bright);margin-right:0.5rem;text-transform:uppercase;letter-spacing:1px;font-size:1rem;">Narrator:</span>
-<span class="speech-text" style="display:block;margin-top:0.5rem;">This is a transcript and translation of the provided audio, which features Bengali devotional music and a conversation with the singer, Nilanjan Nandy.</span>
 </div>
 
 <div class="speaker-block" style="margin-bottom:2rem;border-left:3px solid var(--accent-color);padding-left:1.5rem;">
