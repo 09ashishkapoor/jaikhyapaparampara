@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Kakaradi Kali Sahasranama in English: Names 556-666 with One-Line Meanings"
+title: "Kakaradi Kali Sahasranama in English: Names 556-666"
 breadcrumbTitle: "Kakaradi Kali Sahasranama Names 556-666"
-description: "Read names 556-666 of the Kakaradi Kali Sahasranama in English, with simple one-line devotional meanings for Kali japa, prayer, mantra study, and contemplation."
+description: "Read names 556-666 of the Kakaradi Kali Sahasranama in English, with simple one-line meanings for Kali japa, prayer, and contemplation."
+metaDescription: "Read names 556-666 of the Kakaradi Kali Sahasranama in English, with simple one-line meanings for Kali japa, prayer, and contemplation."
 keywords: "Kakaradi Kali Sahasranama in English, Kakārādi Kali Sahasranama, Kali Sahasranama names with meaning, Kali 1000 names English meaning, Maa Kali names, Kali namavali, Kali devotional meanings, Kamarupa Kali, Kamakhya Kali, Kashi Kali, Kālabhairava Kali names, Kakaradi Kali names 556-666"
 category: "Sacred Texts and Scriptures"
 author: "KaliPutra-Ashish"

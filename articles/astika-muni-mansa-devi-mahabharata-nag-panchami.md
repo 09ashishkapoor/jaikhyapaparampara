@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "Astika Muni and Mansa Devi: The Mahabharata Connection to Nag Panchami"
+title: "Astika Muni and Mansa Devi: Stopping the Snake Sacrifice"
 breadcrumbTitle: "Astika Muni Mansa Devi Mahabharata"
-description: "Guru Shyama Khyapa narrates the story of Astika Muni, son of Mansa Devi, who stopped the Sarpa Satra sacrifice and saved the snake race, connecting King Parikshit, Janamejaya, and the Mahabharata."
+description: "Guru Shyama Khyapa recounts how Astika Muni, son of Mansa Devi, stopped King Janamejaya's Sarpa Satra and why Bengal honours Mansa Devi at Nag Panchami."
+metaDescription: "Guru Shyama Khyapa recounts how Astika Muni, son of Mansa Devi, stopped King Janamejaya's Sarpa Satra and why Bengal honours Mansa Devi at Nag Panchami."
 keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Astika Muni, Mansa Devi, Nag Panchami, Mahabharata, King Parikshit, Janamejaya, Sarpa Satra, Jaratkaru, Vasuki, Takshaka, Behula, Lakhinder, Chand Sadagar"
 category: "Spiritual Teachings and Philosophy"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"

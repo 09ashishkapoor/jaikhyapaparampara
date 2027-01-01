@@ -1,8 +1,9 @@
 ---
 layout: article
-title: "The Greatness of Swami Pranabananda: An Incarnation of Shiva"
+title: "Swami Pranabananda: Founder of Bharat Sevashram Sangha"
 breadcrumbTitle: "Swami Pranabananda's Greatness"
-description: "Guru Shyama Khyapa pays tribute to Swami Pranabananda Maharaj, the founder of Bharat Sevashram Sangha, detailing his divine birth, spiritual discipline, and his mission of selfless service to humanity."
+description: "Guru Shyama Khyapa presents Swami Pranabananda Maharaj as an incarnation of Shiva: his 1896 birth, discipline, famine relief, and service to humanity."
+metaDescription: "Guru Shyama Khyapa presents Swami Pranabananda Maharaj as an incarnation of Shiva: his 1896 birth, discipline, famine relief, and service to humanity."
 keywords: "GuruDeva Shyama Khyapa, Gupta Sadhak, Smashana Bhairava, Khyapa Parampara, Swami Pranabananda, Bharat Sevashram Sangha, Lord Shiva, Incarnation, Spiritual Service, Brahmacharya"
 category: "Guru Stories and Devotee Lives"
 author: "🗣️ Gupta Sadhak Shyama Khyapa"

@@ -20,6 +20,9 @@ tags:
   - Ambubachi
   - spiritual science
   - Mother Goddess
+  - Menstruation
+  - Creation
+  - Rituals
 source: |
   <p><strong>Source:</strong> YouTube video | Bengali to English Translation</p>
   <p><a href="https://www.youtube.com/watch?v=uEQ4-GfZHwc" target="_blank" rel="noopener" style="color:var(--accent-bright);">📺 Watch Original Bengali Video</a></p>
